@@ -1,6 +1,63 @@
 {
-"updated": "2026-11-28T13:19+10:00",
+"updated": "2026-11-29T03:34+10:00",
 "events": [
+{
+"time": "2026-11-29T03:34+10:00",
+"store": "eden",
+"key": "KOR|pack|pokemon - ninja spinner korean booster singke",
+"title": "Pokemon - Ninja Spinner Korean Booster Singke",
+"url": "https://www.edenhunter.com.au/product/pokemon-ninja-spinner-korean-booster-singke/XZYR7VUG2XHZSYT7VY37PNVE",
+"category": "pack",
+"lang": "KOR",
+"type": "new",
+"new": 4.0,
+"available": true
+},
+{
+"time": "2026-11-29T03:34+10:00",
+"store": "raptor",
+"key": "etb|Evolving Skies",
+"title": "Pokemon TCG: Evolving Skies Elite Trainer Box (Assorted)",
+"url": "https://raptorgames.com/products/pokemon-tcg-evolving-skies-elite-trainer-box",
+"category": "etb",
+"lang": "EN",
+"type": "sold-out",
+"old": 850.0
+},
+{
+"time": "2026-11-29T03:34+10:00",
+"store": "raptor",
+"key": "pack|Pitch Black",
+"title": "Pokemon TCG: Mega Evolution Pitch Black Booster Pack",
+"url": "https://raptorgames.com/products/pokemon-tcg-mega-evolution-pitch-black-booster-pack",
+"category": "pack",
+"lang": "EN",
+"type": "in-stock",
+"new": 12.0
+},
+{
+"time": "2026-11-29T03:34+10:00",
+"store": "raptor",
+"key": "pack|Perfect Order",
+"title": "Pokemon TCG: Mega Evolution Perfect Order Booster Pack",
+"url": "https://raptorgames.com/products/pokemon-tcg-mega-evolution-perfect-order-booster-pack",
+"category": "pack",
+"lang": "EN",
+"type": "in-stock",
+"new": 12.0
+},
+{
+"time": "2026-11-29T03:34+10:00",
+"store": "dorky",
+"key": "other|30th Celebration Poster Collection",
+"title": "Pokémon TCG: 30th Celebration Poster Collection",
+"url": "https://www.dorkydesires.com.au/product/pokemon-tcg-30th-celebration-poster-collection/",
+"category": "other",
+"lang": "EN",
+"type": "price-up",
+"old": 89.99,
+"new": 94.99
+},
 {
 "time": "2026-11-28T13:19+10:00",
 "store": "misty",

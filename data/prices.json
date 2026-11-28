@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-28T13:19+10:00",
+"updated": "2026-11-29T03:34+10:00",
 "listings": [
 {
 "store": "misty",
@@ -21702,6 +21702,26 @@
 "changed": "2026-11-22T21:26+10:00"
 },
 {
+"store": "eden",
+"title": "Pokemon - Ninja Spinner Korean Booster Singke",
+"price": 4.0,
+"available": true,
+"url": "https://www.edenhunter.com.au/product/pokemon-ninja-spinner-korean-booster-singke/XZYR7VUG2XHZSYT7VY37PNVE",
+"image": "https://140825015.cdn6.editmysite.com/uploads/1/4/0/8/140825015/AMZQ737RTLR2346Y743S4YFB.jpeg",
+"lang": "KOR",
+"auto_packs": null,
+"variant": null,
+"category": "pack",
+"set": null,
+"year": null,
+"product": null,
+"packs": 1,
+"key": "KOR|pack|pokemon - ninja spinner korean booster singke",
+"skip": null,
+"first_seen": "2026-11-29T03:34+10:00",
+"changed": "2026-11-29T03:34+10:00"
+},
+{
 "store": "sidequest",
 "title": "(Simplified Chinese) Legendary Celebration Pikachu Poké Ball Gift Set",
 "price": 30.0,
@@ -23060,7 +23080,7 @@
 "store": "raptor",
 "title": "Pokemon TCG: Evolving Skies Elite Trainer Box (Assorted)",
 "price": 850.0,
-"available": true,
+"available": false,
 "url": "https://raptorgames.com/products/pokemon-tcg-evolving-skies-elite-trainer-box",
 "image": "https://cdn.shopify.com/s/files/1/0602/7021/5324/files/Evolving_Skies_ETB_500x_c858ad79-cbc5-43fa-bb52-6ccbe4f04583.webp?v=1792647512",
 "lang": "EN",
@@ -23074,7 +23094,7 @@
 "key": "etb|Evolving Skies",
 "skip": null,
 "first_seen": null,
-"changed": "2026-11-19T21:41+10:00"
+"changed": "2026-11-29T03:34+10:00"
 },
 {
 "store": "raptor",
@@ -23785,7 +23805,7 @@
 "store": "raptor",
 "title": "Pokemon TCG: Mega Evolution Pitch Black Booster Pack",
 "price": 12.0,
-"available": false,
+"available": true,
 "url": "https://raptorgames.com/products/pokemon-tcg-mega-evolution-pitch-black-booster-pack",
 "image": "https://cdn.shopify.com/s/files/1/0602/7021/5324/files/a4f1d9edaaaf4fce9d9978141f4b23a8_Original.jpg?v=1783911928",
 "lang": "EN",
@@ -23799,7 +23819,7 @@
 "key": "pack|Pitch Black",
 "skip": null,
 "first_seen": null,
-"changed": "2026-11-07T20:12+10:00"
+"changed": "2026-11-29T03:34+10:00"
 },
 {
 "store": "raptor",
@@ -24685,7 +24705,7 @@
 "store": "raptor",
 "title": "Pokemon TCG: Mega Evolution Perfect Order Booster Pack",
 "price": 12.0,
-"available": false,
+"available": true,
 "url": "https://raptorgames.com/products/pokemon-tcg-mega-evolution-perfect-order-booster-pack",
 "image": "https://cdn.shopify.com/s/files/1/0602/7021/5324/files/pokemon-tcg-mega-evolution-perfect-order-booster-wrap-mega-zygarde_en_1.webp?v=1774672340",
 "lang": "EN",
@@ -24699,7 +24719,7 @@
 "key": "pack|Perfect Order",
 "skip": null,
 "first_seen": null,
-"changed": "2026-11-27T05:01+10:00"
+"changed": "2026-11-29T03:34+10:00"
 },
 {
 "store": "raptor",
@@ -29794,7 +29814,7 @@
 {
 "store": "dorky",
 "title": "Pokémon TCG: 30th Celebration Poster Collection",
-"price": 89.99,
+"price": 94.99,
 "available": true,
 "url": "https://www.dorkydesires.com.au/product/pokemon-tcg-30th-celebration-poster-collection/",
 "image": "https://www.dorkydesires.com.au/wp-content/uploads/2026/07/Pokmon_TCG_-_30th_Celebration_Poster_Collection_EN__03679.jpg",
@@ -29809,7 +29829,7 @@
 "key": "other|30th Celebration Poster Collection",
 "skip": null,
 "first_seen": "2026-11-06T22:03+10:00",
-"changed": "2026-11-08T18:58+10:00"
+"changed": "2026-11-29T03:34+10:00"
 },
 {
 "store": "dorky",
