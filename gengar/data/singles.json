@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T11:41+10:00",
+"updated": "2026-11-29T21:04+10:00",
 "listings": [
 {
 "store": "evo-flinders",
@@ -84,15 +84,6 @@
 },
 {
 "store": "evo-orion",
-"card": 88,
-"title": "Gengar Prime 94/102 (ME: 30th Celebration Classic Collection) - Holofoil",
-"condition": "NM",
-"price": 73.5,
-"available": true,
-"url": "https://www.evogamesorion.com.au/products/gengar-prime-94-102-me-30th-celebration-classic-collection-holofoil?variant=67960284020957"
-},
-{
-"store": "evo-orion",
 "card": 114,
 "title": "Gengar ex 090/128 (ME: 30th Celebration) - Holofoil",
 "condition": "NM",
@@ -147,6 +138,15 @@
 },
 {
 "store": "evo-orion",
+"card": 44,
+"title": "Gengar 60/162 (XY - BREAKthrough) - Holofoil",
+"condition": "NM",
+"price": 86.5,
+"available": false,
+"url": "https://www.evogamesorion.com.au/products/gengar-60-162-xy-breakthrough-holofoil?variant=48527886581981"
+},
+{
+"store": "evo-orion",
 "card": 107,
 "title": "Gengar 094/165 (SV: Scarlet & Violet 151) - Holofoil",
 "condition": "NM",
@@ -171,15 +171,6 @@
 "price": 20.5,
 "available": false,
 "url": "https://www.evogamesorion.com.au/products/gengar-085-202-swsh01-sword-shield-base-set-holofoil?variant=48883426984157"
-},
-{
-"store": "evo-orion",
-"card": 44,
-"title": "Gengar 60/162 (XY - BREAKthrough) - Holofoil",
-"condition": "NM",
-"price": 86.5,
-"available": false,
-"url": "https://www.evogamesorion.com.au/products/gengar-60-162-xy-breakthrough-holofoil?variant=48527886581981"
 },
 {
 "store": "evo-orion",
@@ -306,6 +297,15 @@
 "price": 8.0,
 "available": false,
 "url": "https://www.evogamesorion.com.au/products/mega-gengar-ex-073-me-mega-evolution-promo-holofoil?variant=48527849193693"
+},
+{
+"store": "evo-orion",
+"card": 88,
+"title": "Gengar Prime 94/102 (ME: 30th Celebration Classic Collection) - Holofoil",
+"condition": "NM",
+"price": 73.5,
+"available": false,
+"url": "https://www.evogamesorion.com.au/products/gengar-prime-94-102-me-30th-celebration-classic-collection-holofoil?variant=67960284020957"
 },
 {
 "store": "evo-orion",
@@ -784,26 +784,6 @@
 "available": false,
 "stock": 0,
 "url": "https://mistyscollectables.com.au/cards/cmqz5fvqn5ec311fkatmpeivd"
-},
-{
-"store": "misty",
-"card": 47,
-"title": "Gengar 35 (Generations) - Unlimited",
-"condition": "",
-"price": 75.29,
-"available": false,
-"stock": 0,
-"url": "https://mistyscollectables.com.au/cards/cmqz5fiwd59at11fkrh7cg7rp"
-},
-{
-"store": "misty",
-"card": 48,
-"title": "Gengar 35 (Generations) - Reverse Holo",
-"condition": "",
-"price": 93.79,
-"available": false,
-"stock": 0,
-"url": "https://mistyscollectables.com.au/cards/cmqz5fiwd59at11fkrh7cg7rp"
 },
 {
 "store": "misty",
@@ -1716,7 +1696,7 @@
 "card": 72,
 "title": "Gengar (066/196) [Trick or Trade 2023]",
 "condition": "Near Mint Holofoil",
-"price": 2.0,
+"price": 3.0,
 "available": false,
 "url": "https://www.cardhouse.com.au/products/gengar-066-196-trick-or-trade-2023?variant=42508128026815"
 },
@@ -2014,37 +1994,37 @@
 "ok": true,
 "count": 9,
 "cards": 9,
-"checked": "2026-11-29T11:41+10:00"
+"checked": "2026-11-29T21:04+10:00"
 },
 "evo-orion": {
 "ok": true,
 "count": 31,
 "cards": 31,
-"checked": "2026-11-29T11:41+10:00"
+"checked": "2026-11-29T21:04+10:00"
 },
 "mint": {
 "ok": true,
 "count": 16,
 "cards": 10,
-"checked": "2026-11-29T11:41+10:00"
+"checked": "2026-11-29T21:04+10:00"
 },
 "misty": {
 "ok": true,
-"count": 72,
-"cards": 72,
-"checked": "2026-11-29T11:41+10:00"
+"count": 70,
+"cards": 70,
+"checked": "2026-11-29T21:04+10:00"
 },
 "raptor": {
 "ok": true,
 "count": 22,
 "cards": 18,
-"checked": "2026-11-29T11:41+10:00"
+"checked": "2026-11-29T21:04+10:00"
 },
 "card-house": {
 "ok": true,
 "count": 65,
 "cards": 65,
-"checked": "2026-11-29T11:41+10:00"
+"checked": "2026-11-29T21:04+10:00"
 }
 }
 }
