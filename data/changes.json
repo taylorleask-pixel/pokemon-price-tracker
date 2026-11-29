@@ -1,6 +1,39 @@
 {
-"updated": "2026-11-29T12:06+10:00",
+"updated": "2026-11-29T21:58+10:00",
 "events": [
+{
+"time": "2026-11-29T21:58+10:00",
+"store": "sidequest",
+"key": "SCH|other|simplified chinese legendary celebration pikachu great ball gift set",
+"title": "(Simplified Chinese) Legendary Celebration Pikachu Great Ball Gift Set",
+"url": "https://sidequestcards.com.au/products/simplified-chinese-legendary-celebration-pikachu-great-ball-gift-set",
+"category": "other",
+"lang": "SCH",
+"type": "in-stock",
+"new": 30.0
+},
+{
+"time": "2026-11-29T21:58+10:00",
+"store": "misty",
+"key": "etb|Mega Evolution|Pokémon Center",
+"title": "Mega Evolutions Pokemon Centre Elite Trainer Box · Pokemon Centre",
+"url": "https://mistyscollectables.com.au/sealed/product/mega-evolutions-pokemon-centre-elite-trainer-box",
+"category": "etb",
+"lang": "EN",
+"type": "removed",
+"old": 450.0
+},
+{
+"time": "2026-11-29T21:58+10:00",
+"store": "evo",
+"key": "pack|Crimson Invasion",
+"title": "Pokemon TCG: Crimson Invasion Booster Pack",
+"url": "https://www.evogames.com.au/product/pokemon-tcg-crimson-invasion-booster-pack/748",
+"category": "pack",
+"lang": "EN",
+"type": "removed",
+"old": 20.0
+},
 {
 "time": "2026-11-29T12:06+10:00",
 "store": "misty",

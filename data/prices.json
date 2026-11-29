@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T12:06+10:00",
+"updated": "2026-11-29T21:58+10:00",
 "listings": [
 {
 "store": "misty",
@@ -1037,26 +1037,6 @@
 "product": "Ascended Heroes Collection (Erika)",
 "packs": 2,
 "key": "other|Ascended Heroes Collection (Erika)",
-"skip": null,
-"first_seen": null,
-"changed": null
-},
-{
-"store": "misty",
-"title": "Mega Evolutions Pokemon Centre Elite Trainer Box · Pokemon Centre",
-"price": 450.0,
-"available": true,
-"url": "https://mistyscollectables.com.au/sealed/product/mega-evolutions-pokemon-centre-elite-trainer-box",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmtknjz9eyezq4e3hxrdy6k5o/art-21f12658.png",
-"lang": "EN",
-"auto_packs": null,
-"variant": "Pokémon Center",
-"category": "etb",
-"set": "Mega Evolution",
-"year": 2025,
-"product": null,
-"packs": 11,
-"key": "etb|Mega Evolution|Pokémon Center",
 "skip": null,
 "first_seen": null,
 "changed": null
@@ -13569,10 +13549,10 @@
 {
 "store": "misty",
 "title": "Phantom Forces Booster Box",
-"price": null,
+"price": 22000.0,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/phantom-forces-booster-box-xy4-s3",
-"image": "https://images.scrydex.com/pokemon/xy4-s3/large",
+"url": "https://mistyscollectables.com.au/sealed/product/phantom-forces-booster-box",
+"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmu1tukuhi02aeb5bogd2saa4/art-3a403ca5.png",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -13589,10 +13569,10 @@
 {
 "store": "misty",
 "title": "Phantom Forces Booster Box",
-"price": 22000.0,
+"price": null,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/phantom-forces-booster-box",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmu1tukuhi02aeb5bogd2saa4/art-3a403ca5.png",
+"url": "https://mistyscollectables.com.au/sealed/product/phantom-forces-booster-box-xy4-s3",
+"image": "https://images.scrydex.com/pokemon/xy4-s3/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -20398,26 +20378,6 @@
 },
 {
 "store": "evo",
-"title": "Pokemon TCG: Crimson Invasion Booster Pack",
-"price": 20.0,
-"available": true,
-"url": "https://www.evogames.com.au/product/pokemon-tcg-crimson-invasion-booster-pack/748",
-"image": "https://145776091.cdn6.editmysite.com/uploads/1/4/5/7/145776091/BXVFADYKK4AGUY62NNL6FYHT.png",
-"lang": "EN",
-"auto_packs": null,
-"variant": null,
-"category": "pack",
-"set": "Crimson Invasion",
-"year": 2017,
-"product": null,
-"packs": 1,
-"key": "pack|Crimson Invasion",
-"skip": null,
-"first_seen": null,
-"changed": null
-},
-{
-"store": "evo",
 "title": "Pokemon | White Flare Korean Booster Box",
 "price": 135.0,
 "available": true,
@@ -21765,7 +21725,7 @@
 "store": "sidequest",
 "title": "(Simplified Chinese) Legendary Celebration Pikachu Great Ball Gift Set",
 "price": 30.0,
-"available": false,
+"available": true,
 "url": "https://sidequestcards.com.au/products/simplified-chinese-legendary-celebration-pikachu-great-ball-gift-set",
 "image": "https://cdn.shopify.com/s/files/1/0734/1781/8190/files/PokemonCNGreatBallGiftSetPikachuLegendaryCelebrationSimplifiedChineseVersion_02.webp?v=1782195624",
 "lang": "SCH",
@@ -21779,7 +21739,7 @@
 "key": "SCH|other|simplified chinese legendary celebration pikachu great ball gift set",
 "skip": null,
 "first_seen": "2026-11-06T21:58+10:00",
-"changed": "2026-11-27T05:01+10:00"
+"changed": "2026-11-29T21:58+10:00"
 },
 {
 "store": "sidequest",
