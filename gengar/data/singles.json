@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-30T12:15+10:00",
+"updated": "2026-11-30T22:25+10:00",
 "listings": [
 {
 "store": "evo-flinders",
@@ -138,6 +138,15 @@
 },
 {
 "store": "evo-orion",
+"card": 44,
+"title": "Gengar 60/162 (XY - BREAKthrough) - Holofoil",
+"condition": "NM",
+"price": 84.5,
+"available": false,
+"url": "https://www.evogamesorion.com.au/products/gengar-60-162-xy-breakthrough-holofoil?variant=48527886581981"
+},
+{
+"store": "evo-orion",
 "card": 107,
 "title": "Gengar 094/165 (SV: Scarlet & Violet 151) - Holofoil",
 "condition": "NM",
@@ -162,15 +171,6 @@
 "price": 20.0,
 "available": false,
 "url": "https://www.evogamesorion.com.au/products/gengar-085-202-swsh01-sword-shield-base-set-holofoil?variant=48883426984157"
-},
-{
-"store": "evo-orion",
-"card": 44,
-"title": "Gengar 60/162 (XY - BREAKthrough) - Holofoil",
-"condition": "NM",
-"price": 84.5,
-"available": false,
-"url": "https://www.evogamesorion.com.au/products/gengar-60-162-xy-breakthrough-holofoil?variant=48527886581981"
 },
 {
 "store": "evo-orion",
@@ -201,6 +201,15 @@
 },
 {
 "store": "evo-orion",
+"card": 48,
+"title": "Gengar 35/83 (Generations) - Reverse Holofoil",
+"condition": "NM",
+"price": 94.0,
+"available": false,
+"url": "https://www.evogamesorion.com.au/products/gengar-35-83-generations-reverse-holofoil?variant=68417162969309"
+},
+{
+"store": "evo-orion",
 "card": 113,
 "title": "Gengar EB Games Exclusive 050/088 (Miscellaneous Cards & Products) - Cosmos Holofoil",
 "condition": "NM",
@@ -216,15 +225,6 @@
 "price": 4.5,
 "available": false,
 "url": "https://www.evogamesorion.com.au/products/gengar-2021-copyright-date-057-198-trick-or-trade-booster-bundle-holofoil?variant=68210723815645"
-},
-{
-"store": "evo-orion",
-"card": 48,
-"title": "Gengar 35/83 (Generations) - Reverse Holofoil",
-"condition": "NM",
-"price": 94.0,
-"available": false,
-"url": "https://www.evogamesorion.com.au/products/gengar-35-83-generations-reverse-holofoil?variant=68417162969309"
 },
 {
 "store": "evo-orion",
@@ -504,6 +504,24 @@
 "price": 40.0,
 "available": false,
 "url": "https://mintcollectables.com.au/products/gengar-18-100-stormfront-mp-dmg?variant=57606461751460"
+},
+{
+"store": "mint",
+"card": 39,
+"title": "Gengar EX 34/119 (XY - Phantom Forces) - Holofoil",
+"condition": "NM",
+"price": 110.0,
+"available": false,
+"url": "https://mintcollectables.com.au/products/gengar-ex-34-119-xy-phantom-forces-holofoil?variant=51405656785060"
+},
+{
+"store": "mint",
+"card": 1,
+"title": "Gengar 05/62 (Fossil) - Unlimited Holofoil LP",
+"condition": "LP",
+"price": 250.0,
+"available": false,
+"url": "https://mintcollectables.com.au/products/gengar-05-62-fossil-unlimited-holofoil-lp?variant=54288633954468"
 },
 {
 "store": "mint",
@@ -963,6 +981,15 @@
 "price": 274.5,
 "available": false,
 "url": "https://mintcollectables.com.au/products/m-gengar-ex-35-119-xy-phantom-forces-holofoil?variant=51407028060324"
+},
+{
+"store": "mint",
+"card": 105,
+"title": "Gengar VMAX 157/264 (SWSH08: Fusion Strike) - Holofoil",
+"condition": "NM",
+"price": 70.0,
+"available": false,
+"url": "https://mintcollectables.com.au/products/gengar-vmax-157-264-swsh08-fusion-strike-holofoil-1?variant=53846312124580"
 },
 {
 "store": "mint",
@@ -1462,6 +1489,26 @@
 },
 {
 "store": "misty",
+"card": 47,
+"title": "Gengar 35 (Generations) - Unlimited",
+"condition": "",
+"price": 81.77,
+"available": false,
+"stock": 0,
+"url": "https://mistyscollectables.com.au/cards/cmqz5fiwd59at11fkrh7cg7rp"
+},
+{
+"store": "misty",
+"card": 48,
+"title": "Gengar 35 (Generations) - Reverse Holo",
+"condition": "",
+"price": 94.02,
+"available": false,
+"stock": 0,
+"url": "https://mistyscollectables.com.au/cards/cmqz5fiwd59at11fkrh7cg7rp"
+},
+{
+"store": "misty",
 "card": 50,
 "title": "Gengar 38 (Crimson Invasion) - Unlimited",
 "condition": "",
@@ -1737,7 +1784,7 @@
 "condition": "",
 "price": 2.73,
 "available": true,
-"stock": 21,
+"stock": 20,
 "url": "https://mistyscollectables.com.au/cards/cmqz5774m16fl11fkm2i17a5r"
 },
 {
@@ -2227,7 +2274,7 @@
 "card": 36,
 "title": "Gengar LV.X (97/99) [Platinum: Arceus]",
 "condition": "Damaged Holofoil",
-"price": 726.75,
+"price": 809.25,
 "available": false,
 "url": "https://www.cardhouse.com.au/products/gengar-lv-x-97-99-platinum-arceus?variant=42393447104703"
 },
@@ -2344,7 +2391,7 @@
 "card": 112,
 "title": "Gengar 050 - Holofoil ME03 Perfect Order - Rare",
 "condition": "Near Mint",
-"price": 2.0,
+"price": 3.0,
 "available": false,
 "url": "https://www.cardhouse.com.au/products/gengar-050-holofoil-me03-perfect-order-rare?variant=45334574432447"
 },
@@ -2416,7 +2463,7 @@
 "card": 46,
 "title": "Gengar (60/162) (Cosmos Holo) [XY: BREAKthrough]",
 "condition": "Near Mint Holofoil",
-"price": 134.0,
+"price": 147.0,
 "available": false,
 "url": "https://www.cardhouse.com.au/products/gengar-60-162-cosmos-holo-xy-breakthrough?variant=42397119807679"
 },
@@ -2650,7 +2697,7 @@
 "card": 95,
 "title": "Gengar Spirit Link (95/119) (Alternate Holo GameStop Exclusive) [XY: Phantom Forces]",
 "condition": "Near Mint Holofoil",
-"price": 125.5,
+"price": 129.5,
 "available": false,
 "url": "https://www.cardhouse.com.au/products/gengar-spirit-link-95-119-alternate-holo-gamestop-exclusive-xy-phantom-forces?variant=42393436979391"
 },
@@ -2669,37 +2716,37 @@
 "ok": true,
 "count": 9,
 "cards": 9,
-"checked": "2026-11-30T12:15+10:00"
+"checked": "2026-11-30T22:25+10:00"
 },
 "evo-orion": {
 "ok": true,
 "count": 31,
 "cards": 31,
-"checked": "2026-11-30T12:15+10:00"
+"checked": "2026-11-30T22:25+10:00"
 },
 "mint": {
 "ok": true,
-"count": 91,
+"count": 94,
 "cards": 50,
-"checked": "2026-11-30T12:15+10:00"
+"checked": "2026-11-30T22:25+10:00"
 },
 "misty": {
 "ok": true,
-"count": 70,
-"cards": 70,
-"checked": "2026-11-30T12:15+10:00"
+"count": 72,
+"cards": 72,
+"checked": "2026-11-30T22:25+10:00"
 },
 "raptor": {
 "ok": true,
 "count": 22,
 "cards": 18,
-"checked": "2026-11-30T12:15+10:00"
+"checked": "2026-11-30T22:25+10:00"
 },
 "card-house": {
 "ok": true,
 "count": 65,
 "cards": 65,
-"checked": "2026-11-30T12:15+10:00"
+"checked": "2026-11-30T22:25+10:00"
 }
 }
 }

@@ -1,6 +1,83 @@
 {
 "events": [
 {
+"time": "2026-11-30T22:25+10:00",
+"store": "mint",
+"card": 1,
+"condition": "LP",
+"price": 250.0,
+"url": "https://mintcollectables.com.au/products/gengar-05-62-fossil-unlimited-holofoil-lp?variant=54288633954468",
+"type": "new"
+},
+{
+"time": "2026-11-30T22:25+10:00",
+"store": "mint",
+"card": 105,
+"condition": "NM",
+"price": 70.0,
+"url": "https://mintcollectables.com.au/products/gengar-vmax-157-264-swsh08-fusion-strike-holofoil-1?variant=53846312124580",
+"type": "price-down",
+"old": 80.0
+},
+{
+"time": "2026-11-30T22:25+10:00",
+"store": "misty",
+"card": 47,
+"condition": "",
+"price": 81.77,
+"url": "https://mistyscollectables.com.au/cards/cmqz5fiwd59at11fkrh7cg7rp",
+"type": "new"
+},
+{
+"time": "2026-11-30T22:25+10:00",
+"store": "misty",
+"card": 48,
+"condition": "",
+"price": 94.02,
+"url": "https://mistyscollectables.com.au/cards/cmqz5fiwd59at11fkrh7cg7rp",
+"type": "new"
+},
+{
+"time": "2026-11-30T22:25+10:00",
+"store": "card-house",
+"card": 36,
+"condition": "Damaged Holofoil",
+"price": 809.25,
+"url": "https://www.cardhouse.com.au/products/gengar-lv-x-97-99-platinum-arceus?variant=42393447104703",
+"type": "price-up",
+"old": 726.75
+},
+{
+"time": "2026-11-30T22:25+10:00",
+"store": "card-house",
+"card": 112,
+"condition": "Near Mint",
+"price": 3.0,
+"url": "https://www.cardhouse.com.au/products/gengar-050-holofoil-me03-perfect-order-rare?variant=45334574432447",
+"type": "price-up",
+"old": 2.0
+},
+{
+"time": "2026-11-30T22:25+10:00",
+"store": "card-house",
+"card": 46,
+"condition": "Near Mint Holofoil",
+"price": 147.0,
+"url": "https://www.cardhouse.com.au/products/gengar-60-162-cosmos-holo-xy-breakthrough?variant=42397119807679",
+"type": "price-up",
+"old": 134.0
+},
+{
+"time": "2026-11-30T22:25+10:00",
+"store": "card-house",
+"card": 95,
+"condition": "Near Mint Holofoil",
+"price": 129.5,
+"url": "https://www.cardhouse.com.au/products/gengar-spirit-link-95-119-alternate-holo-gamestop-exclusive-xy-phantom-forces?variant=42393436979391",
+"type": "price-up",
+"old": 125.5
+},
+{
 "time": "2026-11-30T12:15+10:00",
 "store": "evo-flinders",
 "card": 39,
