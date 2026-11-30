@@ -1,6 +1,51 @@
 {
-"updated": "2026-11-30T12:43+10:00",
+"updated": "2026-11-30T23:42+10:00",
 "events": [
+{
+"time": "2026-11-30T23:42+10:00",
+"store": "sidequest",
+"key": "etb|Fusion Strike",
+"title": "Fusion Strike Elite Trainer Box & 6 Bonus Cards (Sam's Club) [Miscellaneous Cards & Products]",
+"url": "https://sidequestcards.com.au/products/fusion-strike-elite-trainer-box-6-bonus-cards-sams-club-miscellaneous-cards-products",
+"category": "etb",
+"lang": "EN",
+"type": "price-down",
+"old": 738.5,
+"new": 576.4
+},
+{
+"time": "2026-11-30T23:42+10:00",
+"store": "raptor",
+"key": "case|pokemon tcg 25th anniversary mini tin display",
+"title": "Pokemon TCG:  25th Anniversary Mini Tin Display",
+"url": "https://raptorgames.com/products/pokemon-tcg-25th-anniversary-mini-tin-display",
+"category": "case",
+"lang": "EN",
+"type": "sold-out",
+"old": 800.0
+},
+{
+"time": "2026-11-30T23:42+10:00",
+"store": "gatekeepers",
+"key": "JP|other|charizard 143 s-p promo sword and shield promos pokemon japanese nm",
+"title": "Charizard 143/S-P Promo Sword & Shield Promos Pokemon Japanese NM",
+"url": "https://gatekeeperstcg.com/products/charizard-143s-p-promo-sword-shield-promos-pokemon-japanese-nm-778514",
+"category": "other",
+"lang": "JP",
+"type": "sold-out",
+"old": 25.0
+},
+{
+"time": "2026-11-30T23:42+10:00",
+"store": "gatekeepers",
+"key": "JP|other|arcanine no. 059 promo cd pokemon japanese mp",
+"title": "Arcanine NO. 059 Promo CD Pokemon Japanese MP",
+"url": "https://gatekeeperstcg.com/products/arcanine-no-059-promo-cd-pokemon-japanese-mp-368593",
+"category": "other",
+"lang": "JP",
+"type": "sold-out",
+"old": 20.0
+},
 {
 "time": "2026-11-30T12:43+10:00",
 "store": "misty",

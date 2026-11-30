@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-30T12:43+10:00",
+"updated": "2026-11-30T23:42+10:00",
 "listings": [
 {
 "store": "misty",
@@ -22759,7 +22759,7 @@
 {
 "store": "sidequest",
 "title": "Fusion Strike Elite Trainer Box & 6 Bonus Cards (Sam's Club) [Miscellaneous Cards & Products]",
-"price": 738.5,
+"price": 576.4,
 "available": false,
 "url": "https://sidequestcards.com.au/products/fusion-strike-elite-trainer-box-6-bonus-cards-sams-club-miscellaneous-cards-products",
 "image": "https://cdn.shopify.com/s/files/1/0734/1781/8190/files/673a5c23-8c43-4c7d-81f1-932eb26ab7e9.jpg?v=1780062987",
@@ -22774,7 +22774,7 @@
 "key": "etb|Fusion Strike",
 "skip": null,
 "first_seen": null,
-"changed": "2026-11-28T05:00+10:00"
+"changed": "2026-11-30T23:42+10:00"
 },
 {
 "store": "sidequest",
@@ -22960,7 +22960,7 @@
 "store": "raptor",
 "title": "Pokemon TCG:  25th Anniversary Mini Tin Display",
 "price": 800.0,
-"available": true,
+"available": false,
 "url": "https://raptorgames.com/products/pokemon-tcg-25th-anniversary-mini-tin-display",
 "image": "https://cdn.shopify.com/s/files/1/0602/7021/5324/files/Untitleddesign-2025-06-15T100556.068.webp?v=1792647962",
 "lang": "EN",
@@ -22974,7 +22974,7 @@
 "key": "case|pokemon tcg 25th anniversary mini tin display",
 "skip": null,
 "first_seen": null,
-"changed": null
+"changed": "2026-11-30T23:42+10:00"
 },
 {
 "store": "raptor",
@@ -32318,6 +32318,26 @@
 },
 {
 "store": "gatekeepers",
+"title": "Pokemon: Brilliant Stars Sleeved Booster Pack",
+"price": 30.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/pokemon-brilliant-stars-sleeved-booster-pack",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/71v3Fk7Y4OL.jpg?v=1793263360",
+"lang": "EN",
+"auto_packs": null,
+"variant": null,
+"category": "blister-single",
+"set": "Brilliant Stars",
+"year": 2022,
+"product": null,
+"packs": 1,
+"key": "blister-single|Brilliant Stars",
+"skip": null,
+"first_seen": null,
+"changed": null
+},
+{
+"store": "gatekeepers",
 "title": "Charmeleon NO. 005 Uncommon Base Set Pokemon Japanese LP F1.3",
 "price": 6.0,
 "available": true,
@@ -32480,7 +32500,7 @@
 "store": "gatekeepers",
 "title": "Charizard 143/S-P Promo Sword & Shield Promos Pokemon Japanese NM",
 "price": 25.0,
-"available": true,
+"available": false,
 "url": "https://gatekeeperstcg.com/products/charizard-143s-p-promo-sword-shield-promos-pokemon-japanese-nm-778514",
 "image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/460d35653f592d4dda5bd718baff6d75.jpg?v=1795678990",
 "lang": "JP",
@@ -32494,7 +32514,7 @@
 "key": "JP|other|charizard 143 s-p promo sword and shield promos pokemon japanese nm",
 "skip": null,
 "first_seen": "2026-11-27T05:01+10:00",
-"changed": "2026-11-27T05:01+10:00"
+"changed": "2026-11-30T23:42+10:00"
 },
 {
 "store": "gatekeepers",
@@ -32760,7 +32780,7 @@
 "store": "gatekeepers",
 "title": "Arcanine NO. 059 Promo CD Pokemon Japanese MP",
 "price": 20.0,
-"available": true,
+"available": false,
 "url": "https://gatekeeperstcg.com/products/arcanine-no-059-promo-cd-pokemon-japanese-mp-368593",
 "image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/4f32e5eb1d7ba6477d89a362c15cadcf.jpg?v=1795678966",
 "lang": "JP",
@@ -32774,7 +32794,7 @@
 "key": "JP|other|arcanine no. 059 promo cd pokemon japanese mp",
 "skip": null,
 "first_seen": "2026-11-27T05:01+10:00",
-"changed": "2026-11-27T05:01+10:00"
+"changed": "2026-11-30T23:42+10:00"
 },
 {
 "store": "gatekeepers",
@@ -33132,26 +33152,6 @@
 "product": null,
 "packs": 1,
 "key": "blister-single|Paldea Evolved",
-"skip": null,
-"first_seen": null,
-"changed": null
-},
-{
-"store": "gatekeepers",
-"title": "Pokemon: Brilliant Stars Sleeved Booster Pack",
-"price": 30.0,
-"available": true,
-"url": "https://gatekeeperstcg.com/products/pokemon-brilliant-stars-sleeved-booster-pack",
-"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/71v3Fk7Y4OL.jpg?v=1793263360",
-"lang": "EN",
-"auto_packs": null,
-"variant": null,
-"category": "blister-single",
-"set": "Brilliant Stars",
-"year": 2022,
-"product": null,
-"packs": 1,
-"key": "blister-single|Brilliant Stars",
 "skip": null,
 "first_seen": null,
 "changed": null
