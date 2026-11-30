@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T21:58+10:00",
+"updated": "2026-11-30T12:43+10:00",
 "listings": [
 {
 "store": "misty",
@@ -569,7 +569,7 @@
 {
 "store": "misty",
 "title": "Chilling Reign Booster Box",
-"price": 754.67,
+"price": 757.76,
 "available": true,
 "url": "https://mistyscollectables.com.au/sealed/product/chilling-reign-booster-box",
 "image": "https://images.scrydex.com/pokemon/swsh6-s2/large",
@@ -584,7 +584,7 @@
 "key": "box|Chilling Reign",
 "skip": null,
 "first_seen": null,
-"changed": "2026-11-29T12:06+10:00"
+"changed": "2026-11-30T12:43+10:00"
 },
 {
 "store": "misty",
@@ -997,26 +997,6 @@
 "product": null,
 "packs": 18,
 "key": "box|Mega Evolution|Enhanced",
-"skip": null,
-"first_seen": null,
-"changed": null
-},
-{
-"store": "misty",
-"title": "Mega Evolution Booster Box Case Enhanced with Box Topper (6 Booster Boxes)",
-"price": 2750.0,
-"available": true,
-"url": "https://mistyscollectables.com.au/sealed/product/mega-evolution-booster-box-case-enhanced-with-box-topper-6-booster-boxes",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmtwuplw5i5ll1sne1lr8zblc/art-6d255142.png",
-"lang": "EN",
-"auto_packs": null,
-"variant": null,
-"category": "case",
-"set": "Mega Evolution",
-"year": 2025,
-"product": null,
-"packs": 216,
-"key": "case|Mega Evolution",
 "skip": null,
 "first_seen": null,
 "changed": null
@@ -1604,7 +1584,7 @@
 {
 "store": "misty",
 "title": "Scarlet & Violet Booster Box",
-"price": 481.45,
+"price": 481.17,
 "available": true,
 "url": "https://mistyscollectables.com.au/sealed/product/scarlet-violet-booster-box-sv1-s2",
 "image": "https://images.scrydex.com/pokemon/sv1-s2/large",
@@ -1619,7 +1599,7 @@
 "key": "box|Scarlet & Violet",
 "skip": null,
 "first_seen": null,
-"changed": "2026-11-29T12:06+10:00"
+"changed": "2026-11-30T12:43+10:00"
 },
 {
 "store": "misty",
@@ -1804,7 +1784,7 @@
 {
 "store": "misty",
 "title": "Temporal Forces Booster Box",
-"price": 534.67,
+"price": 534.33,
 "available": true,
 "url": "https://mistyscollectables.com.au/sealed/product/temporal-forces-booster-box",
 "image": "https://images.scrydex.com/pokemon/sv5-s2/large",
@@ -1819,7 +1799,7 @@
 "key": "box|Temporal Forces",
 "skip": null,
 "first_seen": null,
-"changed": "2026-11-29T12:06+10:00"
+"changed": "2026-11-30T12:43+10:00"
 },
 {
 "store": "misty",
@@ -2074,10 +2054,10 @@
 {
 "store": "misty",
 "title": "XY 3-Pack Blister; Xerneas Promo with Pikachu Coin · (not mint, see photo)",
-"price": 475.0,
+"price": 499.95,
 "available": true,
-"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-xerneas-promo-with-pikachu-coin-2",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubzbdzn5xioah7qld0czzu3/art-d42cc85a.png",
+"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-xerneas-promo-with-pikachu-coin",
+"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubz904a5xigah7q79mj5xiv/art-540f3c06.png",
 "lang": "EN",
 "auto_packs": [
 {
@@ -2099,10 +2079,10 @@
 {
 "store": "misty",
 "title": "XY 3-Pack Blister; Xerneas Promo with Pikachu Coin · (not mint, see photo)",
-"price": 499.95,
+"price": 475.0,
 "available": true,
-"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-xerneas-promo-with-pikachu-coin",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubz904a5xigah7q79mj5xiv/art-540f3c06.png",
+"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-xerneas-promo-with-pikachu-coin-2",
+"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubzbdzn5xioah7qld0czzu3/art-d42cc85a.png",
 "lang": "EN",
 "auto_packs": [
 {
@@ -4054,10 +4034,10 @@
 {
 "store": "misty",
 "title": "Brilliant Stars Booster Box",
-"price": 949.0,
+"price": 889.81,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/brilliant-stars-booster-box",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmtrxa41w071m7vfqjtk2iusu/art-a220b297.png",
+"url": "https://mistyscollectables.com.au/sealed/product/brilliant-stars-booster-box-swsh9-s2",
+"image": "https://images.scrydex.com/pokemon/swsh9-s2/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -4074,10 +4054,10 @@
 {
 "store": "misty",
 "title": "Brilliant Stars Booster Box",
-"price": 889.81,
+"price": 949.0,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/brilliant-stars-booster-box-swsh9-s2",
-"image": "https://images.scrydex.com/pokemon/swsh9-s2/large",
+"url": "https://mistyscollectables.com.au/sealed/product/brilliant-stars-booster-box",
+"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmtrxa41w071m7vfqjtk2iusu/art-a220b297.png",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -7271,8 +7251,8 @@
 "title": "EX Trainer Kit 2 - Plusle & Minun",
 "price": null,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-2-plusle-minun",
-"image": "https://images.scrydex.com/pokemon/tk2a-s1/large",
+"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-2-plusle-minun-tk2b-s1",
+"image": "https://images.scrydex.com/pokemon/tk2b-s1/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -7291,8 +7271,8 @@
 "title": "EX Trainer Kit 2 - Plusle & Minun",
 "price": null,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-2-plusle-minun-tk2b-s1",
-"image": "https://images.scrydex.com/pokemon/tk2b-s1/large",
+"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-2-plusle-minun",
+"image": "https://images.scrydex.com/pokemon/tk2a-s1/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -11548,6 +11528,26 @@
 },
 {
 "store": "misty",
+"title": "Mega Evolution Booster Box Case Enhanced with Box Topper (6 Booster Boxes)",
+"price": 2750.0,
+"available": false,
+"url": "https://mistyscollectables.com.au/sealed/product/mega-evolution-booster-box-case-enhanced-with-box-topper-6-booster-boxes",
+"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmtwuplw5i5ll1sne1lr8zblc/art-6d255142.png",
+"lang": "EN",
+"auto_packs": null,
+"variant": null,
+"category": "case",
+"set": "Mega Evolution",
+"year": 2025,
+"product": null,
+"packs": 216,
+"key": "case|Mega Evolution",
+"skip": null,
+"first_seen": null,
+"changed": "2026-11-30T12:43+10:00"
+},
+{
+"store": "misty",
 "title": "Mega Evolution Booster Bundle",
 "price": 108.44,
 "available": false,
@@ -13549,10 +13549,10 @@
 {
 "store": "misty",
 "title": "Phantom Forces Booster Box",
-"price": 22000.0,
+"price": null,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/phantom-forces-booster-box",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmu1tukuhi02aeb5bogd2saa4/art-3a403ca5.png",
+"url": "https://mistyscollectables.com.au/sealed/product/phantom-forces-booster-box-xy4-s3",
+"image": "https://images.scrydex.com/pokemon/xy4-s3/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -13569,10 +13569,10 @@
 {
 "store": "misty",
 "title": "Phantom Forces Booster Box",
-"price": null,
+"price": 22000.0,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/phantom-forces-booster-box-xy4-s3",
-"image": "https://images.scrydex.com/pokemon/xy4-s3/large",
+"url": "https://mistyscollectables.com.au/sealed/product/phantom-forces-booster-box",
+"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmu1tukuhi02aeb5bogd2saa4/art-3a403ca5.png",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -19726,8 +19726,8 @@
 "title": "XY 3-Pack Blister with Groudon Pin · (not mint, see photo)",
 "price": 1000.0,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-with-groudon-pin-2",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubzqyr15xk2ah7qyzvs1dpa/art-e67e3f94.png",
+"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-with-groudon-pin",
+"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubzpg3n5xjuah7qrjl1jb8r/art-7be46e5a.png",
 "lang": "EN",
 "auto_packs": [
 {
@@ -19751,8 +19751,8 @@
 "title": "XY 3-Pack Blister with Groudon Pin · (not mint, see photo)",
 "price": 1000.0,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-with-groudon-pin",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubzpg3n5xjuah7qrjl1jb8r/art-7be46e5a.png",
+"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-with-groudon-pin-2",
+"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubzqyr15xk2ah7qyzvs1dpa/art-e67e3f94.png",
 "lang": "EN",
 "auto_packs": [
 {
@@ -21660,26 +21660,6 @@
 "skip": null,
 "first_seen": "2026-11-22T21:26+10:00",
 "changed": "2026-11-22T21:26+10:00"
-},
-{
-"store": "eden",
-"title": "Pokemon - Ninja Spinner Korean Booster Singke",
-"price": 4.0,
-"available": true,
-"url": "https://www.edenhunter.com.au/product/pokemon-ninja-spinner-korean-booster-singke/XZYR7VUG2XHZSYT7VY37PNVE",
-"image": "https://140825015.cdn6.editmysite.com/uploads/1/4/0/8/140825015/AMZQ737RTLR2346Y743S4YFB.jpeg",
-"lang": "KOR",
-"auto_packs": null,
-"variant": null,
-"category": "pack",
-"set": null,
-"year": null,
-"product": null,
-"packs": 1,
-"key": "KOR|pack|pokemon - ninja spinner korean booster singke",
-"skip": null,
-"first_seen": "2026-11-29T03:34+10:00",
-"changed": "2026-11-29T03:34+10:00"
 },
 {
 "store": "sidequest",
@@ -29270,7 +29250,7 @@
 "store": "everson",
 "title": "Pokémon TCG: Mega Evolution - Flowing Fists Booster Box",
 "price": 320.0,
-"available": false,
+"available": true,
 "url": "https://eetcg.com.au/products/pokemon-tcg-mega-evolution-flowing-fists-booster",
 "image": "https://cdn.shopify.com/s/files/1/0417/0219/5361/files/Pokemon-TCG-Mega-Evolution_Flowing-Fists-Booster-Display_EN.jpg?v=1795134725",
 "lang": "EN",
@@ -29284,7 +29264,7 @@
 "key": "box|Mega Evolution",
 "skip": null,
 "first_seen": "2026-11-20T12:20+10:00",
-"changed": "2026-11-24T15:20+10:00"
+"changed": "2026-11-30T12:43+10:00"
 },
 {
 "store": "everson",
