@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T19:57+10:00",
+ "updated": "2026-12-03T02:49+10:00",
  "stores": {
   "misty": {
    "ok": true,
@@ -23,13 +23,13 @@
   },
   "raptor": {
    "ok": true,
-   "found": 401,
-   "kept": 306
+   "found": 409,
+   "kept": 310
   },
   "everson": {
    "ok": true,
-   "found": 11,
-   "kept": 10
+   "found": 12,
+   "kept": 11
   },
   "dorky": {
    "ok": true,
@@ -43,8 +43,8 @@
   },
   "gatekeepers": {
    "ok": true,
-   "found": 257,
-   "kept": 54
+   "found": 258,
+   "kept": 55
   }
  }
 }
