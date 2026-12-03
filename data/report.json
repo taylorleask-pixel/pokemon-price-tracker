@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T02:49+10:00",
+ "updated": "2026-12-04T07:00+10:00",
  "stores": {
   "misty": {
    "ok": true,
@@ -8,12 +8,12 @@
   },
   "evo": {
    "ok": true,
-   "found": 54,
+   "found": 55,
    "kept": 34
   },
   "eden": {
    "ok": true,
-   "found": 70,
+   "found": 69,
    "kept": 40
   },
   "sidequest": {
@@ -33,8 +33,8 @@
   },
   "dorky": {
    "ok": true,
-   "found": 39,
-   "kept": 30
+   "found": 40,
+   "kept": 31
   },
   "jojos": {
    "ok": true,
@@ -43,8 +43,8 @@
   },
   "gatekeepers": {
    "ok": true,
-   "found": 258,
-   "kept": 55
+   "found": 276,
+   "kept": 73
   }
  }
 }
