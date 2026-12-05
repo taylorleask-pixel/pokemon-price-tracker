@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05T12:41+10:00",
+"updated": "2026-12-05T21:14+10:00",
 "listings": [
 {
 "store": "evo-flinders",
@@ -480,6 +480,15 @@
 },
 {
 "store": "mint",
+"card": 106,
+"title": "Gengar TG06/TG30 (SWSH11: Lost Origin Trainer Gallery) - Holofoil",
+"condition": "NM",
+"price": 85.0,
+"available": false,
+"url": "https://mintcollectables.com.au/products/gengar-tg06-tg30-swsh11-lost-origin-trainer-gallery-holofoil-1?variant=53852480045220"
+},
+{
+"store": "mint",
 "card": 30,
 "title": "Gengar GL 40/111 (Rising Rivals)",
 "condition": "NM",
@@ -756,6 +765,15 @@
 "price": 25.0,
 "available": false,
 "url": "https://mintcollectables.com.au/products/gengar-v-156-264-swsh08-fusion-strike-holofoil-1?variant=57615501263012"
+},
+{
+"store": "mint",
+"card": 52,
+"title": "Gengar and Mimikyu GX 53/181 (SM - Team Up) - Holofoil",
+"condition": "NM",
+"price": 500.0,
+"available": false,
+"url": "https://mintcollectables.com.au/products/gengar-and-mimikyu-gx-53-181-sm-team-up-holofoil?variant=51437341540516"
 },
 {
 "store": "mint",
@@ -1143,15 +1161,6 @@
 "price": 140.0,
 "available": false,
 "url": "https://mintcollectables.com.au/products/mimikyu-v-tg16-tg30-swsh09-brilliant-stars-trainer-gallery-holofoil?variant=51405612089508"
-},
-{
-"store": "mint",
-"card": 52,
-"title": "Gengar and Mimikyu GX 53/181 (SM - Team Up) - Holofoil",
-"condition": "NM",
-"price": 500.0,
-"available": false,
-"url": "https://mintcollectables.com.au/products/gengar-and-mimikyu-gx-53-181-sm-team-up-holofoil?variant=51437341540516"
 },
 {
 "store": "mint",
@@ -2229,7 +2238,7 @@
 "card": 41,
 "title": "Gengar EX (114/119) [XY: Phantom Forces]",
 "condition": "Damaged Holofoil",
-"price": 824.25,
+"price": 856.5,
 "available": false,
 "url": "https://www.cardhouse.com.au/products/gengar-ex-114-119-xy-phantom-forces?variant=42394992509119"
 },
@@ -2400,7 +2409,7 @@
 "card": 71,
 "title": "Gengar (066/196) [Prize Pack Series Three]",
 "condition": "Near Mint",
-"price": 46.5,
+"price": 50.0,
 "available": false,
 "url": "https://www.cardhouse.com.au/products/gengar-066-196-prize-pack-series-three?variant=42508203196607"
 },
@@ -2707,37 +2716,37 @@
 "ok": true,
 "count": 7,
 "cards": 7,
-"checked": "2026-12-05T12:41+10:00"
+"checked": "2026-12-05T21:14+10:00"
 },
 "evo-orion": {
 "ok": true,
 "count": 31,
 "cards": 31,
-"checked": "2026-12-05T12:41+10:00"
+"checked": "2026-12-05T21:14+10:00"
 },
 "mint": {
 "ok": true,
-"count": 96,
+"count": 97,
 "cards": 52,
-"checked": "2026-12-05T12:41+10:00"
+"checked": "2026-12-05T21:14+10:00"
 },
 "misty": {
 "ok": true,
 "count": 72,
 "cards": 72,
-"checked": "2026-12-05T12:41+10:00"
+"checked": "2026-12-05T21:14+10:00"
 },
 "raptor": {
 "ok": true,
 "count": 22,
 "cards": 18,
-"checked": "2026-12-05T12:41+10:00"
+"checked": "2026-12-05T21:14+10:00"
 },
 "card-house": {
 "ok": true,
 "count": 64,
 "cards": 64,
-"checked": "2026-12-05T12:41+10:00"
+"checked": "2026-12-05T21:14+10:00"
 }
 }
 }

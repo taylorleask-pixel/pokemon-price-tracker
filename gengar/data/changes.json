@@ -1,6 +1,26 @@
 {
 "events": [
 {
+"time": "2026-12-05T21:14+10:00",
+"store": "card-house",
+"card": 41,
+"condition": "Damaged Holofoil",
+"price": 856.5,
+"url": "https://www.cardhouse.com.au/products/gengar-ex-114-119-xy-phantom-forces?variant=42394992509119",
+"type": "price-up",
+"old": 824.25
+},
+{
+"time": "2026-12-05T21:14+10:00",
+"store": "card-house",
+"card": 71,
+"condition": "Near Mint",
+"price": 50.0,
+"url": "https://www.cardhouse.com.au/products/gengar-066-196-prize-pack-series-three?variant=42508203196607",
+"type": "price-up",
+"old": 46.5
+},
+{
 "time": "2026-12-05T12:41+10:00",
 "store": "evo-flinders",
 "card": 87,
