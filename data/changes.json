@@ -1,6 +1,28 @@
 {
-"updated": "2026-12-05T12:55+10:00",
+"updated": "2026-12-05T21:59+10:00",
 "events": [
+{
+"time": "2026-12-05T21:59+10:00",
+"store": "raptor",
+"key": "other|Mega Zygarde ex Premium Collection",
+"title": "Pokémon TCG Mega Zygarde ex Premium Collection",
+"url": "https://raptorgames.com/products/pokemon-tcg-mega-zygarde-ex-premium-collection",
+"category": "other",
+"lang": "EN",
+"type": "in-stock",
+"new": 85.0
+},
+{
+"time": "2026-12-05T21:59+10:00",
+"store": "evo",
+"key": "pack|Brilliant Stars",
+"title": "Pokemon TCG: Brilliant Stars Booster Pack",
+"url": "https://www.evogames.com.au/product/pokemon-tcg-brilliant-stars-booster-pack/268",
+"category": "pack",
+"lang": "EN",
+"type": "removed",
+"old": 28.0
+},
 {
 "time": "2026-12-05T12:55+10:00",
 "store": "misty",
