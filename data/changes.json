@@ -1,6 +1,41 @@
 {
-"updated": "2026-12-05T21:59+10:00",
+"updated": "2026-12-06T12:21+10:00",
 "events": [
+{
+"time": "2026-12-06T12:21+10:00",
+"store": "misty",
+"key": "box|Scarlet & Violet",
+"title": "Scarlet & Violet Booster Box",
+"url": "https://mistyscollectables.com.au/sealed/product/scarlet-violet-booster-box-sv1-s2",
+"category": "box",
+"lang": "EN",
+"type": "price-up",
+"old": 483.14,
+"new": 485.47
+},
+{
+"time": "2026-12-06T12:21+10:00",
+"store": "misty",
+"key": "box|Temporal Forces",
+"title": "Temporal Forces Booster Box",
+"url": "https://mistyscollectables.com.au/sealed/product/temporal-forces-booster-box",
+"category": "box",
+"lang": "EN",
+"type": "price-down",
+"old": 530.96,
+"new": 530.1
+},
+{
+"time": "2026-12-06T12:21+10:00",
+"store": "raptor",
+"key": "etb|Evolving Skies",
+"title": "Pokemon TCG: Evolving Skies Elite Trainer Box (Assorted)",
+"url": "https://raptorgames.com/products/pokemon-tcg-evolving-skies-elite-trainer-box",
+"category": "etb",
+"lang": "EN",
+"type": "sold-out",
+"old": 850.0
+},
 {
 "time": "2026-12-05T21:59+10:00",
 "store": "raptor",

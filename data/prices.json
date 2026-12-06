@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05T21:59+10:00",
+"updated": "2026-12-06T12:21+10:00",
 "listings": [
 {
 "store": "misty",
@@ -1404,7 +1404,7 @@
 {
 "store": "misty",
 "title": "Scarlet & Violet Booster Box",
-"price": 483.14,
+"price": 485.47,
 "available": true,
 "url": "https://mistyscollectables.com.au/sealed/product/scarlet-violet-booster-box-sv1-s2",
 "image": "https://images.scrydex.com/pokemon/sv1-s2/large",
@@ -1419,7 +1419,7 @@
 "key": "box|Scarlet & Violet",
 "skip": null,
 "first_seen": null,
-"changed": "2026-12-05T12:55+10:00"
+"changed": "2026-12-06T12:21+10:00"
 },
 {
 "store": "misty",
@@ -1584,7 +1584,7 @@
 {
 "store": "misty",
 "title": "Temporal Forces Booster Box",
-"price": 530.96,
+"price": 530.1,
 "available": true,
 "url": "https://mistyscollectables.com.au/sealed/product/temporal-forces-booster-box",
 "image": "https://images.scrydex.com/pokemon/sv5-s2/large",
@@ -1599,7 +1599,7 @@
 "key": "box|Temporal Forces",
 "skip": null,
 "first_seen": null,
-"changed": "2026-12-05T12:55+10:00"
+"changed": "2026-12-06T12:21+10:00"
 },
 {
 "store": "misty",
@@ -2824,10 +2824,10 @@
 {
 "store": "misty",
 "title": "Black Bolt Elite Trainer Box",
-"price": 261.8,
+"price": 299.0,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/black-bolt-elite-trainer-box-zsv10pt5-s3",
-"image": "https://images.scrydex.com/pokemon/zsv10pt5-s3/large",
+"url": "https://mistyscollectables.com.au/sealed/product/black-bolt-elite-trainer-box",
+"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmtrxj8jb07317vfqbvxkatz1/art-7dcbcfb4.png",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -2844,10 +2844,10 @@
 {
 "store": "misty",
 "title": "Black Bolt Elite Trainer Box",
-"price": 299.0,
+"price": 261.8,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/black-bolt-elite-trainer-box",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmtrxj8jb07317vfqbvxkatz1/art-7dcbcfb4.png",
+"url": "https://mistyscollectables.com.au/sealed/product/black-bolt-elite-trainer-box-zsv10pt5-s3",
+"image": "https://images.scrydex.com/pokemon/zsv10pt5-s3/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -6926,8 +6926,8 @@
 "title": "EX Trainer Kit - Latias & Latios",
 "price": null,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-latias-latios-tk1b-s1",
-"image": "https://images.scrydex.com/pokemon/tk1b-s1/large",
+"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-latias-latios",
+"image": "https://images.scrydex.com/pokemon/tk1a-s1/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -6946,8 +6946,8 @@
 "title": "EX Trainer Kit - Latias & Latios",
 "price": null,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-latias-latios",
-"image": "https://images.scrydex.com/pokemon/tk1a-s1/large",
+"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-latias-latios-tk1b-s1",
+"image": "https://images.scrydex.com/pokemon/tk1b-s1/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -6966,8 +6966,8 @@
 "title": "EX Trainer Kit 2 - Plusle & Minun",
 "price": null,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-2-plusle-minun",
-"image": "https://images.scrydex.com/pokemon/tk2a-s1/large",
+"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-2-plusle-minun-tk2b-s1",
+"image": "https://images.scrydex.com/pokemon/tk2b-s1/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -6986,8 +6986,8 @@
 "title": "EX Trainer Kit 2 - Plusle & Minun",
 "price": null,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-2-plusle-minun-tk2b-s1",
-"image": "https://images.scrydex.com/pokemon/tk2b-s1/large",
+"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-2-plusle-minun",
+"image": "https://images.scrydex.com/pokemon/tk2a-s1/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -7774,26 +7774,6 @@
 {
 "store": "misty",
 "title": "Fusion Strike Build & Battle Stadium",
-"price": 474.74,
-"available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/fusion-strike-build-battle-stadium-swsh8-s8",
-"image": "https://images.scrydex.com/pokemon/swsh8-s8/large",
-"lang": "EN",
-"auto_packs": null,
-"variant": null,
-"category": "other",
-"set": "Fusion Strike",
-"year": 2021,
-"product": "Fusion Strike Build & Battle Stadium",
-"packs": 12,
-"key": "other|Fusion Strike Build & Battle Stadium",
-"skip": null,
-"first_seen": null,
-"changed": null
-},
-{
-"store": "misty",
-"title": "Fusion Strike Build & Battle Stadium",
 "price": 449.0,
 "available": false,
 "url": "https://mistyscollectables.com.au/sealed/product/fusion-strike-build-battle-stadium",
@@ -7810,6 +7790,26 @@
 "skip": null,
 "first_seen": null,
 "changed": "2026-11-19T21:41+10:00"
+},
+{
+"store": "misty",
+"title": "Fusion Strike Build & Battle Stadium",
+"price": 474.74,
+"available": false,
+"url": "https://mistyscollectables.com.au/sealed/product/fusion-strike-build-battle-stadium-swsh8-s8",
+"image": "https://images.scrydex.com/pokemon/swsh8-s8/large",
+"lang": "EN",
+"auto_packs": null,
+"variant": null,
+"category": "other",
+"set": "Fusion Strike",
+"year": 2021,
+"product": "Fusion Strike Build & Battle Stadium",
+"packs": 12,
+"key": "other|Fusion Strike Build & Battle Stadium",
+"skip": null,
+"first_seen": null,
+"changed": null
 },
 {
 "store": "misty",
@@ -22520,7 +22520,7 @@
 "store": "raptor",
 "title": "Pokemon TCG: Evolving Skies Elite Trainer Box (Assorted)",
 "price": 850.0,
-"available": true,
+"available": false,
 "url": "https://raptorgames.com/products/pokemon-tcg-evolving-skies-elite-trainer-box",
 "image": "https://cdn.shopify.com/s/files/1/0602/7021/5324/files/Evolving_Skies_ETB_500x_c858ad79-cbc5-43fa-bb52-6ccbe4f04583.webp?v=1792647512",
 "lang": "EN",
@@ -22534,7 +22534,7 @@
 "key": "etb|Evolving Skies",
 "skip": null,
 "first_seen": null,
-"changed": "2026-12-03T02:49+10:00"
+"changed": "2026-12-06T12:21+10:00"
 },
 {
 "store": "raptor",
