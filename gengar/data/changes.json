@@ -1,6 +1,80 @@
 {
 "events": [
 {
+"time": "2026-12-06T20:58+10:00",
+"store": "evo-flinders",
+"card": 98,
+"condition": "LP",
+"price": 113.0,
+"url": "https://www.evogamescards.com.au/products/mimikyu-v-tg16-tg30-swsh09-brilliant-stars-trainer-gallery-holofoil?variant=50806700966050",
+"type": "new"
+},
+{
+"time": "2026-12-06T20:58+10:00",
+"store": "evo-orion",
+"card": 47,
+"condition": "LP",
+"price": 64.5,
+"url": "https://www.evogamesorion.com.au/products/gengar-35-83-generations-holofoil?variant=68883766280413",
+"type": "new"
+},
+{
+"time": "2026-12-06T20:58+10:00",
+"store": "card-house",
+"card": 42,
+"condition": "Lightly Played Holofoil",
+"price": 940.5,
+"url": "https://www.cardhouse.com.au/products/m-gengar-ex-121-119-xy-phantom-forces?variant=42394996670655",
+"type": "price-up",
+"old": 904.95
+},
+{
+"time": "2026-12-06T20:58+10:00",
+"store": "card-house",
+"card": 26,
+"condition": "Near Mint",
+"price": 181.0,
+"url": "https://www.cardhouse.com.au/products/gengar-27-130-diamond-pearl-base-set?variant=42393628180671",
+"type": "price-up",
+"old": 171.5
+},
+{
+"time": "2026-12-06T20:58+10:00",
+"store": "evo-orion",
+"card": 114,
+"condition": "NM",
+"price": 3.5,
+"url": "https://www.evogamesorion.com.au/products/gengar-ex-090-128-me-30th-celebration-holofoil?variant=48735294095581",
+"type": "removed"
+},
+{
+"time": "2026-12-06T20:58+10:00",
+"store": "evo-orion",
+"card": 103,
+"condition": "NM",
+"price": 5.0,
+"url": "https://www.evogamesorion.com.au/products/gengar-2021-copyright-date-057-198-trick-or-trade-booster-bundle-holofoil?variant=68210723815645",
+"type": "removed"
+},
+{
+"time": "2026-12-06T20:58+10:00",
+"store": "misty",
+"card": 47,
+"condition": "",
+"price": 81.77,
+"url": "https://mistyscollectables.com.au/cards/cmqz5fiwd59at11fkrh7cg7rp",
+"type": "removed"
+},
+{
+"time": "2026-12-06T20:58+10:00",
+"store": "misty",
+"card": 48,
+"condition": "",
+"price": 100.65,
+"url": "https://mistyscollectables.com.au/cards/cmqz5fiwd59at11fkrh7cg7rp",
+"type": "removed"
+},
+{
 "time": "2026-12-06T11:55+10:00",
 "store": "evo-flinders",
 "card": 87,
