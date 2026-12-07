@@ -439,7 +439,8 @@
   "en|sv08.5|sv08.5-085": "r",
   "en|me06|me06-103": "n",
   "en|sv08.5|sv08.5-025": "h",
-  "en|sv08.5|sv08.5-005": "h"
+  "en|sv08.5|sv08.5-005": "h",
+  "en|sv08.5|sv08.5-080": "h"
  },
  "had": {},
  "log": [
@@ -5312,7 +5313,17 @@
    "name": "Leafeon",
    "n": "005",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:49:25.823Z",
+   "k": "en|sv08.5|sv08.5-080",
+   "a": "added",
+   "v": "h",
+   "from": "",
+   "name": "Dudunsparce",
+   "n": "080",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:49:17.765Z"
+ "updated": "2026-12-07T23:49:28.277Z"
 }
