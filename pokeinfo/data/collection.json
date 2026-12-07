@@ -268,7 +268,8 @@
   "en|me06|me06-054": "n",
   "en|me06|me06-038": "n",
   "en|me06|me06-007": "n",
-  "en|me06|me06-043": "n"
+  "en|me06|me06-043": "n",
+  "en|sv10|sv10-164": "n"
  },
  "had": {},
  "log": [
@@ -3231,7 +3232,17 @@
    "name": "Drowzee",
    "n": "043",
    "set": "Delta Reign"
+  },
+  {
+   "t": "2026-12-07T23:01:26.959Z",
+   "k": "en|sv10|sv10-164",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Energy Recycler",
+   "n": "164",
+   "set": "Destined Rivals"
   }
  ],
- "updated": "2026-12-07T22:59:28.868Z"
+ "updated": "2026-12-07T23:01:29.090Z"
 }
