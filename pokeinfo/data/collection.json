@@ -337,7 +337,8 @@
   "en|me06|me06-086": "n",
   "en|me06|me06-075": "h",
   "en|me06|me06-019": "h",
-  "en|me06|me06-053": "h"
+  "en|me06|me06-053": "h",
+  "en|sv10|sv10-056": "h"
  },
  "had": {},
  "log": [
@@ -4090,7 +4091,17 @@
    "name": "Groudon",
    "n": "053",
    "set": "Delta Reign"
+  },
+  {
+   "t": "2026-12-07T23:30:21.266Z",
+   "k": "en|sv10|sv10-056",
+   "a": "added",
+   "v": "h",
+   "from": "",
+   "name": "Gorebyss",
+   "n": "056",
+   "set": "Destined Rivals"
   }
  ],
- "updated": "2026-12-07T23:30:07.185Z"
+ "updated": "2026-12-07T23:30:23.459Z"
 }
