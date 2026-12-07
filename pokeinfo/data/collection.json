@@ -318,7 +318,8 @@
   "en|me06|me06-055": "n",
   "en|me06|me06-054": "n",
   "en|me06|me06-073": "n",
-  "en|me06|me06-042": "n"
+  "en|me06|me06-042": "n",
+  "en|sv10|sv10-022": "n"
  },
  "had": {},
  "log": [
@@ -3871,7 +3872,17 @@
    "name": "Miraidon",
    "n": "042",
    "set": "Delta Reign"
+  },
+  {
+   "t": "2026-12-07T23:23:35.043Z",
+   "k": "en|sv10|sv10-022",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Dolliv",
+   "n": "022",
+   "set": "Destined Rivals"
   }
  ],
- "updated": "2026-12-07T23:22:56.767Z"
+ "updated": "2026-12-07T23:23:37.403Z"
 }
