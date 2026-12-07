@@ -382,7 +382,8 @@
   "en|sv08.5|sv08.5-001": "n",
   "en|sv08.5|sv08.5-021": "n",
   "en|sv08.5|sv08.5-112": "n",
-  "en|sv08.5|sv08.5-088": "n"
+  "en|sv08.5|sv08.5-088": "n",
+  "en|sv08.5|sv08.5-109": "n"
  },
  "had": {},
  "log": [
@@ -4585,7 +4586,17 @@
    "name": "Furfrou",
    "n": "088",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:38:47.585Z",
+   "k": "en|sv08.5|sv08.5-109",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Friends in Paldea",
+   "n": "109",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:38:36.830Z"
+ "updated": "2026-12-07T23:38:49.869Z"
 }
