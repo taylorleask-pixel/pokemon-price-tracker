@@ -373,7 +373,8 @@
   "en|sv08.5|sv08.5-087": "n",
   "en|sv08.5|sv08.5-121": "n",
   "en|sv08.5|sv08.5-093": "n",
-  "en|sv08.5|sv08.5-050": "n"
+  "en|sv08.5|sv08.5-050": "n",
+  "en|sv08.5|sv08.5-019": "n"
  },
  "had": {},
  "log": [
@@ -4486,7 +4487,17 @@
    "name": "Riolu",
    "n": "050",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:36:42.237Z",
+   "k": "en|sv08.5|sv08.5-019",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Slowking",
+   "n": "019",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:36:35.493Z"
+ "updated": "2026-12-07T23:36:44.392Z"
 }
