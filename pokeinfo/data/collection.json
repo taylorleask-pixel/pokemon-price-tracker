@@ -341,7 +341,8 @@
   "en|sv10|sv10-056": "h",
   "en|sv10|sv10-096": "h",
   "en|sv10|sv10-137": "n",
-  "en|sv08.5|sv08.5-062": "n"
+  "en|sv08.5|sv08.5-062": "n",
+  "en|sv08.5|sv08.5-016": "n"
  },
  "had": {},
  "log": [
@@ -4134,7 +4135,17 @@
    "name": "Houndour",
    "n": "062",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:31:11.620Z",
+   "k": "en|sv08.5|sv08.5-016",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Pyroar",
+   "n": "016",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:31:05.681Z"
+ "updated": "2026-12-07T23:31:13.748Z"
 }
