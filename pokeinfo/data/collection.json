@@ -387,7 +387,8 @@
   "en|sv08.5|sv08.5-089": "n",
   "en|sv08.5|sv08.5-114": "n",
   "en|sv08.5|sv08.5-086": "n",
-  "en|sv08.5|sv08.5-084": "n"
+  "en|sv08.5|sv08.5-084": "n",
+  "en|sv08.5|sv08.5-071": "n"
  },
  "had": {},
  "log": [
@@ -4640,7 +4641,17 @@
    "name": "Lopunny",
    "n": "084",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:39:22.961Z",
+   "k": "en|sv08.5|sv08.5-071",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Dreepy",
+   "n": "071",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:39:16.568Z"
+ "updated": "2026-12-07T23:39:25.170Z"
 }
