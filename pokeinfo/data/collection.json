@@ -403,7 +403,8 @@
   "en|me02.5|me02.5-144": "n",
   "en|me02.5|me02.5-185": "n",
   "en|me02.5|me02.5-151": "n",
-  "en|me02.5|me02.5-019": "h"
+  "en|me02.5|me02.5-019": "h",
+  "en|me02.5|me02.5-109": "n"
  },
  "had": {},
  "log": [
@@ -4816,7 +4817,17 @@
    "name": "Team Rocket's Spidops",
    "n": "019",
    "set": "Ascended Heroes"
+  },
+  {
+   "t": "2026-12-07T23:42:09.607Z",
+   "k": "en|me02.5|me02.5-109",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Cynthia's Gible",
+   "n": "109",
+   "set": "Ascended Heroes"
   }
  ],
- "updated": "2026-12-07T23:42:05.933Z"
+ "updated": "2026-12-07T23:42:12.077Z"
 }
