@@ -388,7 +388,8 @@
   "en|sv08.5|sv08.5-114": "n",
   "en|sv08.5|sv08.5-086": "n",
   "en|sv08.5|sv08.5-084": "n",
-  "en|sv08.5|sv08.5-071": "n"
+  "en|sv08.5|sv08.5-071": "n",
+  "en|me02.5|me02.5-011": "n"
  },
  "had": {},
  "log": [
@@ -4651,7 +4652,17 @@
    "name": "Dreepy",
    "n": "071",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:39:48.281Z",
+   "k": "en|me02.5|me02.5-011",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Wurmple",
+   "n": "011",
+   "set": "Ascended Heroes"
   }
  ],
- "updated": "2026-12-07T23:39:25.170Z"
+ "updated": "2026-12-07T23:39:50.463Z"
 }
