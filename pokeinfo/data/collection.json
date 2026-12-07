@@ -259,7 +259,7 @@
   "en|me06|me06-048": "n",
   "en|me06|me06-071": "n",
   "en|me06|me06-102": "n",
-  "en|me06|me06-016": "n",
+  "en|me06|me06-016": "nr",
   "en|me06|me06-068": "n",
   "en|me06|me06-083": "n",
   "en|me06|me06-056": "n",
@@ -3337,7 +3337,17 @@
    "name": "Jolteon",
    "n": "032",
    "set": "Delta Reign"
+  },
+  {
+   "t": "2026-12-07T23:10:28.453Z",
+   "k": "en|me06|me06-016",
+   "a": "versions",
+   "v": "nr",
+   "from": "n",
+   "name": "Dolliv",
+   "n": "016",
+   "set": "Delta Reign"
   }
  ],
- "updated": "2026-12-07T23:10:26.200Z"
+ "updated": "2026-12-07T23:10:30.597Z"
 }
