@@ -302,7 +302,8 @@
   "en|me06|me06-015": "n",
   "en|me06|me06-001": "n",
   "en|sv10|sv10-094": "n",
-  "en|sv10|sv10-015": "n"
+  "en|sv10|sv10-015": "n",
+  "en|sv10|sv10-172": "n"
  },
  "had": {},
  "log": [
@@ -3695,7 +3696,17 @@
    "name": "Team Rocket's Blipbug",
    "n": "015",
    "set": "Destined Rivals"
+  },
+  {
+   "t": "2026-12-07T23:18:34.178Z",
+   "k": "en|sv10|sv10-172",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Team Rocket's Bother-Bot",
+   "n": "172",
+   "set": "Destined Rivals"
   }
  ],
- "updated": "2026-12-07T23:18:21.336Z"
+ "updated": "2026-12-07T23:18:36.392Z"
 }
