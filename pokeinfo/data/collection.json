@@ -273,8 +273,7 @@
   "en|sv10|sv10-059": "n",
   "en|sv10|sv10-006": "n",
   "en|sv10|sv10-107": "n",
-  "en|sv10|sv10-132": "n",
-  "en|me06|me06-032": "n"
+  "en|sv10|sv10-132": "n"
  },
  "had": {},
  "log": [
@@ -3317,7 +3316,17 @@
    "name": "Magmortar",
    "n": "021",
    "set": "Delta Reign"
+  },
+  {
+   "t": "2026-12-07T23:10:04.641Z",
+   "k": "en|me06|me06-032",
+   "a": "removed",
+   "v": "",
+   "from": "n",
+   "name": "Jolteon",
+   "n": "032",
+   "set": "Delta Reign"
   }
  ],
- "updated": "2026-12-07T23:09:49.944Z"
+ "updated": "2026-12-07T23:10:07.001Z"
 }
