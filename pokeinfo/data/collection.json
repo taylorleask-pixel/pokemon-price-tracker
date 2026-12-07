@@ -429,7 +429,8 @@
   "en|me02.5|me02.5-124": "n",
   "en|me02.5|me02.5-123": "n",
   "en|me02.5|me02.5-093": "n",
-  "en|sv08.5|sv08.5-094": "r"
+  "en|sv08.5|sv08.5-094": "r",
+  "en|sv08.5|sv08.5-106": "r"
  },
  "had": {},
  "log": [
@@ -5112,7 +5113,17 @@
    "name": "Area Zero Underdepths",
    "n": "094",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:46:20.487Z",
+   "k": "en|sv08.5|sv08.5-106",
+   "a": "added",
+   "v": "r",
+   "from": "",
+   "name": "Earthen Vessel",
+   "n": "106",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:46:16.357Z"
+ "updated": "2026-12-07T23:46:22.965Z"
 }
