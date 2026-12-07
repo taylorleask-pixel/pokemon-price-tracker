@@ -411,7 +411,8 @@
   "en|me02.5|me02.5-211": "n",
   "en|me02.5|me02.5-181": "n",
   "en|me02.5|me02.5-134": "n",
-  "en|me02.5|me02.5-168": "n"
+  "en|me02.5|me02.5-168": "n",
+  "en|me02.5|me02.5-007": "n"
  },
  "had": {},
  "log": [
@@ -4904,7 +4905,17 @@
    "name": "Larry's Starly",
    "n": "168",
    "set": "Ascended Heroes"
+  },
+  {
+   "t": "2026-12-07T23:43:04.342Z",
+   "k": "en|me02.5|me02.5-007",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Erika's Tangela",
+   "n": "007",
+   "set": "Ascended Heroes"
   }
  ],
- "updated": "2026-12-07T23:43:00.621Z"
+ "updated": "2026-12-07T23:43:06.549Z"
 }
