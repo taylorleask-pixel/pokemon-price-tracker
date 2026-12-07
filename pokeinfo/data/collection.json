@@ -358,7 +358,8 @@
   "en|sv08.5|sv08.5-068": "n",
   "en|sv08.5|sv08.5-105": "n",
   "en|sv08.5|sv08.5-072": "n",
-  "en|sv08.5|sv08.5-069": "n"
+  "en|sv08.5|sv08.5-069": "n",
+  "en|sv08.5|sv08.5-125": "n"
  },
  "had": {},
  "log": [
@@ -4321,7 +4322,17 @@
    "name": "Duraludon",
    "n": "069",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:33:37.354Z",
+   "k": "en|sv08.5|sv08.5-125",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Professor's Research",
+   "n": "125",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:33:29.020Z"
+ "updated": "2026-12-07T23:33:39.534Z"
 }
