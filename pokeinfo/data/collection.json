@@ -414,7 +414,8 @@
   "en|me02.5|me02.5-168": "n",
   "en|me02.5|me02.5-007": "n",
   "en|me02.5|me02.5-156": "n",
-  "en|me02.5|me02.5-100": "n"
+  "en|me02.5|me02.5-100": "n",
+  "en|me02.5|me02.5-020": "n"
  },
  "had": {},
  "log": [
@@ -4947,7 +4948,17 @@
    "name": "Team Rocket's Diglett",
    "n": "100",
    "set": "Ascended Heroes"
+  },
+  {
+   "t": "2026-12-07T23:43:58.009Z",
+   "k": "en|me02.5|me02.5-020",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Charmander",
+   "n": "020",
+   "set": "Ascended Heroes"
   }
  ],
- "updated": "2026-12-07T23:43:52.382Z"
+ "updated": "2026-12-07T23:44:00.218Z"
 }
