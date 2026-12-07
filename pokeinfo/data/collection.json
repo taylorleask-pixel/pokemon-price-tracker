@@ -314,7 +314,8 @@
   "en|sv10|sv10-055": "n",
   "en|sv10|sv10-001": "n",
   "en|me06|me06-072": "n",
-  "en|me06|me06-090": "n"
+  "en|me06|me06-090": "n",
+  "en|me06|me06-101": "n"
  },
  "had": {},
  "log": [
@@ -3827,7 +3828,17 @@
    "name": "Adventure Lantern",
    "n": "090",
    "set": "Delta Reign"
+  },
+  {
+   "t": "2026-12-07T23:22:02.238Z",
+   "k": "en|me06|me06-101",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Tasty Rice Ball",
+   "n": "101",
+   "set": "Delta Reign"
   }
  ],
- "updated": "2026-12-07T23:21:56.845Z"
+ "updated": "2026-12-07T23:22:04.380Z"
 }
