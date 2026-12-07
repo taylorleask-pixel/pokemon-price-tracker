@@ -378,7 +378,8 @@
   "en|sv08.5|sv08.5-039": "n",
   "en|sv08.5|sv08.5-096": "n",
   "en|sv08.5|sv08.5-061": "n",
-  "en|sv08.5|sv08.5-099": "n"
+  "en|sv08.5|sv08.5-099": "n",
+  "en|sv08.5|sv08.5-001": "n"
  },
  "had": {},
  "log": [
@@ -4541,7 +4542,17 @@
    "name": "Black Belt's Training",
    "n": "099",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:37:51.757Z",
+   "k": "en|sv08.5|sv08.5-001",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Exeggcute",
+   "n": "001",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:37:45.840Z"
+ "updated": "2026-12-07T23:37:53.930Z"
 }
