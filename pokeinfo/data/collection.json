@@ -437,7 +437,8 @@
   "en|sv08.5|sv08.5-055": "r",
   "en|sv08.5|sv08.5-044": "hr",
   "en|sv08.5|sv08.5-085": "r",
-  "en|me06|me06-103": "n"
+  "en|me06|me06-103": "n",
+  "en|sv08.5|sv08.5-025": "h"
  },
  "had": {},
  "log": [
@@ -5270,7 +5271,17 @@
    "name": "Munkidori",
    "n": "044",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:48:55.272Z",
+   "k": "en|sv08.5|sv08.5-025",
+   "a": "added",
+   "v": "h",
+   "from": "",
+   "name": "Glaceon",
+   "n": "025",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:48:48.560Z"
+ "updated": "2026-12-07T23:48:57.482Z"
 }
