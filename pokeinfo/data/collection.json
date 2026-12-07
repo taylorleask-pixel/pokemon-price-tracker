@@ -431,7 +431,8 @@
   "en|me02.5|me02.5-093": "n",
   "en|sv08.5|sv08.5-094": "r",
   "en|sv08.5|sv08.5-106": "r",
-  "en|sv08.5|sv08.5-045": "r"
+  "en|sv08.5|sv08.5-045": "r",
+  "en|sv08.5|sv08.5-046": "r"
  },
  "had": {},
  "log": [
@@ -5144,7 +5145,17 @@
    "name": "Noibat",
    "n": "090",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:46:39.755Z",
+   "k": "en|sv08.5|sv08.5-046",
+   "a": "added",
+   "v": "r",
+   "from": "",
+   "name": "Iron Boulder",
+   "n": "046",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:46:36.178Z"
+ "updated": "2026-12-07T23:46:42.432Z"
 }
