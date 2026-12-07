@@ -367,7 +367,8 @@
   "en|sv08.5|sv08.5-053": "n",
   "en|sv08.5|sv08.5-083": "n",
   "en|sv08.5|sv08.5-003": "n",
-  "en|sv08.5|sv08.5-047": "n"
+  "en|sv08.5|sv08.5-047": "n",
+  "en|sv08.5|sv08.5-090": "n"
  },
  "had": {},
  "log": [
@@ -4420,7 +4421,17 @@
    "name": "Larvitar",
    "n": "047",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:35:30.766Z",
+   "k": "en|sv08.5|sv08.5-090",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Noibat",
+   "n": "090",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:35:05.794Z"
+ "updated": "2026-12-07T23:35:33.276Z"
 }
