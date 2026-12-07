@@ -410,7 +410,8 @@
   "en|me02.5|me02.5-060": "n",
   "en|me02.5|me02.5-211": "n",
   "en|me02.5|me02.5-181": "n",
-  "en|me02.5|me02.5-134": "n"
+  "en|me02.5|me02.5-134": "n",
+  "en|me02.5|me02.5-168": "n"
  },
  "had": {},
  "log": [
@@ -4893,7 +4894,17 @@
    "name": "Scraggy",
    "n": "134",
    "set": "Ascended Heroes"
+  },
+  {
+   "t": "2026-12-07T23:42:58.488Z",
+   "k": "en|me02.5|me02.5-168",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Larry's Starly",
+   "n": "168",
+   "set": "Ascended Heroes"
   }
  ],
- "updated": "2026-12-07T23:42:54.580Z"
+ "updated": "2026-12-07T23:43:00.621Z"
 }
