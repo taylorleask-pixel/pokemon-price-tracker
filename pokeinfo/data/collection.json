@@ -353,7 +353,8 @@
   "en|sv08.5|sv08.5-081": "n",
   "en|sv08.5|sv08.5-077": "n",
   "en|sv08.5|sv08.5-009": "n",
-  "en|sv08.5|sv08.5-020": "n"
+  "en|sv08.5|sv08.5-020": "n",
+  "en|sv08.5|sv08.5-102": "n"
  },
  "had": {},
  "log": [
@@ -4266,7 +4267,17 @@
    "name": "Goldeen",
    "n": "020",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:32:48.977Z",
+   "k": "en|sv08.5|sv08.5-102",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Bug Catching Set",
+   "n": "102",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:32:43.302Z"
+ "updated": "2026-12-07T23:32:51.587Z"
 }
