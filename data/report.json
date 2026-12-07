@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:56+10:00",
+ "updated": "2026-12-07T12:34+10:00",
  "stores": {
   "misty": {
    "ok": true,
@@ -32,9 +32,9 @@
    "kept": 11
   },
   "dorky": {
-   "ok": false,
-   "error": "RuntimeError: returned no products (had 31 last time) - the site may be down or have changed, keeping last good prices",
-   "carried_over": 31
+   "ok": true,
+   "found": 40,
+   "kept": 31
   },
   "jojos": {
    "ok": true,
