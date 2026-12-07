@@ -399,7 +399,8 @@
   "en|me02.5|me02.5-087": "n",
   "en|me02.5|me02.5-112": "n",
   "en|me02.5|me02.5-138": "n",
-  "en|me02.5|me02.5-023": "n"
+  "en|me02.5|me02.5-023": "n",
+  "en|me02.5|me02.5-144": "n"
  },
  "had": {},
  "log": [
@@ -4772,7 +4773,17 @@
    "name": "Ethan's Slugma",
    "n": "023",
    "set": "Ascended Heroes"
+  },
+  {
+   "t": "2026-12-07T23:41:40.359Z",
+   "k": "en|me02.5|me02.5-144",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Mawile",
+   "n": "144",
+   "set": "Ascended Heroes"
   }
  ],
- "updated": "2026-12-07T23:41:32.761Z"
+ "updated": "2026-12-07T23:41:42.653Z"
 }
