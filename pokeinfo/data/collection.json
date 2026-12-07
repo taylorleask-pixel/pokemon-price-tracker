@@ -364,7 +364,8 @@
   "en|sv08.5|sv08.5-024": "n",
   "en|sv08.5|sv08.5-113": "n",
   "en|sv08.5|sv08.5-074": "n",
-  "en|sv08.5|sv08.5-053": "n"
+  "en|sv08.5|sv08.5-053": "n",
+  "en|sv08.5|sv08.5-083": "n"
  },
  "had": {},
  "log": [
@@ -4387,7 +4388,17 @@
    "name": "Hippowdon",
    "n": "053",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:34:36.518Z",
+   "k": "en|sv08.5|sv08.5-083",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Buneary",
+   "n": "083",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:34:28.674Z"
+ "updated": "2026-12-07T23:34:38.652Z"
 }
