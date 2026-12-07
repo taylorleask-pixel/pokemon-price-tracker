@@ -379,7 +379,8 @@
   "en|sv08.5|sv08.5-096": "n",
   "en|sv08.5|sv08.5-061": "n",
   "en|sv08.5|sv08.5-099": "n",
-  "en|sv08.5|sv08.5-001": "n"
+  "en|sv08.5|sv08.5-001": "n",
+  "en|sv08.5|sv08.5-021": "n"
  },
  "had": {},
  "log": [
@@ -4552,7 +4553,17 @@
    "name": "Exeggcute",
    "n": "001",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:38:11.637Z",
+   "k": "en|sv08.5|sv08.5-021",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Seaking",
+   "n": "021",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:37:53.930Z"
+ "updated": "2026-12-07T23:38:13.904Z"
 }
