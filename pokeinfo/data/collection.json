@@ -372,7 +372,8 @@
   "en|sv08.5|sv08.5-042": "n",
   "en|sv08.5|sv08.5-087": "n",
   "en|sv08.5|sv08.5-121": "n",
-  "en|sv08.5|sv08.5-093": "n"
+  "en|sv08.5|sv08.5-093": "n",
+  "en|sv08.5|sv08.5-050": "n"
  },
  "had": {},
  "log": [
@@ -4475,7 +4476,17 @@
    "name": "Amarys",
    "n": "093",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:36:33.256Z",
+   "k": "en|sv08.5|sv08.5-050",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Riolu",
+   "n": "050",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:36:27.451Z"
+ "updated": "2026-12-07T23:36:35.493Z"
 }
