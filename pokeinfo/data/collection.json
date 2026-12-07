@@ -327,7 +327,8 @@
   "en|sv10|sv10-084": "n",
   "en|sv10|sv10-177": "n",
   "en|sv10|sv10-103": "n",
-  "en|me06|me06-065": "n"
+  "en|me06|me06-065": "n",
+  "en|me06|me06-041": "n"
  },
  "had": {},
  "log": [
@@ -3970,7 +3971,17 @@
    "name": "Liepard",
    "n": "065",
    "set": "Delta Reign"
+  },
+  {
+   "t": "2026-12-07T23:26:03.548Z",
+   "k": "en|me06|me06-041",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Kilowattrel",
+   "n": "041",
+   "set": "Delta Reign"
   }
  ],
- "updated": "2026-12-07T23:25:52.061Z"
+ "updated": "2026-12-07T23:26:05.724Z"
 }
