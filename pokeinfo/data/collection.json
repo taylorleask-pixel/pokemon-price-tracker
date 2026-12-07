@@ -263,7 +263,8 @@
   "en|me06|me06-068": "n",
   "en|me06|me06-083": "n",
   "en|me06|me06-056": "n",
-  "en|me06|me06-020": "n"
+  "en|me06|me06-020": "n",
+  "en|me06|me06-013": "n"
  },
  "had": {},
  "log": [
@@ -3176,7 +3177,17 @@
    "name": "Magmar",
    "n": "020",
    "set": "Delta Reign"
+  },
+  {
+   "t": "2026-12-07T22:58:50.040Z",
+   "k": "en|me06|me06-013",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Floragato",
+   "n": "013",
+   "set": "Delta Reign"
   }
  ],
- "updated": "2026-12-07T22:58:46.996Z"
+ "updated": "2026-12-07T22:58:52.158Z"
 }
