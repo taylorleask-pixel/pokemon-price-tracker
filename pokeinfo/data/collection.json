@@ -391,7 +391,8 @@
   "en|sv08.5|sv08.5-071": "n",
   "en|me02.5|me02.5-011": "n",
   "en|me02.5|me02.5-028": "n",
-  "en|me02.5|me02.5-177": "n"
+  "en|me02.5|me02.5-177": "n",
+  "en|me02.5|me02.5-042": "n"
  },
  "had": {},
  "log": [
@@ -4684,7 +4685,17 @@
    "name": "Hop's Cramorant",
    "n": "177",
    "set": "Ascended Heroes"
+  },
+  {
+   "t": "2026-12-07T23:40:17.100Z",
+   "k": "en|me02.5|me02.5-042",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Croconaw",
+   "n": "042",
+   "set": "Ascended Heroes"
   }
  ],
- "updated": "2026-12-07T23:40:07.674Z"
+ "updated": "2026-12-07T23:40:19.775Z"
 }
