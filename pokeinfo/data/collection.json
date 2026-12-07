@@ -355,7 +355,8 @@
   "en|sv08.5|sv08.5-009": "n",
   "en|sv08.5|sv08.5-020": "n",
   "en|sv08.5|sv08.5-102": "n",
-  "en|sv08.5|sv08.5-068": "n"
+  "en|sv08.5|sv08.5-068": "n",
+  "en|sv08.5|sv08.5-105": "n"
  },
  "had": {},
  "log": [
@@ -4288,7 +4289,17 @@
    "name": "Heatran",
    "n": "068",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:33:11.945Z",
+   "k": "en|sv08.5|sv08.5-105",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Crispin",
+   "n": "105",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:33:01.986Z"
+ "updated": "2026-12-07T23:33:14.165Z"
 }
