@@ -343,7 +343,8 @@
   "en|sv10|sv10-137": "n",
   "en|sv08.5|sv08.5-062": "n",
   "en|sv08.5|sv08.5-016": "n",
-  "en|sv08.5|sv08.5-101": "n"
+  "en|sv08.5|sv08.5-101": "n",
+  "en|sv08.5|sv08.5-036": "n"
  },
  "had": {},
  "log": [
@@ -4156,7 +4157,17 @@
    "name": "Buddy-Buddy Poffin",
    "n": "101",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:31:28.322Z",
+   "k": "en|sv08.5|sv08.5-036",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Dusclops",
+   "n": "036",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:31:23.054Z"
+ "updated": "2026-12-07T23:31:30.542Z"
 }
