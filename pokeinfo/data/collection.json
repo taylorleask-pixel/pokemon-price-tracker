@@ -435,7 +435,8 @@
   "en|sv08.5|sv08.5-046": "r",
   "en|sv08.5|sv08.5-100": "r",
   "en|sv08.5|sv08.5-055": "r",
-  "en|sv08.5|sv08.5-044": "r"
+  "en|sv08.5|sv08.5-044": "r",
+  "en|sv08.5|sv08.5-085": "r"
  },
  "had": {},
  "log": [
@@ -5238,7 +5239,17 @@
    "name": "Houndour",
    "n": "062",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:47:57.177Z",
+   "k": "en|sv08.5|sv08.5-085",
+   "a": "added",
+   "v": "r",
+   "from": "",
+   "name": "Fan Rotom",
+   "n": "085",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:47:51.132Z"
+ "updated": "2026-12-07T23:47:59.688Z"
 }
