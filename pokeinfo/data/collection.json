@@ -344,7 +344,8 @@
   "en|sv08.5|sv08.5-062": "n",
   "en|sv08.5|sv08.5-016": "n",
   "en|sv08.5|sv08.5-101": "n",
-  "en|sv08.5|sv08.5-036": "n"
+  "en|sv08.5|sv08.5-036": "n",
+  "en|sv08.5|sv08.5-079": "n"
  },
  "had": {},
  "log": [
@@ -4167,7 +4168,17 @@
    "name": "Dusclops",
    "n": "036",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:31:36.699Z",
+   "k": "en|sv08.5|sv08.5-079",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Dunsparce",
+   "n": "079",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:31:30.542Z"
+ "updated": "2026-12-07T23:31:39.015Z"
 }
