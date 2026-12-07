@@ -334,7 +334,8 @@
   "en|me06|me06-091": "n",
   "en|me06|me06-050": "n",
   "en|me06|me06-004": "n",
-  "en|me06|me06-086": "n"
+  "en|me06|me06-086": "n",
+  "en|me06|me06-075": "h"
  },
  "had": {},
  "log": [
@@ -4057,7 +4058,17 @@
    "name": "Fletchling",
    "n": "086",
    "set": "Delta Reign"
+  },
+  {
+   "t": "2026-12-07T23:29:50.382Z",
+   "k": "en|me06|me06-075",
+   "a": "added",
+   "v": "h",
+   "from": "",
+   "name": "Kommo-o",
+   "n": "075",
+   "set": "Delta Reign"
   }
  ],
- "updated": "2026-12-07T23:29:43.256Z"
+ "updated": "2026-12-07T23:29:52.544Z"
 }
