@@ -332,7 +332,8 @@
   "en|me06|me06-030": "n",
   "en|sv10|sv10-152": "n",
   "en|me06|me06-091": "n",
-  "en|me06|me06-050": "n"
+  "en|me06|me06-050": "n",
+  "en|me06|me06-004": "n"
  },
  "had": {},
  "log": [
@@ -4025,7 +4026,17 @@
    "name": "Sandslash",
    "n": "050",
    "set": "Delta Reign"
+  },
+  {
+   "t": "2026-12-07T23:29:03.295Z",
+   "k": "en|me06|me06-004",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Cacnea",
+   "n": "004",
+   "set": "Delta Reign"
   }
  ],
- "updated": "2026-12-07T23:28:27.201Z"
+ "updated": "2026-12-07T23:29:05.606Z"
 }
