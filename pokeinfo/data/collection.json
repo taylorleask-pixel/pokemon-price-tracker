@@ -286,7 +286,8 @@
   "en|me06|me06-008": "n",
   "en|me06|me06-046": "r",
   "en|me06|me06-058": "r",
-  "en|me06|me06-052": "h"
+  "en|me06|me06-052": "h",
+  "en|me06|me06-035": "n"
  },
  "had": {},
  "log": [
@@ -3519,7 +3520,17 @@
    "name": "Steelix",
    "n": "052",
    "set": "Delta Reign"
+  },
+  {
+   "t": "2026-12-07T23:13:42.687Z",
+   "k": "en|me06|me06-035",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Thundurus",
+   "n": "035",
+   "set": "Delta Reign"
   }
  ],
- "updated": "2026-12-07T23:13:35.265Z"
+ "updated": "2026-12-07T23:13:44.810Z"
 }
