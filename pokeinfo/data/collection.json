@@ -282,7 +282,8 @@
   "en|me06|me06-051": "n",
   "en|me06|me06-049": "n",
   "en|me06|me06-100": "n",
-  "en|me06|me06-079": "n"
+  "en|me06|me06-079": "n",
+  "en|me06|me06-008": "n"
  },
  "had": {},
  "log": [
@@ -3475,7 +3476,17 @@
    "name": "Delibird",
    "n": "079",
    "set": "Delta Reign"
+  },
+  {
+   "t": "2026-12-07T23:13:01.183Z",
+   "k": "en|me06|me06-008",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Shaymin",
+   "n": "008",
+   "set": "Delta Reign"
   }
  ],
- "updated": "2026-12-07T23:12:52.775Z"
+ "updated": "2026-12-07T23:13:03.335Z"
 }
