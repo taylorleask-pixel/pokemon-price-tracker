@@ -352,7 +352,7 @@
   "en|sv08.5|sv08.5-002": "n",
   "en|sv08.5|sv08.5-081": "n",
   "en|sv08.5|sv08.5-077": "n",
-  "en|sv08.5|sv08.5-009": "n",
+  "en|sv08.5|sv08.5-009": "nr",
   "en|sv08.5|sv08.5-020": "n",
   "en|sv08.5|sv08.5-102": "n",
   "en|sv08.5|sv08.5-068": "n",
@@ -5176,7 +5176,17 @@
    "name": "Pinsir",
    "n": "003",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:47:06.323Z",
+   "k": "en|sv08.5|sv08.5-009",
+   "a": "versions",
+   "v": "nr",
+   "from": "n",
+   "name": "Applin",
+   "n": "009",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:47:04.204Z"
+ "updated": "2026-12-07T23:47:08.632Z"
 }
