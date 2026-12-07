@@ -277,7 +277,8 @@
   "en|me06|me06-032": "nr",
   "en|me06|me06-089": "n",
   "en|me06|me06-059": "n",
-  "en|me06|me06-024": "n"
+  "en|me06|me06-024": "n",
+  "en|me06|me06-002": "n"
  },
  "had": {},
  "log": [
@@ -3420,7 +3421,17 @@
    "name": "Heatmor",
    "n": "024",
    "set": "Delta Reign"
+  },
+  {
+   "t": "2026-12-07T23:11:47.282Z",
+   "k": "en|me06|me06-002",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Surskit",
+   "n": "002",
+   "set": "Delta Reign"
   }
  ],
- "updated": "2026-12-07T23:11:41.299Z"
+ "updated": "2026-12-07T23:11:49.446Z"
 }
