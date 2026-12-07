@@ -329,7 +329,8 @@
   "en|sv10|sv10-103": "n",
   "en|me06|me06-065": "n",
   "en|me06|me06-041": "n",
-  "en|me06|me06-030": "n"
+  "en|me06|me06-030": "n",
+  "en|sv10|sv10-152": "n"
  },
  "had": {},
  "log": [
@@ -3992,7 +3993,17 @@
    "name": "Electabuzz",
    "n": "030",
    "set": "Delta Reign"
+  },
+  {
+   "t": "2026-12-07T23:26:42.456Z",
+   "k": "en|sv10|sv10-152",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Tauros",
+   "n": "152",
+   "set": "Destined Rivals"
   }
  ],
- "updated": "2026-12-07T23:26:18.560Z"
+ "updated": "2026-12-07T23:26:44.842Z"
 }
