@@ -405,7 +405,8 @@
   "en|me02.5|me02.5-151": "n",
   "en|me02.5|me02.5-019": "h",
   "en|me02.5|me02.5-109": "n",
-  "en|me02.5|me02.5-039": "n"
+  "en|me02.5|me02.5-039": "n",
+  "en|me02.5|me02.5-071": "n"
  },
  "had": {},
  "log": [
@@ -4838,7 +4839,17 @@
    "name": "Psyduck",
    "n": "039",
    "set": "Ascended Heroes"
+  },
+  {
+   "t": "2026-12-07T23:42:28.941Z",
+   "k": "en|me02.5|me02.5-071",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Iono's Wattrel",
+   "n": "071",
+   "set": "Ascended Heroes"
   }
  ],
- "updated": "2026-12-07T23:42:22.018Z"
+ "updated": "2026-12-07T23:42:31.119Z"
 }
