@@ -371,7 +371,8 @@
   "en|sv08.5|sv08.5-090": "n",
   "en|sv08.5|sv08.5-042": "n",
   "en|sv08.5|sv08.5-087": "n",
-  "en|sv08.5|sv08.5-121": "n"
+  "en|sv08.5|sv08.5-121": "n",
+  "en|sv08.5|sv08.5-093": "n"
  },
  "had": {},
  "log": [
@@ -4464,7 +4465,17 @@
    "name": "Professor Turo's Scenario",
    "n": "121",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:36:24.962Z",
+   "k": "en|sv08.5|sv08.5-093",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Amarys",
+   "n": "093",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:36:17.194Z"
+ "updated": "2026-12-07T23:36:27.451Z"
 }
