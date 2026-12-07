@@ -412,7 +412,8 @@
   "en|me02.5|me02.5-181": "n",
   "en|me02.5|me02.5-134": "n",
   "en|me02.5|me02.5-168": "n",
-  "en|me02.5|me02.5-007": "n"
+  "en|me02.5|me02.5-007": "n",
+  "en|me02.5|me02.5-156": "n"
  },
  "had": {},
  "log": [
@@ -4915,7 +4916,17 @@
    "name": "Erika's Tangela",
    "n": "007",
    "set": "Ascended Heroes"
+  },
+  {
+   "t": "2026-12-07T23:43:11.644Z",
+   "k": "en|me02.5|me02.5-156",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Noibat",
+   "n": "156",
+   "set": "Ascended Heroes"
   }
  ],
- "updated": "2026-12-07T23:43:06.549Z"
+ "updated": "2026-12-07T23:43:13.831Z"
 }
