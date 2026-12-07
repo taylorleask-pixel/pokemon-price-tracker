@@ -368,7 +368,8 @@
   "en|sv08.5|sv08.5-083": "n",
   "en|sv08.5|sv08.5-003": "n",
   "en|sv08.5|sv08.5-047": "n",
-  "en|sv08.5|sv08.5-090": "n"
+  "en|sv08.5|sv08.5-090": "n",
+  "en|sv08.5|sv08.5-042": "n"
  },
  "had": {},
  "log": [
@@ -4431,7 +4432,17 @@
    "name": "Noibat",
    "n": "090",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:35:54.775Z",
+   "k": "en|sv08.5|sv08.5-042",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Scream Tail",
+   "n": "042",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:35:33.276Z"
+ "updated": "2026-12-07T23:35:56.990Z"
 }
