@@ -348,7 +348,8 @@
   "en|sv08.5|sv08.5-079": "n",
   "en|sv08.5|sv08.5-122": "n",
   "en|sv08.5|sv08.5-107": "n",
-  "en|sv08.5|sv08.5-095": "n"
+  "en|sv08.5|sv08.5-095": "n",
+  "en|sv08.5|sv08.5-002": "n"
  },
  "had": {},
  "log": [
@@ -4211,7 +4212,17 @@
    "name": "Binding Mochi",
    "n": "095",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:32:09.906Z",
+   "k": "en|sv08.5|sv08.5-002",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Exeggutor",
+   "n": "002",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:32:04.730Z"
+ "updated": "2026-12-07T23:32:12.114Z"
 }
