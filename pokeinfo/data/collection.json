@@ -366,7 +366,7 @@
   "en|sv08.5|sv08.5-074": "n",
   "en|sv08.5|sv08.5-053": "n",
   "en|sv08.5|sv08.5-083": "n",
-  "en|sv08.5|sv08.5-003": "n",
+  "en|sv08.5|sv08.5-003": "nr",
   "en|sv08.5|sv08.5-047": "n",
   "en|sv08.5|sv08.5-090": "nr",
   "en|sv08.5|sv08.5-042": "n",
@@ -5166,7 +5166,17 @@
    "name": "Briar",
    "n": "100",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:47:02.079Z",
+   "k": "en|sv08.5|sv08.5-003",
+   "a": "versions",
+   "v": "nr",
+   "from": "n",
+   "name": "Pinsir",
+   "n": "003",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:46:59.111Z"
+ "updated": "2026-12-07T23:47:04.204Z"
 }
