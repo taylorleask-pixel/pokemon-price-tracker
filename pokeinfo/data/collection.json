@@ -289,7 +289,8 @@
   "en|me06|me06-052": "h",
   "en|me06|me06-035": "n",
   "en|me06|me06-028": "n",
-  "en|me06|me06-087": "n"
+  "en|me06|me06-087": "n",
+  "en|me06|me06-027": "n"
  },
  "had": {},
  "log": [
@@ -3552,7 +3553,17 @@
    "name": "Fletchinder",
    "n": "087",
    "set": "Delta Reign"
+  },
+  {
+   "t": "2026-12-07T23:14:30.911Z",
+   "k": "en|me06|me06-027",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Frillish",
+   "n": "027",
+   "set": "Delta Reign"
   }
  ],
- "updated": "2026-12-07T23:14:19.157Z"
+ "updated": "2026-12-07T23:14:33.289Z"
 }
