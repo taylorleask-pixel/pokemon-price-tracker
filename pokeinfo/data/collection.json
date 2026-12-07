@@ -340,7 +340,8 @@
   "en|me06|me06-053": "h",
   "en|sv10|sv10-056": "h",
   "en|sv10|sv10-096": "h",
-  "en|sv10|sv10-137": "n"
+  "en|sv10|sv10-137": "n",
+  "en|sv08.5|sv08.5-062": "n"
  },
  "had": {},
  "log": [
@@ -4123,7 +4124,17 @@
    "name": "Marnie's Morpeko",
    "n": "137",
    "set": "Destined Rivals"
+  },
+  {
+   "t": "2026-12-07T23:31:03.476Z",
+   "k": "en|sv08.5|sv08.5-062",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Houndour",
+   "n": "062",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:30:36.882Z"
+ "updated": "2026-12-07T23:31:05.681Z"
 }
