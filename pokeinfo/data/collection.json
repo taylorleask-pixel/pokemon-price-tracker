@@ -417,7 +417,8 @@
   "en|me02.5|me02.5-100": "n",
   "en|me02.5|me02.5-020": "n",
   "en|me02.5|me02.5-030": "n",
-  "en|me02.5|me02.5-208": "n"
+  "en|me02.5|me02.5-208": "n",
+  "en|me02.5|me02.5-064": "n"
  },
  "had": {},
  "log": [
@@ -4980,7 +4981,17 @@
    "name": "Team Rocket's Proton",
    "n": "208",
    "set": "Ascended Heroes"
+  },
+  {
+   "t": "2026-12-07T23:44:17.343Z",
+   "k": "en|me02.5|me02.5-064",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Heliolisk",
+   "n": "064",
+   "set": "Ascended Heroes"
   }
  ],
- "updated": "2026-12-07T23:44:13.429Z"
+ "updated": "2026-12-07T23:44:19.488Z"
 }
