@@ -445,7 +445,8 @@
   "en|me06|me06-005": "h",
   "en|me06|me06-045": "h",
   "en|me06|me06-057": "h",
-  "en|me06|me06-021": "h"
+  "en|me06|me06-021": "h",
+  "en|sv10|sv10-146": "h"
  },
  "had": {},
  "log": [
@@ -5378,7 +5379,17 @@
    "name": "Magmortar",
    "n": "021",
    "set": "Delta Reign"
+  },
+  {
+   "t": "2026-12-07T23:50:58.843Z",
+   "k": "en|sv10|sv10-146",
+   "a": "added",
+   "v": "h",
+   "from": "",
+   "name": "Zamazenta",
+   "n": "146",
+   "set": "Destined Rivals"
   }
  ],
- "updated": "2026-12-07T23:50:39.076Z"
+ "updated": "2026-12-07T23:51:01.091Z"
 }
