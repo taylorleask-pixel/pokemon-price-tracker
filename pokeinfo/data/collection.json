@@ -270,7 +270,8 @@
   "en|me06|me06-007": "n",
   "en|me06|me06-043": "n",
   "en|sv10|sv10-164": "n",
-  "en|sv10|sv10-059": "n"
+  "en|sv10|sv10-059": "n",
+  "en|sv10|sv10-006": "n"
  },
  "had": {},
  "log": [
@@ -3253,7 +3254,17 @@
    "name": "Snover",
    "n": "059",
    "set": "Destined Rivals"
+  },
+  {
+   "t": "2026-12-07T23:01:43.736Z",
+   "k": "en|sv10|sv10-006",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Breloom",
+   "n": "006",
+   "set": "Destined Rivals"
   }
  ],
- "updated": "2026-12-07T23:01:38.860Z"
+ "updated": "2026-12-07T23:01:46.042Z"
 }
