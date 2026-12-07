@@ -284,7 +284,8 @@
   "en|me06|me06-100": "n",
   "en|me06|me06-079": "n",
   "en|me06|me06-008": "n",
-  "en|me06|me06-046": "r"
+  "en|me06|me06-046": "r",
+  "en|me06|me06-058": "r"
  },
  "had": {},
  "log": [
@@ -3497,7 +3498,17 @@
    "name": "Golett",
    "n": "046",
    "set": "Delta Reign"
+  },
+  {
+   "t": "2026-12-07T23:13:23.971Z",
+   "k": "en|me06|me06-058",
+   "a": "added",
+   "v": "r",
+   "from": "",
+   "name": "Spinarak",
+   "n": "058",
+   "set": "Delta Reign"
   }
  ],
- "updated": "2026-12-07T23:13:12.288Z"
+ "updated": "2026-12-07T23:13:26.625Z"
 }
