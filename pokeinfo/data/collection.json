@@ -336,7 +336,8 @@
   "en|me06|me06-004": "n",
   "en|me06|me06-086": "n",
   "en|me06|me06-075": "h",
-  "en|me06|me06-019": "h"
+  "en|me06|me06-019": "h",
+  "en|me06|me06-053": "h"
  },
  "had": {},
  "log": [
@@ -4079,7 +4080,17 @@
    "name": "Arcanine",
    "n": "019",
    "set": "Delta Reign"
+  },
+  {
+   "t": "2026-12-07T23:30:04.954Z",
+   "k": "en|me06|me06-053",
+   "a": "added",
+   "v": "h",
+   "from": "",
+   "name": "Groudon",
+   "n": "053",
+   "set": "Delta Reign"
   }
  ],
- "updated": "2026-12-07T23:29:59.198Z"
+ "updated": "2026-12-07T23:30:07.185Z"
 }
