@@ -296,7 +296,8 @@
   "en|me06|me06-039": "n",
   "en|me06|me06-093": "n",
   "en|me06|me06-012": "n",
-  "en|me06|me06-031": "n"
+  "en|me06|me06-031": "n",
+  "en|me06|me06-062": "n"
  },
  "had": {},
  "log": [
@@ -3629,7 +3630,17 @@
    "name": "Electivire",
    "n": "031",
    "set": "Delta Reign"
+  },
+  {
+   "t": "2026-12-07T23:16:12.621Z",
+   "k": "en|me06|me06-062",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Sharpedo",
+   "n": "062",
+   "set": "Delta Reign"
   }
  ],
- "updated": "2026-12-07T23:15:52.367Z"
+ "updated": "2026-12-07T23:16:14.771Z"
 }
