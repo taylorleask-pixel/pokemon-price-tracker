@@ -390,7 +390,8 @@
   "en|sv08.5|sv08.5-084": "n",
   "en|sv08.5|sv08.5-071": "n",
   "en|me02.5|me02.5-011": "n",
-  "en|me02.5|me02.5-028": "n"
+  "en|me02.5|me02.5-028": "n",
+  "en|me02.5|me02.5-177": "n"
  },
  "had": {},
  "log": [
@@ -4673,7 +4674,17 @@
    "name": "Camerupt",
    "n": "028",
    "set": "Ascended Heroes"
+  },
+  {
+   "t": "2026-12-07T23:40:05.535Z",
+   "k": "en|me02.5|me02.5-177",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Hop's Cramorant",
+   "n": "177",
+   "set": "Ascended Heroes"
   }
  ],
- "updated": "2026-12-07T23:39:58.453Z"
+ "updated": "2026-12-07T23:40:07.674Z"
 }
