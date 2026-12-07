@@ -423,7 +423,8 @@
   "en|me02.5|me02.5-165": "n",
   "en|me02.5|me02.5-029": "n",
   "en|me02.5|me02.5-004": "n",
-  "en|me02.5|me02.5-130": "n"
+  "en|me02.5|me02.5-130": "n",
+  "en|me02.5|me02.5-104": "n"
  },
  "had": {},
  "log": [
@@ -5046,7 +5047,17 @@
    "name": "Galarian Zigzagoon",
    "n": "130",
    "set": "Ascended Heroes"
+  },
+  {
+   "t": "2026-12-07T23:45:16.529Z",
+   "k": "en|me02.5|me02.5-104",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Medicham",
+   "n": "104",
+   "set": "Ascended Heroes"
   }
  ],
- "updated": "2026-12-07T23:45:10.822Z"
+ "updated": "2026-12-07T23:45:18.653Z"
 }
