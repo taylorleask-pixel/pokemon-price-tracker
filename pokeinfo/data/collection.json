@@ -305,7 +305,8 @@
   "en|sv10|sv10-015": "n",
   "en|sv10|sv10-172": "n",
   "en|sv10|sv10-053": "n",
-  "en|sv10|sv10-173": "n"
+  "en|sv10|sv10-173": "n",
+  "en|sv10|sv10-117": "n"
  },
  "had": {},
  "log": [
@@ -3728,7 +3729,17 @@
    "name": "Team Rocket's Factory",
    "n": "173",
    "set": "Destined Rivals"
+  },
+  {
+   "t": "2026-12-07T23:19:14.415Z",
+   "k": "en|sv10|sv10-117",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Team Rocket's Nidoran♂",
+   "n": "117",
+   "set": "Destined Rivals"
   }
  ],
- "updated": "2026-12-07T23:19:03.118Z"
+ "updated": "2026-12-07T23:19:16.551Z"
 }
