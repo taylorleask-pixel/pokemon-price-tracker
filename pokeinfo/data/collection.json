@@ -444,7 +444,8 @@
   "en|sv08.5|sv08.5-070": "h",
   "en|me06|me06-005": "h",
   "en|me06|me06-045": "h",
-  "en|me06|me06-057": "h"
+  "en|me06|me06-057": "h",
+  "en|me06|me06-021": "h"
  },
  "had": {},
  "log": [
@@ -5367,7 +5368,17 @@
    "name": "Nidoqueen",
    "n": "057",
    "set": "Delta Reign"
+  },
+  {
+   "t": "2026-12-07T23:50:36.927Z",
+   "k": "en|me06|me06-021",
+   "a": "added",
+   "v": "h",
+   "from": "",
+   "name": "Magmortar",
+   "n": "021",
+   "set": "Delta Reign"
   }
  ],
- "updated": "2026-12-07T23:50:28.311Z"
+ "updated": "2026-12-07T23:50:39.076Z"
 }
