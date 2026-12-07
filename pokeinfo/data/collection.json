@@ -406,7 +406,8 @@
   "en|me02.5|me02.5-019": "h",
   "en|me02.5|me02.5-109": "n",
   "en|me02.5|me02.5-039": "n",
-  "en|me02.5|me02.5-071": "n"
+  "en|me02.5|me02.5-071": "n",
+  "en|me02.5|me02.5-060": "n"
  },
  "had": {},
  "log": [
@@ -4849,7 +4850,17 @@
    "name": "Iono's Wattrel",
    "n": "071",
    "set": "Ascended Heroes"
+  },
+  {
+   "t": "2026-12-07T23:42:33.860Z",
+   "k": "en|me02.5|me02.5-060",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Eelektrik",
+   "n": "060",
+   "set": "Ascended Heroes"
   }
  ],
- "updated": "2026-12-07T23:42:31.119Z"
+ "updated": "2026-12-07T23:42:36.164Z"
 }
