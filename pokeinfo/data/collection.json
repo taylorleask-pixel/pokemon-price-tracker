@@ -295,7 +295,8 @@
   "en|me06|me06-037": "n",
   "en|me06|me06-039": "n",
   "en|me06|me06-093": "n",
-  "en|me06|me06-012": "n"
+  "en|me06|me06-012": "n",
+  "en|me06|me06-031": "n"
  },
  "had": {},
  "log": [
@@ -3618,7 +3619,17 @@
    "name": "Sprigatito",
    "n": "012",
    "set": "Delta Reign"
+  },
+  {
+   "t": "2026-12-07T23:15:50.233Z",
+   "k": "en|me06|me06-031",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Electivire",
+   "n": "031",
+   "set": "Delta Reign"
   }
  ],
- "updated": "2026-12-07T23:15:35.176Z"
+ "updated": "2026-12-07T23:15:52.367Z"
 }
