@@ -287,7 +287,8 @@
   "en|me06|me06-046": "r",
   "en|me06|me06-058": "r",
   "en|me06|me06-052": "h",
-  "en|me06|me06-035": "n"
+  "en|me06|me06-035": "n",
+  "en|me06|me06-028": "n"
  },
  "had": {},
  "log": [
@@ -3530,7 +3531,17 @@
    "name": "Thundurus",
    "n": "035",
    "set": "Delta Reign"
+  },
+  {
+   "t": "2026-12-07T23:13:53.439Z",
+   "k": "en|me06|me06-028",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Jellicent",
+   "n": "028",
+   "set": "Delta Reign"
   }
  ],
- "updated": "2026-12-07T23:13:44.810Z"
+ "updated": "2026-12-07T23:13:55.561Z"
 }
