@@ -404,7 +404,8 @@
   "en|me02.5|me02.5-185": "n",
   "en|me02.5|me02.5-151": "n",
   "en|me02.5|me02.5-019": "h",
-  "en|me02.5|me02.5-109": "n"
+  "en|me02.5|me02.5-109": "n",
+  "en|me02.5|me02.5-039": "n"
  },
  "had": {},
  "log": [
@@ -4827,7 +4828,17 @@
    "name": "Cynthia's Gible",
    "n": "109",
    "set": "Ascended Heroes"
+  },
+  {
+   "t": "2026-12-07T23:42:19.841Z",
+   "k": "en|me02.5|me02.5-039",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Psyduck",
+   "n": "039",
+   "set": "Ascended Heroes"
   }
  ],
- "updated": "2026-12-07T23:42:12.077Z"
+ "updated": "2026-12-07T23:42:22.018Z"
 }
