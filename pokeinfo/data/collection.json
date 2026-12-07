@@ -432,7 +432,8 @@
   "en|sv08.5|sv08.5-094": "r",
   "en|sv08.5|sv08.5-106": "r",
   "en|sv08.5|sv08.5-045": "r",
-  "en|sv08.5|sv08.5-046": "r"
+  "en|sv08.5|sv08.5-046": "r",
+  "en|sv08.5|sv08.5-100": "r"
  },
  "had": {},
  "log": [
@@ -5155,7 +5156,17 @@
    "name": "Iron Boulder",
    "n": "046",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:46:56.969Z",
+   "k": "en|sv08.5|sv08.5-100",
+   "a": "added",
+   "v": "r",
+   "from": "",
+   "name": "Briar",
+   "n": "100",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:46:42.432Z"
+ "updated": "2026-12-07T23:46:59.111Z"
 }
