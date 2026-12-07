@@ -264,7 +264,8 @@
   "en|me06|me06-083": "n",
   "en|me06|me06-056": "n",
   "en|me06|me06-020": "n",
-  "en|me06|me06-013": "n"
+  "en|me06|me06-013": "n",
+  "en|me06|me06-054": "n"
  },
  "had": {},
  "log": [
@@ -3187,7 +3188,17 @@
    "name": "Floragato",
    "n": "013",
    "set": "Delta Reign"
+  },
+  {
+   "t": "2026-12-07T22:58:56.871Z",
+   "k": "en|me06|me06-054",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Landorus",
+   "n": "054",
+   "set": "Delta Reign"
   }
  ],
- "updated": "2026-12-07T22:58:52.158Z"
+ "updated": "2026-12-07T22:58:59.080Z"
 }
