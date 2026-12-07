@@ -301,7 +301,8 @@
   "en|me06|me06-092": "n",
   "en|me06|me06-015": "n",
   "en|me06|me06-001": "n",
-  "en|sv10|sv10-094": "n"
+  "en|sv10|sv10-094": "n",
+  "en|sv10|sv10-015": "n"
  },
  "had": {},
  "log": [
@@ -3684,7 +3685,17 @@
    "name": "Team Rocket's Larvitar",
    "n": "094",
    "set": "Destined Rivals"
+  },
+  {
+   "t": "2026-12-07T23:18:19.151Z",
+   "k": "en|sv10|sv10-015",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Team Rocket's Blipbug",
+   "n": "015",
+   "set": "Destined Rivals"
   }
  ],
- "updated": "2026-12-07T23:18:10.222Z"
+ "updated": "2026-12-07T23:18:21.336Z"
 }
