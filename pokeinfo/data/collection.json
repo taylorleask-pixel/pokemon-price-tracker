@@ -273,7 +273,8 @@
   "en|sv10|sv10-059": "n",
   "en|sv10|sv10-006": "n",
   "en|sv10|sv10-107": "n",
-  "en|sv10|sv10-132": "n"
+  "en|sv10|sv10-132": "n",
+  "en|me06|me06-021": "n"
  },
  "had": {},
  "log": [
@@ -3286,7 +3287,17 @@
    "name": "Marnie's Scraggy",
    "n": "132",
    "set": "Destined Rivals"
+  },
+  {
+   "t": "2026-12-07T23:02:25.737Z",
+   "k": "en|me06|me06-021",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Magmortar",
+   "n": "021",
+   "set": "Delta Reign"
   }
  ],
- "updated": "2026-12-07T23:02:05.633Z"
+ "updated": "2026-12-07T23:02:27.978Z"
 }
