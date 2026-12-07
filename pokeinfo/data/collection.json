@@ -356,7 +356,8 @@
   "en|sv08.5|sv08.5-020": "n",
   "en|sv08.5|sv08.5-102": "n",
   "en|sv08.5|sv08.5-068": "n",
-  "en|sv08.5|sv08.5-105": "n"
+  "en|sv08.5|sv08.5-105": "n",
+  "en|sv08.5|sv08.5-072": "n"
  },
  "had": {},
  "log": [
@@ -4299,7 +4300,17 @@
    "name": "Crispin",
    "n": "105",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:33:21.671Z",
+   "k": "en|sv08.5|sv08.5-072",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Drakloak",
+   "n": "072",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:33:14.165Z"
+ "updated": "2026-12-07T23:33:24.170Z"
 }
