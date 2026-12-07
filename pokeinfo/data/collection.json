@@ -280,7 +280,8 @@
   "en|me06|me06-024": "n",
   "en|me06|me06-002": "n",
   "en|me06|me06-051": "n",
-  "en|me06|me06-049": "n"
+  "en|me06|me06-049": "n",
+  "en|me06|me06-100": "n"
  },
  "had": {},
  "log": [
@@ -3453,7 +3454,17 @@
    "name": "Sandshrew",
    "n": "049",
    "set": "Delta Reign"
+  },
+  {
+   "t": "2026-12-07T23:12:38.525Z",
+   "k": "en|me06|me06-100",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Mega Rayquaza Cap",
+   "n": "100",
+   "set": "Delta Reign"
   }
  ],
- "updated": "2026-12-07T23:12:04.684Z"
+ "updated": "2026-12-07T23:12:41.220Z"
 }
