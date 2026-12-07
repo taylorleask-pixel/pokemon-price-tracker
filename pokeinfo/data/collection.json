@@ -288,7 +288,8 @@
   "en|me06|me06-058": "r",
   "en|me06|me06-052": "h",
   "en|me06|me06-035": "n",
-  "en|me06|me06-028": "n"
+  "en|me06|me06-028": "n",
+  "en|me06|me06-087": "n"
  },
  "had": {},
  "log": [
@@ -3541,7 +3542,17 @@
    "name": "Jellicent",
    "n": "028",
    "set": "Delta Reign"
+  },
+  {
+   "t": "2026-12-07T23:14:16.969Z",
+   "k": "en|me06|me06-087",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Fletchinder",
+   "n": "087",
+   "set": "Delta Reign"
   }
  ],
- "updated": "2026-12-07T23:13:55.561Z"
+ "updated": "2026-12-07T23:14:19.157Z"
 }
