@@ -311,7 +311,8 @@
   "en|sv10|sv10-158": "n",
   "en|sv10|sv10-024": "n",
   "en|sv10|sv10-131": "n",
-  "en|sv10|sv10-055": "n"
+  "en|sv10|sv10-055": "n",
+  "en|sv10|sv10-001": "n"
  },
  "had": {},
  "log": [
@@ -3794,7 +3795,17 @@
    "name": "Huntail",
    "n": "055",
    "set": "Destined Rivals"
+  },
+  {
+   "t": "2026-12-07T23:21:07.147Z",
+   "k": "en|sv10|sv10-001",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Ethan's Pinsir",
+   "n": "001",
+   "set": "Destined Rivals"
   }
  ],
- "updated": "2026-12-07T23:21:01.049Z"
+ "updated": "2026-12-07T23:21:09.375Z"
 }
