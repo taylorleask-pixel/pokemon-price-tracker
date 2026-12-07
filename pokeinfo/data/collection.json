@@ -402,7 +402,8 @@
   "en|me02.5|me02.5-023": "n",
   "en|me02.5|me02.5-144": "n",
   "en|me02.5|me02.5-185": "n",
-  "en|me02.5|me02.5-151": "n"
+  "en|me02.5|me02.5-151": "n",
+  "en|me02.5|me02.5-019": "h"
  },
  "had": {},
  "log": [
@@ -4805,7 +4806,17 @@
    "name": "Dragonair",
    "n": "151",
    "set": "Ascended Heroes"
+  },
+  {
+   "t": "2026-12-07T23:42:03.648Z",
+   "k": "en|me02.5|me02.5-019",
+   "a": "added",
+   "v": "h",
+   "from": "",
+   "name": "Team Rocket's Spidops",
+   "n": "019",
+   "set": "Ascended Heroes"
   }
  ],
- "updated": "2026-12-07T23:41:57.198Z"
+ "updated": "2026-12-07T23:42:05.933Z"
 }
