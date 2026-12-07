@@ -370,7 +370,8 @@
   "en|sv08.5|sv08.5-047": "n",
   "en|sv08.5|sv08.5-090": "n",
   "en|sv08.5|sv08.5-042": "n",
-  "en|sv08.5|sv08.5-087": "n"
+  "en|sv08.5|sv08.5-087": "n",
+  "en|sv08.5|sv08.5-121": "n"
  },
  "had": {},
  "log": [
@@ -4453,7 +4454,17 @@
    "name": "Shaymin",
    "n": "087",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:36:14.884Z",
+   "k": "en|sv08.5|sv08.5-121",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Professor Turo's Scenario",
+   "n": "121",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:36:08.660Z"
+ "updated": "2026-12-07T23:36:17.194Z"
 }
