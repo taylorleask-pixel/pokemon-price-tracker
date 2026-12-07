@@ -413,7 +413,8 @@
   "en|me02.5|me02.5-134": "n",
   "en|me02.5|me02.5-168": "n",
   "en|me02.5|me02.5-007": "n",
-  "en|me02.5|me02.5-156": "n"
+  "en|me02.5|me02.5-156": "n",
+  "en|me02.5|me02.5-100": "n"
  },
  "had": {},
  "log": [
@@ -4936,7 +4937,17 @@
    "name": "Canari",
    "n": "185",
    "set": "Ascended Heroes"
+  },
+  {
+   "t": "2026-12-07T23:43:49.732Z",
+   "k": "en|me02.5|me02.5-100",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Team Rocket's Diglett",
+   "n": "100",
+   "set": "Ascended Heroes"
   }
  ],
- "updated": "2026-12-07T23:43:23.154Z"
+ "updated": "2026-12-07T23:43:52.382Z"
 }
