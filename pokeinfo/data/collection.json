@@ -354,7 +354,8 @@
   "en|sv08.5|sv08.5-077": "n",
   "en|sv08.5|sv08.5-009": "n",
   "en|sv08.5|sv08.5-020": "n",
-  "en|sv08.5|sv08.5-102": "n"
+  "en|sv08.5|sv08.5-102": "n",
+  "en|sv08.5|sv08.5-068": "n"
  },
  "had": {},
  "log": [
@@ -4277,7 +4278,17 @@
    "name": "Bug Catching Set",
    "n": "102",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:32:59.768Z",
+   "k": "en|sv08.5|sv08.5-068",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Heatran",
+   "n": "068",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:32:51.587Z"
+ "updated": "2026-12-07T23:33:01.986Z"
 }
