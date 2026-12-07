@@ -436,7 +436,8 @@
   "en|sv08.5|sv08.5-100": "r",
   "en|sv08.5|sv08.5-055": "r",
   "en|sv08.5|sv08.5-044": "r",
-  "en|sv08.5|sv08.5-085": "r"
+  "en|sv08.5|sv08.5-085": "r",
+  "en|me06|me06-103": "n"
  },
  "had": {},
  "log": [
@@ -5249,7 +5250,17 @@
    "name": "Fan Rotom",
    "n": "085",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:48:20.653Z",
+   "k": "en|me06|me06-103",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Zinnia's Trust",
+   "n": "103",
+   "set": "Delta Reign"
   }
  ],
- "updated": "2026-12-07T23:47:59.688Z"
+ "updated": "2026-12-07T23:48:22.774Z"
 }
