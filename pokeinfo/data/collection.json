@@ -363,7 +363,8 @@
   "en|sv08.5|sv08.5-015": "n",
   "en|sv08.5|sv08.5-024": "n",
   "en|sv08.5|sv08.5-113": "n",
-  "en|sv08.5|sv08.5-074": "n"
+  "en|sv08.5|sv08.5-074": "n",
+  "en|sv08.5|sv08.5-053": "n"
  },
  "had": {},
  "log": [
@@ -4376,7 +4377,17 @@
    "name": "Eevee",
    "n": "074",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:34:26.209Z",
+   "k": "en|sv08.5|sv08.5-053",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Hippowdon",
+   "n": "053",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:34:18.275Z"
+ "updated": "2026-12-07T23:34:28.674Z"
 }
