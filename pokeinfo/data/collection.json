@@ -300,7 +300,8 @@
   "en|me06|me06-062": "n",
   "en|me06|me06-092": "n",
   "en|me06|me06-015": "n",
-  "en|me06|me06-001": "n"
+  "en|me06|me06-001": "n",
+  "en|sv10|sv10-094": "n"
  },
  "had": {},
  "log": [
@@ -3673,7 +3674,17 @@
    "name": "Heracross",
    "n": "001",
    "set": "Delta Reign"
+  },
+  {
+   "t": "2026-12-07T23:18:07.912Z",
+   "k": "en|sv10|sv10-094",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Team Rocket's Larvitar",
+   "n": "094",
+   "set": "Destined Rivals"
   }
  ],
- "updated": "2026-12-07T23:16:49.807Z"
+ "updated": "2026-12-07T23:18:10.222Z"
 }
