@@ -302,7 +302,7 @@ function renderHome() {
     const q = S.q.trim().toLowerCase();
     const setText = (s) => `${s.name} ${enName(s)} ${s.serie} ${enSerie(s.serie)} ${s.id} ${s.abbr || ""} ${(s.date || "").slice(0, 4)}`.toLowerCase();
     const isCode = (s, w) => w === s.id.toLowerCase() || (s.abbr && w === s.abbr.toLowerCase());
-    let list = sets.filter((s) => (!q || setText(s).includes(q) || q.split(/\s+/).some((w) => isCode(s, w))) &&
+    let list = sets.filter((s) => !s.hidden && (!q || setText(s).includes(q) || q.split(/\s+/).some((w) => isCode(s, w))) &&
       (S.show === "all" || (S.show === "started" ? own[s.id]?.cards : own[s.id]?.cards >= s.cards_n)));
     if (S.newest) list = list.slice().reverse();
     // a subset (Trainer Gallery, Shiny Vault, Classic Collection...) sits straight after its main set

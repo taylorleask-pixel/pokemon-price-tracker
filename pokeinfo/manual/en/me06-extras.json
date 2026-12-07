@@ -1,0 +1,131 @@
+{
+ "id": "me06-extras",
+ "name": "Delta Reign promos and stamps",
+ "serie": "Mega Evolution",
+ "serie_id": "me",
+ "date": "2026-11-06",
+ "official": null,
+ "hidden": true,
+ "note": "Promos and stamped copies of Delta Reign cards, from Taylor's Grand Master checklist. Shown under Delta Reign.",
+ "cards": [
+  {
+   "n": "MEP 111",
+   "name": "Masquerain (Promo)",
+   "v": "h",
+   "r": "Promo",
+   "from": "Delta Reign"
+  },
+  {
+   "n": "MEP 111",
+   "name": "Masquerain (Staff stamped)",
+   "v": "h",
+   "r": "Promo",
+   "from": "Delta Reign"
+  },
+  {
+   "n": "MEP 112",
+   "name": "Magmortar (Promo)",
+   "v": "h",
+   "r": "Promo",
+   "from": "Delta Reign"
+  },
+  {
+   "n": "MEP 112",
+   "name": "Magmortar (Staff stamped)",
+   "v": "h",
+   "r": "Promo",
+   "from": "Delta Reign"
+  },
+  {
+   "n": "MEP 113",
+   "name": "Enamorus (Promo)",
+   "v": "h",
+   "r": "Promo",
+   "from": "Delta Reign"
+  },
+  {
+   "n": "MEP 113",
+   "name": "Enamorus (Staff stamped)",
+   "v": "h",
+   "r": "Promo",
+   "from": "Delta Reign"
+  },
+  {
+   "n": "MEP 114",
+   "name": "Kommo-o (Promo)",
+   "v": "h",
+   "r": "Promo",
+   "from": "Delta Reign"
+  },
+  {
+   "n": "MEP 114",
+   "name": "Kommo-o (Staff stamped)",
+   "v": "h",
+   "r": "Promo",
+   "from": "Delta Reign"
+  },
+  {
+   "n": "MEP 115",
+   "name": "Spritzee (Promo)",
+   "v": "h",
+   "r": "Promo",
+   "from": "Delta Reign"
+  },
+  {
+   "n": "MEP 116",
+   "name": "Seel (Promo)",
+   "v": "h",
+   "r": "Promo",
+   "from": "Delta Reign"
+  },
+  {
+   "n": "MEP 117",
+   "name": "Kyogre (Promo)",
+   "v": "h",
+   "r": "Promo",
+   "from": "Delta Reign"
+  },
+  {
+   "n": "MEP 117",
+   "name": "Kyogre (Pokémon Center stamped)",
+   "v": "h",
+   "r": "Promo",
+   "from": "Delta Reign"
+  },
+  {
+   "n": "MEP 118",
+   "name": "Mega Rayquaza ex (Promo)",
+   "v": "h",
+   "r": "Promo",
+   "from": "Delta Reign"
+  },
+  {
+   "n": "026/103",
+   "name": "Kyogre (What's Your Favorite? stamp)",
+   "v": "h",
+   "r": "Rare",
+   "from": "Delta Reign"
+  },
+  {
+   "n": "045/103",
+   "name": "Giratina (What's Your Favorite? stamp)",
+   "v": "h",
+   "r": "Rare",
+   "from": "Delta Reign"
+  },
+  {
+   "n": "053/103",
+   "name": "Groudon (What's Your Favorite? stamp)",
+   "v": "h",
+   "r": "Rare",
+   "from": "Delta Reign"
+  },
+  {
+   "n": "102/103",
+   "name": "Tate & Liza's Training (Professor Program stamp)",
+   "v": "r",
+   "r": "Uncommon",
+   "from": "Delta Reign"
+  }
+ ]
+}

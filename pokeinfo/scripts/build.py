@@ -234,7 +234,7 @@ def add_manual(lang, sets):
         path.write_text(json.dumps({"id": m["id"], "name": m["name"], "note": m.get("note"), "cards": rows}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         sets.append({"id": m["id"], "name": m["name"], "serie": m.get("serie"), "serie_id": m.get("serie_id"), "date": m.get("date"),
                      "official": m.get("official"), "total": len(rows), "cards_n": len(rows),
-                     "img_n": sum(1 for r in rows if r.get("img") or r.get("ps")), "logo": m.get("logo"), "symbol": None, "abbr": m.get("abbr"), "manual": True, **({"cover_pick": m["cover"]} if m.get("cover") else {})})
+                     "img_n": sum(1 for r in rows if r.get("img") or r.get("ps")), "logo": m.get("logo"), "symbol": None, "abbr": m.get("abbr"), "manual": True, **({"cover_pick": m["cover"]} if m.get("cover") else {}), **({"hidden": True} if m.get("hidden") else {})})
         print(f"   added by hand: {m['name']} ({len(rows)} cards, {found} matched to the original card)")
 
 
@@ -406,6 +406,27 @@ def add_art(lang, sets):
                 x["art"] = art
 
 
+def apply_variants(lang, sets):
+    """Versions per card from manual/variants.json, for sets where the database doesn't list them yet."""
+    try:
+        over = json.loads((MANUAL / "variants.json").read_text(encoding="utf-8")).get(lang, {})
+    except Exception:  # noqa: BLE001
+        return
+    for sid, vs in over.items():
+        path = OUT / lang / "sets" / f"{sid}.json"
+        if not path.exists():
+            continue
+        data = json.loads(path.read_text(encoding="utf-8"))
+        changed = False
+        for c in data["cards"]:
+            v = vs.get(c["n"].split("/")[0].zfill(3))
+            if v and c.get("v") != v:
+                c["v"] = v
+                changed = True
+        if changed:
+            path.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
+
 def link_stamped(lang, sets):
     """Grandmaster set: stamped reprints of a set's cards that live in other sets (Trick or Trade pumpkin stamps,
     holiday calendar snowflakes, prerelease stamps...). Each card in those sets says which set it was first in
@@ -504,6 +525,7 @@ def build_lang(lang):
     apply_art(lang, sets)
     fill_logos(lang, sets)
     add_art(lang, sets)
+    apply_variants(lang, sets)
     link_stamped(lang, sets)
     if lang != "en":   # English names beside Japanese, Korean and Chinese ones, for cards with no picture
         from en_names import add_english
