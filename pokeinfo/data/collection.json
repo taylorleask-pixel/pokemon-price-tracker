@@ -369,7 +369,8 @@
   "en|sv08.5|sv08.5-003": "n",
   "en|sv08.5|sv08.5-047": "n",
   "en|sv08.5|sv08.5-090": "n",
-  "en|sv08.5|sv08.5-042": "n"
+  "en|sv08.5|sv08.5-042": "n",
+  "en|sv08.5|sv08.5-087": "n"
  },
  "had": {},
  "log": [
@@ -4442,7 +4443,17 @@
    "name": "Scream Tail",
    "n": "042",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:36:06.482Z",
+   "k": "en|sv08.5|sv08.5-087",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Shaymin",
+   "n": "087",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:35:56.990Z"
+ "updated": "2026-12-07T23:36:08.660Z"
 }
