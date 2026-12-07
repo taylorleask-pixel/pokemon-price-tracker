@@ -433,7 +433,8 @@
   "en|sv08.5|sv08.5-106": "r",
   "en|sv08.5|sv08.5-045": "r",
   "en|sv08.5|sv08.5-046": "r",
-  "en|sv08.5|sv08.5-100": "r"
+  "en|sv08.5|sv08.5-100": "r",
+  "en|sv08.5|sv08.5-055": "r"
  },
  "had": {},
  "log": [
@@ -5196,7 +5197,17 @@
    "name": "Bug Catching Set",
    "n": "102",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:47:25.641Z",
+   "k": "en|sv08.5|sv08.5-055",
+   "a": "added",
+   "v": "r",
+   "from": "",
+   "name": "Great Tusk",
+   "n": "055",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:47:18.233Z"
+ "updated": "2026-12-07T23:47:27.785Z"
 }
