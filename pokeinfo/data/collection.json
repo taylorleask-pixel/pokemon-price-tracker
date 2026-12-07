@@ -338,7 +338,8 @@
   "en|me06|me06-075": "h",
   "en|me06|me06-019": "h",
   "en|me06|me06-053": "h",
-  "en|sv10|sv10-056": "h"
+  "en|sv10|sv10-056": "h",
+  "en|sv10|sv10-096": "h"
  },
  "had": {},
  "log": [
@@ -4101,7 +4102,17 @@
    "name": "Gorebyss",
    "n": "056",
    "set": "Destined Rivals"
+  },
+  {
+   "t": "2026-12-07T23:30:27.416Z",
+   "k": "en|sv10|sv10-096",
+   "a": "added",
+   "v": "h",
+   "from": "",
+   "name": "Team Rocket's Tyranitar",
+   "n": "096",
+   "set": "Destined Rivals"
   }
  ],
- "updated": "2026-12-07T23:30:23.459Z"
+ "updated": "2026-12-07T23:30:29.608Z"
 }
