@@ -432,7 +432,7 @@
   "en|sv08.5|sv08.5-094": "r",
   "en|sv08.5|sv08.5-106": "r",
   "en|sv08.5|sv08.5-045": "r",
-  "en|sv08.5|sv08.5-046": "r",
+  "en|sv08.5|sv08.5-046": "hr",
   "en|sv08.5|sv08.5-100": "r",
   "en|sv08.5|sv08.5-055": "r",
   "en|sv08.5|sv08.5-044": "hr",
@@ -5281,7 +5281,17 @@
    "name": "Glaceon",
    "n": "025",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:49:01.492Z",
+   "k": "en|sv08.5|sv08.5-046",
+   "a": "versions",
+   "v": "hr",
+   "from": "r",
+   "name": "Iron Boulder",
+   "n": "046",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:48:57.482Z"
+ "updated": "2026-12-07T23:49:03.735Z"
 }
