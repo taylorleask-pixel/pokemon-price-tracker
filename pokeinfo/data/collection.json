@@ -440,7 +440,8 @@
   "en|me06|me06-103": "n",
   "en|sv08.5|sv08.5-025": "h",
   "en|sv08.5|sv08.5-005": "h",
-  "en|sv08.5|sv08.5-080": "h"
+  "en|sv08.5|sv08.5-080": "h",
+  "en|sv08.5|sv08.5-070": "h"
  },
  "had": {},
  "log": [
@@ -5323,7 +5324,17 @@
    "name": "Dudunsparce",
    "n": "080",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:49:32.035Z",
+   "k": "en|sv08.5|sv08.5-070",
+   "a": "added",
+   "v": "h",
+   "from": "",
+   "name": "Archaludon",
+   "n": "070",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:49:28.277Z"
+ "updated": "2026-12-07T23:49:34.255Z"
 }
