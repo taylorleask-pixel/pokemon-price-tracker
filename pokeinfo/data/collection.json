@@ -430,7 +430,8 @@
   "en|me02.5|me02.5-123": "n",
   "en|me02.5|me02.5-093": "n",
   "en|sv08.5|sv08.5-094": "r",
-  "en|sv08.5|sv08.5-106": "r"
+  "en|sv08.5|sv08.5-106": "r",
+  "en|sv08.5|sv08.5-045": "r"
  },
  "had": {},
  "log": [
@@ -5123,7 +5124,17 @@
    "name": "Earthen Vessel",
    "n": "106",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:46:27.086Z",
+   "k": "en|sv08.5|sv08.5-045",
+   "a": "added",
+   "v": "r",
+   "from": "",
+   "name": "Fezandipiti",
+   "n": "045",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:46:22.965Z"
+ "updated": "2026-12-07T23:46:29.314Z"
 }
