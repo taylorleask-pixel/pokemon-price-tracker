@@ -359,7 +359,8 @@
   "en|sv08.5|sv08.5-105": "n",
   "en|sv08.5|sv08.5-072": "n",
   "en|sv08.5|sv08.5-069": "n",
-  "en|sv08.5|sv08.5-125": "n"
+  "en|sv08.5|sv08.5-125": "n",
+  "en|sv08.5|sv08.5-015": "n"
  },
  "had": {},
  "log": [
@@ -4332,7 +4333,17 @@
    "name": "Professor's Research",
    "n": "125",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:33:44.638Z",
+   "k": "en|sv08.5|sv08.5-015",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Litleo",
+   "n": "015",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:33:39.534Z"
+ "updated": "2026-12-07T23:33:46.758Z"
 }
