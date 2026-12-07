@@ -386,7 +386,8 @@
   "en|sv08.5|sv08.5-109": "n",
   "en|sv08.5|sv08.5-089": "n",
   "en|sv08.5|sv08.5-114": "n",
-  "en|sv08.5|sv08.5-086": "n"
+  "en|sv08.5|sv08.5-086": "n",
+  "en|sv08.5|sv08.5-084": "n"
  },
  "had": {},
  "log": [
@@ -4629,7 +4630,17 @@
    "name": "Regigigas",
    "n": "086",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:39:15.740Z",
+   "k": "en|sv08.5|sv08.5-084",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Lopunny",
+   "n": "084",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:39:14.213Z"
+ "updated": "2026-12-07T23:39:16.568Z"
 }
