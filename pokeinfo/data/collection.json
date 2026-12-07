@@ -276,7 +276,8 @@
   "en|sv10|sv10-132": "n",
   "en|me06|me06-032": "nr",
   "en|me06|me06-089": "n",
-  "en|me06|me06-059": "n"
+  "en|me06|me06-059": "n",
+  "en|me06|me06-024": "n"
  },
  "had": {},
  "log": [
@@ -3409,7 +3410,17 @@
    "name": "Jolteon",
    "n": "032",
    "set": "Delta Reign"
+  },
+  {
+   "t": "2026-12-07T23:11:39.122Z",
+   "k": "en|me06|me06-024",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Heatmor",
+   "n": "024",
+   "set": "Delta Reign"
   }
  ],
- "updated": "2026-12-07T23:11:26.812Z"
+ "updated": "2026-12-07T23:11:41.299Z"
 }
