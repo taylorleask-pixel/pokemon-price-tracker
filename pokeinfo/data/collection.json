@@ -362,7 +362,8 @@
   "en|sv08.5|sv08.5-125": "n",
   "en|sv08.5|sv08.5-015": "n",
   "en|sv08.5|sv08.5-024": "n",
-  "en|sv08.5|sv08.5-113": "n"
+  "en|sv08.5|sv08.5-113": "n",
+  "en|sv08.5|sv08.5-074": "n"
  },
  "had": {},
  "log": [
@@ -4365,7 +4366,17 @@
    "name": "Kieran",
    "n": "113",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:34:16.082Z",
+   "k": "en|sv08.5|sv08.5-074",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Eevee",
+   "n": "074",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:34:07.010Z"
+ "updated": "2026-12-07T23:34:18.275Z"
 }
