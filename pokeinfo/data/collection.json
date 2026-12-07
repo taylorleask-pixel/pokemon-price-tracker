@@ -284,7 +284,7 @@
   "en|me06|me06-079": "n",
   "en|me06|me06-008": "n",
   "en|me06|me06-046": "r",
-  "en|me06|me06-058": "r",
+  "en|me06|me06-058": "nr",
   "en|me06|me06-052": "h",
   "en|me06|me06-035": "n",
   "en|me06|me06-028": "n",
@@ -4036,7 +4036,17 @@
    "name": "Cacnea",
    "n": "004",
    "set": "Delta Reign"
+  },
+  {
+   "t": "2026-12-07T23:29:33.394Z",
+   "k": "en|me06|me06-058",
+   "a": "versions",
+   "v": "nr",
+   "from": "r",
+   "name": "Spinarak",
+   "n": "058",
+   "set": "Delta Reign"
   }
  ],
- "updated": "2026-12-07T23:29:05.606Z"
+ "updated": "2026-12-07T23:29:35.548Z"
 }
