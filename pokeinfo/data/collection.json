@@ -323,7 +323,8 @@
   "en|sv10|sv10-138": "n",
   "en|sv10|sv10-062": "n",
   "en|sv10|sv10-063": "n",
-  "en|sv10|sv10-127": "n"
+  "en|sv10|sv10-127": "n",
+  "en|sv10|sv10-084": "n"
  },
  "had": {},
  "log": [
@@ -3926,7 +3927,17 @@
    "name": "Team Rocket's Murkrow",
    "n": "127",
    "set": "Destined Rivals"
+  },
+  {
+   "t": "2026-12-07T23:24:44.894Z",
+   "k": "en|sv10|sv10-084",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Steven's Claydol",
+   "n": "084",
+   "set": "Destined Rivals"
   }
  ],
- "updated": "2026-12-07T23:24:29.314Z"
+ "updated": "2026-12-07T23:24:47.085Z"
 }
