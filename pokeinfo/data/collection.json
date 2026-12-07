@@ -358,7 +358,7 @@
   "en|sv08.5|sv08.5-068": "n",
   "en|sv08.5|sv08.5-105": "n",
   "en|sv08.5|sv08.5-072": "n",
-  "en|sv08.5|sv08.5-069": "n",
+  "en|sv08.5|sv08.5-069": "nr",
   "en|sv08.5|sv08.5-125": "n",
   "en|sv08.5|sv08.5-015": "n",
   "en|sv08.5|sv08.5-024": "n",
@@ -5207,7 +5207,17 @@
    "name": "Great Tusk",
    "n": "055",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:47:35.389Z",
+   "k": "en|sv08.5|sv08.5-069",
+   "a": "versions",
+   "v": "nr",
+   "from": "n",
+   "name": "Duraludon",
+   "n": "069",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:47:27.785Z"
+ "updated": "2026-12-07T23:47:37.615Z"
 }
