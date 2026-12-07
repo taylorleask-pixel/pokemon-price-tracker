@@ -422,7 +422,8 @@
   "en|me02.5|me02.5-050": "n",
   "en|me02.5|me02.5-165": "n",
   "en|me02.5|me02.5-029": "n",
-  "en|me02.5|me02.5-004": "n"
+  "en|me02.5|me02.5-004": "n",
+  "en|me02.5|me02.5-130": "n"
  },
  "had": {},
  "log": [
@@ -5035,7 +5036,17 @@
    "name": "Erika's Bellsprout",
    "n": "004",
    "set": "Ascended Heroes"
+  },
+  {
+   "t": "2026-12-07T23:45:08.704Z",
+   "k": "en|me02.5|me02.5-130",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Galarian Zigzagoon",
+   "n": "130",
+   "set": "Ascended Heroes"
   }
  ],
- "updated": "2026-12-07T23:44:44.850Z"
+ "updated": "2026-12-07T23:45:10.822Z"
 }
