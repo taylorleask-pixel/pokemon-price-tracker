@@ -443,7 +443,8 @@
   "en|sv08.5|sv08.5-080": "h",
   "en|sv08.5|sv08.5-070": "h",
   "en|me06|me06-005": "h",
-  "en|me06|me06-045": "h"
+  "en|me06|me06-045": "h",
+  "en|me06|me06-057": "h"
  },
  "had": {},
  "log": [
@@ -5356,7 +5357,17 @@
    "name": "Giratina",
    "n": "045",
    "set": "Delta Reign"
+  },
+  {
+   "t": "2026-12-07T23:50:25.931Z",
+   "k": "en|me06|me06-057",
+   "a": "added",
+   "v": "h",
+   "from": "",
+   "name": "Nidoqueen",
+   "n": "057",
+   "set": "Delta Reign"
   }
  ],
- "updated": "2026-12-07T23:50:17.700Z"
+ "updated": "2026-12-07T23:50:28.311Z"
 }
