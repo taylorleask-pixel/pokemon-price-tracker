@@ -435,7 +435,7 @@
   "en|sv08.5|sv08.5-046": "r",
   "en|sv08.5|sv08.5-100": "r",
   "en|sv08.5|sv08.5-055": "r",
-  "en|sv08.5|sv08.5-044": "r",
+  "en|sv08.5|sv08.5-044": "hr",
   "en|sv08.5|sv08.5-085": "r",
   "en|me06|me06-103": "n"
  },
@@ -5260,7 +5260,17 @@
    "name": "Zinnia's Trust",
    "n": "103",
    "set": "Delta Reign"
+  },
+  {
+   "t": "2026-12-07T23:48:46.430Z",
+   "k": "en|sv08.5|sv08.5-044",
+   "a": "versions",
+   "v": "hr",
+   "from": "r",
+   "name": "Munkidori",
+   "n": "044",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:48:22.774Z"
+ "updated": "2026-12-07T23:48:48.560Z"
 }
