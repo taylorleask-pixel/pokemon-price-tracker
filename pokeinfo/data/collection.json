@@ -376,7 +376,8 @@
   "en|sv08.5|sv08.5-050": "n",
   "en|sv08.5|sv08.5-019": "n",
   "en|sv08.5|sv08.5-039": "n",
-  "en|sv08.5|sv08.5-096": "n"
+  "en|sv08.5|sv08.5-096": "n",
+  "en|sv08.5|sv08.5-061": "n"
  },
  "had": {},
  "log": [
@@ -4519,7 +4520,17 @@
    "name": "Black Belt's Training",
    "n": "096",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:37:32.731Z",
+   "k": "en|sv08.5|sv08.5-061",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Sneasel",
+   "n": "061",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:37:25.110Z"
+ "updated": "2026-12-07T23:37:34.890Z"
 }
