@@ -381,7 +381,8 @@
   "en|sv08.5|sv08.5-099": "n",
   "en|sv08.5|sv08.5-001": "n",
   "en|sv08.5|sv08.5-021": "n",
-  "en|sv08.5|sv08.5-112": "n"
+  "en|sv08.5|sv08.5-112": "n",
+  "en|sv08.5|sv08.5-088": "n"
  },
  "had": {},
  "log": [
@@ -4574,7 +4575,17 @@
    "name": "Janine's Secret Art",
    "n": "112",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:38:34.666Z",
+   "k": "en|sv08.5|sv08.5-088",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Furfrou",
+   "n": "088",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:38:23.935Z"
+ "updated": "2026-12-07T23:38:36.830Z"
 }
