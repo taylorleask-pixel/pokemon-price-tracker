@@ -341,7 +341,7 @@
   "en|sv10|sv10-056": "h",
   "en|sv10|sv10-096": "h",
   "en|sv10|sv10-137": "n",
-  "en|sv08.5|sv08.5-062": "n",
+  "en|sv08.5|sv08.5-062": "nr",
   "en|sv08.5|sv08.5-016": "n",
   "en|sv08.5|sv08.5-101": "n",
   "en|sv08.5|sv08.5-036": "n",
@@ -5228,7 +5228,17 @@
    "name": "Munkidori",
    "n": "044",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:47:48.976Z",
+   "k": "en|sv08.5|sv08.5-062",
+   "a": "versions",
+   "v": "nr",
+   "from": "n",
+   "name": "Houndour",
+   "n": "062",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:47:45.604Z"
+ "updated": "2026-12-07T23:47:51.132Z"
 }
