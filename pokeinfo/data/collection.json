@@ -431,7 +431,7 @@
   "en|me02.5|me02.5-093": "n",
   "en|sv08.5|sv08.5-094": "r",
   "en|sv08.5|sv08.5-106": "r",
-  "en|sv08.5|sv08.5-045": "r",
+  "en|sv08.5|sv08.5-045": "hr",
   "en|sv08.5|sv08.5-046": "hr",
   "en|sv08.5|sv08.5-100": "r",
   "en|sv08.5|sv08.5-055": "r",
@@ -5291,7 +5291,17 @@
    "name": "Iron Boulder",
    "n": "046",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:49:06.747Z",
+   "k": "en|sv08.5|sv08.5-045",
+   "a": "versions",
+   "v": "hr",
+   "from": "r",
+   "name": "Fezandipiti",
+   "n": "045",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:49:03.735Z"
+ "updated": "2026-12-07T23:49:09.062Z"
 }
