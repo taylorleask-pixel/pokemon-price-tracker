@@ -438,7 +438,8 @@
   "en|sv08.5|sv08.5-044": "hr",
   "en|sv08.5|sv08.5-085": "r",
   "en|me06|me06-103": "n",
-  "en|sv08.5|sv08.5-025": "h"
+  "en|sv08.5|sv08.5-025": "h",
+  "en|sv08.5|sv08.5-005": "h"
  },
  "had": {},
  "log": [
@@ -5301,7 +5302,17 @@
    "name": "Fezandipiti",
    "n": "045",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:49:15.573Z",
+   "k": "en|sv08.5|sv08.5-005",
+   "a": "added",
+   "v": "h",
+   "from": "",
+   "name": "Leafeon",
+   "n": "005",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:49:09.062Z"
+ "updated": "2026-12-07T23:49:17.765Z"
 }
