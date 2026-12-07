@@ -447,7 +447,8 @@
   "en|me06|me06-057": "h",
   "en|me06|me06-021": "h",
   "en|sv10|sv10-146": "h",
-  "en|sv08.5|sv08.5-110": "n"
+  "en|sv08.5|sv08.5-110": "n",
+  "en|sv08.5|sv08.5-111": "n"
  },
  "had": {},
  "log": [
@@ -5400,7 +5401,17 @@
    "name": "Glass Trumpet",
    "n": "110",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:52:23.007Z",
+   "k": "en|sv08.5|sv08.5-111",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Haban Berry",
+   "n": "111",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:52:04.604Z"
+ "updated": "2026-12-07T23:52:25.139Z"
 }
