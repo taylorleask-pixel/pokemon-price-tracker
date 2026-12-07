@@ -254,7 +254,8 @@
   "en|sv05|sv05-014": "r",
   "en|sv05|sv05-004": "r",
   "en|sv08.5|sv08.5-043": "h",
-  "en|sv08.5|sv08.5-011": "h"
+  "en|sv08.5|sv08.5-011": "h",
+  "en|me06|me06-081": "n"
  },
  "had": {},
  "log": [
@@ -3077,7 +3078,17 @@
    "name": "Hydrapple ex",
    "n": "011",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T22:57:40.508Z",
+   "k": "en|me06|me06-081",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Swablu",
+   "n": "081",
+   "set": "Delta Reign"
   }
  ],
- "updated": "2026-11-25T01:27:26.681Z"
+ "updated": "2026-12-07T22:57:42.764Z"
 }
