@@ -354,7 +354,7 @@
   "en|sv08.5|sv08.5-077": "n",
   "en|sv08.5|sv08.5-009": "nr",
   "en|sv08.5|sv08.5-020": "n",
-  "en|sv08.5|sv08.5-102": "n",
+  "en|sv08.5|sv08.5-102": "nr",
   "en|sv08.5|sv08.5-068": "n",
   "en|sv08.5|sv08.5-105": "n",
   "en|sv08.5|sv08.5-072": "n",
@@ -5186,7 +5186,17 @@
    "name": "Applin",
    "n": "009",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:47:15.934Z",
+   "k": "en|sv08.5|sv08.5-102",
+   "a": "versions",
+   "v": "nr",
+   "from": "n",
+   "name": "Bug Catching Set",
+   "n": "102",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:47:08.632Z"
+ "updated": "2026-12-07T23:47:18.233Z"
 }
