@@ -416,7 +416,8 @@
   "en|me02.5|me02.5-156": "n",
   "en|me02.5|me02.5-100": "n",
   "en|me02.5|me02.5-020": "n",
-  "en|me02.5|me02.5-030": "n"
+  "en|me02.5|me02.5-030": "n",
+  "en|me02.5|me02.5-208": "n"
  },
  "had": {},
  "log": [
@@ -4969,7 +4970,17 @@
    "name": "Pignite",
    "n": "030",
    "set": "Ascended Heroes"
+  },
+  {
+   "t": "2026-12-07T23:44:11.159Z",
+   "k": "en|me02.5|me02.5-208",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Team Rocket's Proton",
+   "n": "208",
+   "set": "Ascended Heroes"
   }
  ],
- "updated": "2026-12-07T23:44:07.386Z"
+ "updated": "2026-12-07T23:44:13.429Z"
 }
