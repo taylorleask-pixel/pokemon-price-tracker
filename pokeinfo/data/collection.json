@@ -448,7 +448,8 @@
   "en|me06|me06-021": "h",
   "en|sv10|sv10-146": "h",
   "en|sv08.5|sv08.5-110": "n",
-  "en|sv08.5|sv08.5-111": "n"
+  "en|sv08.5|sv08.5-111": "n",
+  "en|me06|me06-085": "n"
  },
  "had": {},
  "log": [
@@ -5411,7 +5412,17 @@
    "name": "Haban Berry",
    "n": "111",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:52:56.475Z",
+   "k": "en|me06|me06-085",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Tornadus",
+   "n": "085",
+   "set": "Delta Reign"
   }
  ],
- "updated": "2026-12-07T23:52:25.139Z"
+ "updated": "2026-12-07T23:52:58.784Z"
 }
