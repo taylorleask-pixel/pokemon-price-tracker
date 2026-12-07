@@ -428,7 +428,8 @@
   "en|me02.5|me02.5-083": "n",
   "en|me02.5|me02.5-124": "n",
   "en|me02.5|me02.5-123": "n",
-  "en|me02.5|me02.5-093": "n"
+  "en|me02.5|me02.5-093": "n",
+  "en|sv08.5|sv08.5-094": "r"
  },
  "had": {},
  "log": [
@@ -5101,7 +5102,17 @@
    "name": "Swirlix",
    "n": "093",
    "set": "Ascended Heroes"
+  },
+  {
+   "t": "2026-12-07T23:46:14.073Z",
+   "k": "en|sv08.5|sv08.5-094",
+   "a": "added",
+   "v": "r",
+   "from": "",
+   "name": "Area Zero Underdepths",
+   "n": "094",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:45:49.589Z"
+ "updated": "2026-12-07T23:46:16.357Z"
 }
