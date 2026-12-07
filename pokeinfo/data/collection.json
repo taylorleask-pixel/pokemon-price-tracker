@@ -434,7 +434,8 @@
   "en|sv08.5|sv08.5-045": "r",
   "en|sv08.5|sv08.5-046": "r",
   "en|sv08.5|sv08.5-100": "r",
-  "en|sv08.5|sv08.5-055": "r"
+  "en|sv08.5|sv08.5-055": "r",
+  "en|sv08.5|sv08.5-044": "r"
  },
  "had": {},
  "log": [
@@ -5217,7 +5218,17 @@
    "name": "Duraludon",
    "n": "069",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:47:43.447Z",
+   "k": "en|sv08.5|sv08.5-044",
+   "a": "added",
+   "v": "r",
+   "from": "",
+   "name": "Munkidori",
+   "n": "044",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:47:37.615Z"
+ "updated": "2026-12-07T23:47:45.604Z"
 }
