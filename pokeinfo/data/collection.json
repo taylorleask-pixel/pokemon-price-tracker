@@ -346,7 +346,8 @@
   "en|sv08.5|sv08.5-101": "n",
   "en|sv08.5|sv08.5-036": "n",
   "en|sv08.5|sv08.5-079": "n",
-  "en|sv08.5|sv08.5-122": "n"
+  "en|sv08.5|sv08.5-122": "n",
+  "en|sv08.5|sv08.5-107": "n"
  },
  "had": {},
  "log": [
@@ -4189,7 +4190,17 @@
    "name": "Professor's Research",
    "n": "122",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:31:55.374Z",
+   "k": "en|sv08.5|sv08.5-107",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Explorer's Guidance",
+   "n": "107",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:31:50.269Z"
+ "updated": "2026-12-07T23:31:57.697Z"
 }
