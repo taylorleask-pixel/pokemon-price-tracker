@@ -352,7 +352,8 @@
   "en|sv08.5|sv08.5-002": "n",
   "en|sv08.5|sv08.5-081": "n",
   "en|sv08.5|sv08.5-077": "n",
-  "en|sv08.5|sv08.5-009": "n"
+  "en|sv08.5|sv08.5-009": "n",
+  "en|sv08.5|sv08.5-020": "n"
  },
  "had": {},
  "log": [
@@ -4255,7 +4256,17 @@
    "name": "Applin",
    "n": "009",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:32:41.139Z",
+   "k": "en|sv08.5|sv08.5-020",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Goldeen",
+   "n": "020",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:32:33.901Z"
+ "updated": "2026-12-07T23:32:43.302Z"
 }
