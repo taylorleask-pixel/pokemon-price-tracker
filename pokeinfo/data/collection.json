@@ -328,7 +328,8 @@
   "en|sv10|sv10-177": "n",
   "en|sv10|sv10-103": "n",
   "en|me06|me06-065": "n",
-  "en|me06|me06-041": "n"
+  "en|me06|me06-041": "n",
+  "en|me06|me06-030": "n"
  },
  "had": {},
  "log": [
@@ -3981,7 +3982,17 @@
    "name": "Kilowattrel",
    "n": "041",
    "set": "Delta Reign"
+  },
+  {
+   "t": "2026-12-07T23:26:16.428Z",
+   "k": "en|me06|me06-030",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Electabuzz",
+   "n": "030",
+   "set": "Delta Reign"
   }
  ],
- "updated": "2026-12-07T23:26:05.724Z"
+ "updated": "2026-12-07T23:26:18.560Z"
 }
