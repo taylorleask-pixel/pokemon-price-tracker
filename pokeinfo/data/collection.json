@@ -357,7 +357,8 @@
   "en|sv08.5|sv08.5-102": "n",
   "en|sv08.5|sv08.5-068": "n",
   "en|sv08.5|sv08.5-105": "n",
-  "en|sv08.5|sv08.5-072": "n"
+  "en|sv08.5|sv08.5-072": "n",
+  "en|sv08.5|sv08.5-069": "n"
  },
  "had": {},
  "log": [
@@ -4310,7 +4311,17 @@
    "name": "Drakloak",
    "n": "072",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:33:26.786Z",
+   "k": "en|sv08.5|sv08.5-069",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Duraludon",
+   "n": "069",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:33:24.170Z"
+ "updated": "2026-12-07T23:33:29.020Z"
 }
