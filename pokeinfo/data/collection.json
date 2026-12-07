@@ -408,7 +408,8 @@
   "en|me02.5|me02.5-039": "n",
   "en|me02.5|me02.5-071": "n",
   "en|me02.5|me02.5-060": "n",
-  "en|me02.5|me02.5-211": "n"
+  "en|me02.5|me02.5-211": "n",
+  "en|me02.5|me02.5-181": "n"
  },
  "had": {},
  "log": [
@@ -4871,7 +4872,17 @@
    "name": "Thick Scale",
    "n": "211",
    "set": "Ascended Heroes"
+  },
+  {
+   "t": "2026-12-07T23:42:46.893Z",
+   "k": "en|me02.5|me02.5-181",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Air Balloon",
+   "n": "181",
+   "set": "Ascended Heroes"
   }
  ],
- "updated": "2026-12-07T23:42:43.212Z"
+ "updated": "2026-12-07T23:42:49.183Z"
 }
