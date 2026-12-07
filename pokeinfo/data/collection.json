@@ -407,7 +407,8 @@
   "en|me02.5|me02.5-109": "n",
   "en|me02.5|me02.5-039": "n",
   "en|me02.5|me02.5-071": "n",
-  "en|me02.5|me02.5-060": "n"
+  "en|me02.5|me02.5-060": "n",
+  "en|me02.5|me02.5-211": "n"
  },
  "had": {},
  "log": [
@@ -4860,7 +4861,17 @@
    "name": "Eelektrik",
    "n": "060",
    "set": "Ascended Heroes"
+  },
+  {
+   "t": "2026-12-07T23:42:41.121Z",
+   "k": "en|me02.5|me02.5-211",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Thick Scale",
+   "n": "211",
+   "set": "Ascended Heroes"
   }
  ],
- "updated": "2026-12-07T23:42:36.164Z"
+ "updated": "2026-12-07T23:42:43.212Z"
 }
