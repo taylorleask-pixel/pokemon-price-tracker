@@ -273,7 +273,8 @@
   "en|sv10|sv10-059": "n",
   "en|sv10|sv10-006": "n",
   "en|sv10|sv10-107": "n",
-  "en|sv10|sv10-132": "n"
+  "en|sv10|sv10-132": "n",
+  "en|me06|me06-032": "r"
  },
  "had": {},
  "log": [
@@ -3326,7 +3327,17 @@
    "name": "Jolteon",
    "n": "032",
    "set": "Delta Reign"
+  },
+  {
+   "t": "2026-12-07T23:10:23.993Z",
+   "k": "en|me06|me06-032",
+   "a": "added",
+   "v": "r",
+   "from": "",
+   "name": "Jolteon",
+   "n": "032",
+   "set": "Delta Reign"
   }
  ],
- "updated": "2026-12-07T23:10:07.001Z"
+ "updated": "2026-12-07T23:10:26.200Z"
 }
