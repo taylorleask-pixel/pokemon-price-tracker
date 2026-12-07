@@ -441,7 +441,8 @@
   "en|sv08.5|sv08.5-025": "h",
   "en|sv08.5|sv08.5-005": "h",
   "en|sv08.5|sv08.5-080": "h",
-  "en|sv08.5|sv08.5-070": "h"
+  "en|sv08.5|sv08.5-070": "h",
+  "en|me06|me06-005": "h"
  },
  "had": {},
  "log": [
@@ -5334,7 +5335,17 @@
    "name": "Archaludon",
    "n": "070",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:50:09.022Z",
+   "k": "en|me06|me06-005",
+   "a": "added",
+   "v": "h",
+   "from": "",
+   "name": "Cacturne",
+   "n": "005",
+   "set": "Delta Reign"
   }
  ],
- "updated": "2026-12-07T23:49:34.255Z"
+ "updated": "2026-12-07T23:50:11.606Z"
 }
