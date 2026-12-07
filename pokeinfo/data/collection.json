@@ -375,7 +375,8 @@
   "en|sv08.5|sv08.5-093": "n",
   "en|sv08.5|sv08.5-050": "n",
   "en|sv08.5|sv08.5-019": "n",
-  "en|sv08.5|sv08.5-039": "n"
+  "en|sv08.5|sv08.5-039": "n",
+  "en|sv08.5|sv08.5-096": "n"
  },
  "had": {},
  "log": [
@@ -4508,7 +4509,17 @@
    "name": "Aromatisse",
    "n": "039",
    "set": "Prismatic Evolutions"
+  },
+  {
+   "t": "2026-12-07T23:37:22.526Z",
+   "k": "en|sv08.5|sv08.5-096",
+   "a": "added",
+   "v": "n",
+   "from": "",
+   "name": "Black Belt's Training",
+   "n": "096",
+   "set": "Prismatic Evolutions"
   }
  ],
- "updated": "2026-12-07T23:36:50.135Z"
+ "updated": "2026-12-07T23:37:25.110Z"
 }
