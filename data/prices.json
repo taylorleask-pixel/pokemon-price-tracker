@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T17:07+10:00",
+"updated": "2026-12-09T07:24+10:00",
 "listings": [
 {
 "store": "misty",
@@ -1364,7 +1364,7 @@
 {
 "store": "misty",
 "title": "Rebel Clash Booster Box",
-"price": 803.84,
+"price": 803.81,
 "available": true,
 "url": "https://mistyscollectables.com.au/sealed/product/rebel-clash-booster-box",
 "image": "https://images.scrydex.com/pokemon/swsh2-s2/large",
@@ -1379,7 +1379,7 @@
 "key": "box|Rebel Clash",
 "skip": null,
 "first_seen": null,
-"changed": "2026-12-03T02:49+10:00"
+"changed": "2026-12-09T07:24+10:00"
 },
 {
 "store": "misty",
@@ -1404,7 +1404,7 @@
 {
 "store": "misty",
 "title": "Scarlet & Violet Booster Box",
-"price": 485.68,
+"price": 487.3,
 "available": true,
 "url": "https://mistyscollectables.com.au/sealed/product/scarlet-violet-booster-box-sv1-s2",
 "image": "https://images.scrydex.com/pokemon/sv1-s2/large",
@@ -1419,7 +1419,7 @@
 "key": "box|Scarlet & Violet",
 "skip": null,
 "first_seen": null,
-"changed": "2026-12-07T12:34+10:00"
+"changed": "2026-12-09T07:24+10:00"
 },
 {
 "store": "misty",
@@ -1584,7 +1584,7 @@
 {
 "store": "misty",
 "title": "Temporal Forces Booster Box",
-"price": 528.81,
+"price": 528.84,
 "available": true,
 "url": "https://mistyscollectables.com.au/sealed/product/temporal-forces-booster-box",
 "image": "https://images.scrydex.com/pokemon/sv5-s2/large",
@@ -1599,7 +1599,7 @@
 "key": "box|Temporal Forces",
 "skip": null,
 "first_seen": null,
-"changed": "2026-12-08T17:07+10:00"
+"changed": "2026-12-09T07:24+10:00"
 },
 {
 "store": "misty",
@@ -2824,10 +2824,10 @@
 {
 "store": "misty",
 "title": "Black Bolt Elite Trainer Box",
-"price": 299.0,
+"price": 261.8,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/black-bolt-elite-trainer-box",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmtrxj8jb07317vfqbvxkatz1/art-7dcbcfb4.png",
+"url": "https://mistyscollectables.com.au/sealed/product/black-bolt-elite-trainer-box-zsv10pt5-s3",
+"image": "https://images.scrydex.com/pokemon/zsv10pt5-s3/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -2844,10 +2844,10 @@
 {
 "store": "misty",
 "title": "Black Bolt Elite Trainer Box",
-"price": 261.8,
+"price": 299.0,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/black-bolt-elite-trainer-box-zsv10pt5-s3",
-"image": "https://images.scrydex.com/pokemon/zsv10pt5-s3/large",
+"url": "https://mistyscollectables.com.au/sealed/product/black-bolt-elite-trainer-box",
+"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmtrxj8jb07317vfqbvxkatz1/art-7dcbcfb4.png",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -6966,8 +6966,8 @@
 "title": "EX Trainer Kit 2 - Plusle & Minun",
 "price": null,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-2-plusle-minun",
-"image": "https://images.scrydex.com/pokemon/tk2a-s1/large",
+"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-2-plusle-minun-tk2b-s1",
+"image": "https://images.scrydex.com/pokemon/tk2b-s1/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -6986,8 +6986,8 @@
 "title": "EX Trainer Kit 2 - Plusle & Minun",
 "price": null,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-2-plusle-minun-tk2b-s1",
-"image": "https://images.scrydex.com/pokemon/tk2b-s1/large",
+"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-2-plusle-minun",
+"image": "https://images.scrydex.com/pokemon/tk2a-s1/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -12989,10 +12989,10 @@
 {
 "store": "misty",
 "title": "Phantom Forces Booster Box",
-"price": 22000.0,
+"price": null,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/phantom-forces-booster-box",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmu1tukuhi02aeb5bogd2saa4/art-3a403ca5.png",
+"url": "https://mistyscollectables.com.au/sealed/product/phantom-forces-booster-box-xy4-s3",
+"image": "https://images.scrydex.com/pokemon/xy4-s3/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -13009,10 +13009,10 @@
 {
 "store": "misty",
 "title": "Phantom Forces Booster Box",
-"price": null,
+"price": 22000.0,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/phantom-forces-booster-box-xy4-s3",
-"image": "https://images.scrydex.com/pokemon/xy4-s3/large",
+"url": "https://mistyscollectables.com.au/sealed/product/phantom-forces-booster-box",
+"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmu1tukuhi02aeb5bogd2saa4/art-3a403ca5.png",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -19166,8 +19166,8 @@
 "title": "XY 3-Pack Blister with Groudon Pin · (not mint, see photo)",
 "price": 1000.0,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-with-groudon-pin",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubzpg3n5xjuah7qrjl1jb8r/art-7be46e5a.png",
+"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-with-groudon-pin-2",
+"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubzqyr15xk2ah7qyzvs1dpa/art-e67e3f94.png",
 "lang": "EN",
 "auto_packs": [
 {
@@ -19191,8 +19191,8 @@
 "title": "XY 3-Pack Blister with Groudon Pin · (not mint, see photo)",
 "price": 1000.0,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-with-groudon-pin-2",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubzqyr15xk2ah7qyzvs1dpa/art-e67e3f94.png",
+"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-with-groudon-pin",
+"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubzpg3n5xjuah7qrjl1jb8r/art-7be46e5a.png",
 "lang": "EN",
 "auto_packs": [
 {
@@ -22605,7 +22605,7 @@
 "store": "raptor",
 "title": "Pokemon TCG: Mega Evolution Delta Reign Elite Trainer Box",
 "price": 160.0,
-"available": false,
+"available": true,
 "url": "https://raptorgames.com/products/pokemon-tcg-mega-evolution-delta-reign-elite-trainer-box",
 "image": "https://cdn.shopify.com/s/files/1/0602/7021/5324/files/pokemon_tcg_mega_evolution_delta_reign_elite_trainer_box_bdd12.webp?v=1789611063",
 "lang": "EN",
@@ -22619,7 +22619,7 @@
 "key": "etb|Delta Reign",
 "skip": null,
 "first_seen": null,
-"changed": null
+"changed": "2026-12-09T07:24+10:00"
 },
 {
 "store": "raptor",
