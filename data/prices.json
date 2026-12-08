@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T23:29+10:00",
+"updated": "2026-12-08T17:07+10:00",
 "listings": [
 {
 "store": "misty",
@@ -1584,7 +1584,7 @@
 {
 "store": "misty",
 "title": "Temporal Forces Booster Box",
-"price": 529.32,
+"price": 528.81,
 "available": true,
 "url": "https://mistyscollectables.com.au/sealed/product/temporal-forces-booster-box",
 "image": "https://images.scrydex.com/pokemon/sv5-s2/large",
@@ -1599,7 +1599,7 @@
 "key": "box|Temporal Forces",
 "skip": null,
 "first_seen": null,
-"changed": "2026-12-07T12:34+10:00"
+"changed": "2026-12-08T17:07+10:00"
 },
 {
 "store": "misty",
@@ -6966,8 +6966,8 @@
 "title": "EX Trainer Kit 2 - Plusle & Minun",
 "price": null,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-2-plusle-minun-tk2b-s1",
-"image": "https://images.scrydex.com/pokemon/tk2b-s1/large",
+"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-2-plusle-minun",
+"image": "https://images.scrydex.com/pokemon/tk2a-s1/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -6986,8 +6986,8 @@
 "title": "EX Trainer Kit 2 - Plusle & Minun",
 "price": null,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-2-plusle-minun",
-"image": "https://images.scrydex.com/pokemon/tk2a-s1/large",
+"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-2-plusle-minun-tk2b-s1",
+"image": "https://images.scrydex.com/pokemon/tk2b-s1/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -21042,26 +21042,6 @@
 "changed": null
 },
 {
-"store": "eden",
-"title": "Pokemon Nullify Booster Pack",
-"price": 7.0,
-"available": true,
-"url": "https://www.edenhunter.com.au/product/pokemon-nullify-booster-pack/WIUH5RNUBABJNEMA6G5PDTFV",
-"image": null,
-"lang": "EN",
-"auto_packs": null,
-"variant": null,
-"category": "other",
-"set": null,
-"year": null,
-"product": null,
-"packs": null,
-"key": "other|pokemon nullify booster pack",
-"skip": null,
-"first_seen": "2026-11-06T21:58+10:00",
-"changed": "2026-11-06T21:58+10:00"
-},
-{
 "store": "sidequest",
 "title": "(Simplified Chinese) Legendary Celebration Pikachu Poké Ball Gift Set",
 "price": 30.0,
@@ -28965,6 +28945,46 @@
 "skip": null,
 "first_seen": null,
 "changed": null
+},
+{
+"store": "everson",
+"title": "Pokémon TCG: Mega Evolution - Ascended Heroes Focused Fighters Premium Collection",
+"price": 140.0,
+"available": false,
+"url": "https://eetcg.com.au/products/pokemon-tcg-mega-evolution-ascended-heroes-focused-fighters-premium-collection",
+"image": "https://cdn.shopify.com/s/files/1/0417/0219/5361/files/P12105_ME2pt5_3D_Focused_Fighters_Premium_Collection_Left_EN.jpg?v=1796623672",
+"lang": "EN",
+"auto_packs": null,
+"variant": null,
+"category": "other",
+"set": "Ascended Heroes",
+"year": 2026,
+"product": null,
+"packs": null,
+"key": "other|pokemon tcg mega evolution - ascended heroes focused fighters premium collection",
+"skip": null,
+"first_seen": "2026-12-08T17:07+10:00",
+"changed": "2026-12-08T17:07+10:00"
+},
+{
+"store": "everson",
+"title": "Pokémon TCG: Mega Evolution— Ascended Heroes Elite Trainer Box  RESTOCKING SOON",
+"price": 125.0,
+"available": false,
+"url": "https://eetcg.com.au/products/pokemon-tcg-mega-evolution-ascended-heroes-elite-trainer-box",
+"image": "https://cdn.shopify.com/s/files/1/0417/0219/5361/files/10-10315-101-ME-Ascended-Heroes-ETB-4-1024x976.jpg?v=1796623873",
+"lang": "EN",
+"auto_packs": null,
+"variant": null,
+"category": "etb",
+"set": "Ascended Heroes",
+"year": 2026,
+"product": null,
+"packs": 9,
+"key": "etb|Ascended Heroes",
+"skip": null,
+"first_seen": "2026-12-08T17:07+10:00",
+"changed": "2026-12-08T17:07+10:00"
 },
 {
 "store": "dorky",

@@ -1,6 +1,53 @@
 {
-"updated": "2026-12-07T23:29+10:00",
+"updated": "2026-12-08T17:07+10:00",
 "events": [
+{
+"time": "2026-12-08T17:07+10:00",
+"store": "misty",
+"key": "box|Temporal Forces",
+"title": "Temporal Forces Booster Box",
+"url": "https://mistyscollectables.com.au/sealed/product/temporal-forces-booster-box",
+"category": "box",
+"lang": "EN",
+"type": "price-down",
+"old": 529.32,
+"new": 528.81
+},
+{
+"time": "2026-12-08T17:07+10:00",
+"store": "everson",
+"key": "other|pokemon tcg mega evolution - ascended heroes focused fighters premium collection",
+"title": "Pokémon TCG: Mega Evolution - Ascended Heroes Focused Fighters Premium Collection",
+"url": "https://eetcg.com.au/products/pokemon-tcg-mega-evolution-ascended-heroes-focused-fighters-premium-collection",
+"category": "other",
+"lang": "EN",
+"type": "new",
+"new": 140.0,
+"available": false
+},
+{
+"time": "2026-12-08T17:07+10:00",
+"store": "everson",
+"key": "etb|Ascended Heroes",
+"title": "Pokémon TCG: Mega Evolution— Ascended Heroes Elite Trainer Box  RESTOCKING SOON",
+"url": "https://eetcg.com.au/products/pokemon-tcg-mega-evolution-ascended-heroes-elite-trainer-box",
+"category": "etb",
+"lang": "EN",
+"type": "new",
+"new": 125.0,
+"available": false
+},
+{
+"time": "2026-12-08T17:07+10:00",
+"store": "eden",
+"key": "other|pokemon nullify booster pack",
+"title": "Pokemon Nullify Booster Pack",
+"url": "https://www.edenhunter.com.au/product/pokemon-nullify-booster-pack/WIUH5RNUBABJNEMA6G5PDTFV",
+"category": "other",
+"lang": "EN",
+"type": "removed",
+"old": 7.0
+},
 {
 "time": "2026-12-07T12:34+10:00",
 "store": "misty",
@@ -5068,30 +5115,6 @@
 "lang": "EN",
 "type": "removed",
 "old": 270.0
-},
-{
-"time": "2026-11-08T08:49+10:00",
-"store": "misty",
-"key": "box|Scarlet & Violet",
-"title": "Scarlet & Violet Booster Box",
-"url": "https://mistyscollectables.com.au/sealed/product/scarlet-violet-booster-box-sv1-s2",
-"category": "box",
-"lang": "EN",
-"type": "price-down",
-"old": 493.66,
-"new": 492.67
-},
-{
-"time": "2026-11-08T08:49+10:00",
-"store": "sidequest",
-"key": "etb|Fusion Strike",
-"title": "Fusion Strike Elite Trainer Box & 6 Bonus Cards (Sam's Club) [Miscellaneous Cards & Products]",
-"url": "https://sidequestcards.com.au/products/fusion-strike-elite-trainer-box-6-bonus-cards-sams-club-miscellaneous-cards-products",
-"category": "etb",
-"lang": "EN",
-"type": "price-up",
-"old": 829.5,
-"new": 846.3
 }
 ]
 }

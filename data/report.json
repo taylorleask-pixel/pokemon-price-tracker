@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T23:29+10:00",
+ "updated": "2026-12-08T17:07+10:00",
  "stores": {
   "misty": {
    "ok": true,
@@ -13,8 +13,8 @@
   },
   "eden": {
    "ok": true,
-   "found": 69,
-   "kept": 40
+   "found": 68,
+   "kept": 39
   },
   "sidequest": {
    "ok": true,
@@ -28,8 +28,8 @@
   },
   "everson": {
    "ok": true,
-   "found": 12,
-   "kept": 11
+   "found": 14,
+   "kept": 13
   },
   "dorky": {
    "ok": true,
