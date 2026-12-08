@@ -1,6 +1,309 @@
 {
 "events": [
 {
+"time": "2026-12-08T16:55+10:00",
+"store": "evo-flinders",
+"card": 39,
+"condition": "MP",
+"price": 85.5,
+"url": "https://www.evogamescards.com.au/products/gengar-ex-34-119-xy-phantom-forces-holofoil?variant=50806344908962",
+"type": "price-up",
+"old": 83.5
+},
+{
+"time": "2026-12-08T16:55+10:00",
+"store": "evo-flinders",
+"card": 67,
+"condition": "NM",
+"price": 1656.0,
+"url": "https://www.evogamescards.com.au/products/gengar-vmax-271-264-swsh08-fusion-strike-holofoil?variant=50806424600738",
+"type": "price-up",
+"old": 1641.0
+},
+{
+"time": "2026-12-08T16:55+10:00",
+"store": "evo-orion",
+"card": 47,
+"condition": "LP",
+"price": 67.0,
+"url": "https://www.evogamesorion.com.au/products/gengar-35-83-generations-holofoil?variant=68883766280413",
+"type": "price-up",
+"old": 64.5
+},
+{
+"time": "2026-12-08T16:55+10:00",
+"store": "evo-orion",
+"card": 67,
+"condition": "NM",
+"price": 1656.0,
+"url": "https://www.evogamesorion.com.au/products/gengar-vmax-271-264-swsh08-fusion-strike-holofoil?variant=48540999450845",
+"type": "price-up",
+"old": 1641.0
+},
+{
+"time": "2026-12-08T16:55+10:00",
+"store": "evo-orion",
+"card": 38,
+"condition": "MP",
+"price": 301.0,
+"url": "https://www.evogamesorion.com.au/products/m-gengar-ex-xy166-xy-promos-holofoil?variant=50292088340701",
+"type": "price-down",
+"old": 302.5
+},
+{
+"time": "2026-12-08T16:55+10:00",
+"store": "evo-orion",
+"card": 88,
+"condition": "NM",
+"price": 80.5,
+"url": "https://www.evogamesorion.com.au/products/gengar-prime-94-102-me-30th-celebration-classic-collection-holofoil?variant=67960284020957",
+"type": "price-up",
+"old": 70.5
+},
+{
+"time": "2026-12-08T16:55+10:00",
+"store": "evo-orion",
+"card": 99,
+"condition": "NM",
+"price": 126.5,
+"url": "https://www.evogamesorion.com.au/products/gastly-177-162-sv05-temporal-forces-holofoil?variant=68280874369245",
+"type": "price-down",
+"old": 128.5
+},
+{
+"time": "2026-12-08T16:55+10:00",
+"store": "mint",
+"card": 88,
+"condition": "NM",
+"price": 70.0,
+"url": "https://mintcollectables.com.au/products/gengar-prime-94-102-me-30th-celebration-classic-collection-holofoil?variant=53844520435876",
+"type": "in-stock"
+},
+{
+"time": "2026-12-08T16:55+10:00",
+"store": "mint",
+"card": 77,
+"condition": "NM",
+"price": 110.0,
+"url": "https://mintcollectables.com.au/products/gengar-ex-193-162-sv05-temporal-forces-holofoil?variant=51409208869028",
+"type": "price-up",
+"old": 90.0
+},
+{
+"time": "2026-12-08T16:55+10:00",
+"store": "mint",
+"card": 104,
+"condition": "NM",
+"price": 20.0,
+"url": "https://mintcollectables.com.au/products/gengar-v-156-264-swsh08-fusion-strike-holofoil?variant=51402597367972",
+"type": "price-down",
+"old": 25.0
+},
+{
+"time": "2026-12-08T16:55+10:00",
+"store": "misty",
+"card": 47,
+"condition": "",
+"price": 81.77,
+"url": "https://mistyscollectables.com.au/cards/cmqz5fiwd59at11fkrh7cg7rp",
+"type": "new"
+},
+{
+"time": "2026-12-08T16:55+10:00",
+"store": "misty",
+"card": 48,
+"condition": "",
+"price": 100.65,
+"url": "https://mistyscollectables.com.au/cards/cmqz5fiwd59at11fkrh7cg7rp",
+"type": "new"
+},
+{
+"time": "2026-12-08T16:55+10:00",
+"store": "misty",
+"card": 60,
+"condition": "",
+"price": 16.88,
+"url": "https://mistyscollectables.com.au/cards/cmqz5c1yz3ipj11fkja88v8t5",
+"type": "price-down",
+"old": 17.34
+},
+{
+"time": "2026-12-08T16:55+10:00",
+"store": "misty",
+"card": 61,
+"condition": "",
+"price": 20.25,
+"url": "https://mistyscollectables.com.au/cards/cmqz5c1yz3ipj11fkja88v8t5",
+"type": "price-up",
+"old": 20.22
+},
+{
+"time": "2026-12-08T16:55+10:00",
+"store": "misty",
+"card": 57,
+"condition": "",
+"price": 225.2,
+"url": "https://mistyscollectables.com.au/cards/cmqz5caq43m8v11fkle2gh4o7",
+"type": "price-down",
+"old": 225.28
+},
+{
+"time": "2026-12-08T16:55+10:00",
+"store": "misty",
+"card": 73,
+"condition": "",
+"price": 15.41,
+"url": "https://mistyscollectables.com.au/cards/cmqz57qvm1fbj11fk9evrofe1",
+"type": "price-up",
+"old": 15.16
+},
+{
+"time": "2026-12-08T16:55+10:00",
+"store": "misty",
+"card": 107,
+"condition": "",
+"price": 5.43,
+"url": "https://mistyscollectables.com.au/cards/cmqz57qvm1fbj11fk9evrofe1",
+"type": "price-down",
+"old": 5.48
+},
+{
+"time": "2026-12-08T16:55+10:00",
+"store": "misty",
+"card": 75,
+"condition": "",
+"price": 2.91,
+"url": "https://mistyscollectables.com.au/cards/cmqz5774m16fl11fkm2i17a5r",
+"type": "price-down",
+"old": 2.92
+},
+{
+"time": "2026-12-08T16:55+10:00",
+"store": "misty",
+"card": 108,
+"condition": "",
+"price": 0.53,
+"url": "https://mistyscollectables.com.au/cards/cmqz5774m16fl11fkm2i17a5r",
+"type": "price-up",
+"old": 0.51
+},
+{
+"time": "2026-12-08T16:55+10:00",
+"store": "misty",
+"card": 109,
+"condition": "",
+"price": 11.98,
+"url": "https://mistyscollectables.com.au/cards/cmqz572h113jl11fkvnv7ie6z",
+"type": "price-down",
+"old": 12.64
+},
+{
+"time": "2026-12-08T16:55+10:00",
+"store": "card-house",
+"card": 110,
+"condition": "Near Mint",
+"price": 4.0,
+"url": "https://www.cardhouse.com.au/products/mega-gengar-ex-056-holofoil-me02-phantasmal-flames-double-rare?variant=44670445224127",
+"type": "price-up",
+"old": 3.5
+},
+{
+"time": "2026-12-08T16:55+10:00",
+"store": "card-house",
+"card": 36,
+"condition": "Damaged Holofoil",
+"price": 848.25,
+"url": "https://www.cardhouse.com.au/products/gengar-lv-x-97-99-platinum-arceus?variant=42393447104703",
+"type": "price-up",
+"old": 809.25
+},
+{
+"time": "2026-12-08T16:55+10:00",
+"store": "card-house",
+"card": 101,
+"condition": "Near Mint Holofoil",
+"price": 102.0,
+"url": "https://www.cardhouse.com.au/products/mortys-conviction-211-162-scarlet-violet-temporal-forces?variant=43080520695999",
+"type": "price-up",
+"old": 93.5
+},
+{
+"time": "2026-12-08T16:55+10:00",
+"store": "card-house",
+"card": 46,
+"condition": "Near Mint Holofoil",
+"price": 151.5,
+"url": "https://www.cardhouse.com.au/products/gengar-60-162-cosmos-holo-xy-breakthrough?variant=42397119807679",
+"type": "price-up",
+"old": 147.0
+},
+{
+"time": "2026-12-08T16:55+10:00",
+"store": "card-house",
+"card": 90,
+"condition": "Near Mint 1st Edition Normal",
+"price": 31.0,
+"url": "https://www.cardhouse.com.au/products/imposter-oaks-revenge-76-82-team-rocket-1st-edition?variant=42395590820031",
+"type": "price-up",
+"old": 30.5
+},
+{
+"time": "2026-12-08T16:55+10:00",
+"store": "card-house",
+"card": 28,
+"condition": "Near Mint",
+"price": 146.0,
+"url": "https://www.cardhouse.com.au/products/gengar-18-100-diamond-pearl-stormfront?variant=42394653524159",
+"type": "price-up",
+"old": 139.0
+},
+{
+"time": "2026-12-08T16:55+10:00",
+"store": "card-house",
+"card": 95,
+"condition": "Near Mint Holofoil",
+"price": 133.0,
+"url": "https://www.cardhouse.com.au/products/gengar-spirit-link-95-119-alternate-holo-gamestop-exclusive-xy-phantom-forces?variant=42393436979391",
+"type": "price-up",
+"old": 129.5
+},
+{
+"time": "2026-12-08T16:55+10:00",
+"store": "evo-flinders",
+"card": 87,
+"condition": "NM",
+"price": 97.0,
+"url": "https://www.evogamescards.com.au/products/gengar-ex-154-128-me-30th-celebration-holofoil?variant=50831511978146",
+"type": "removed"
+},
+{
+"time": "2026-12-08T16:55+10:00",
+"store": "evo-flinders",
+"card": 88,
+"condition": "NM",
+"price": 76.0,
+"url": "https://www.evogamescards.com.au/products/gengar-prime-94-102-me-30th-celebration-classic-collection-holofoil?variant=50974531059874",
+"type": "removed"
+},
+{
+"time": "2026-12-08T16:55+10:00",
+"store": "evo-flinders",
+"card": 99,
+"condition": "NM",
+"price": 128.5,
+"url": "https://www.evogamescards.com.au/products/gastly-177-162-sv05-temporal-forces-holofoil?variant=50934990635170",
+"type": "removed"
+},
+{
+"time": "2026-12-08T16:55+10:00",
+"store": "mint",
+"card": 44,
+"condition": "HP",
+"price": 25.0,
+"url": "https://mintcollectables.com.au/products/gengar-60-162-xy-breakthrough-holofoil-hp?variant=51421362028708",
+"type": "removed"
+},
+{
 "time": "2026-12-07T22:12+10:00",
 "store": "evo-orion",
 "card": 110,
@@ -23808,150 +24111,6 @@
 "condition": "Near Mint",
 "price": 186.5,
 "url": "https://www.cardhouse.com.au/products/gengar-17-99-platinum-arceus?variant=42393396084927",
-"type": "new"
-},
-{
-"time": "2026-11-08T16:16+10:00",
-"store": "evo-orion",
-"card": 103,
-"condition": "NM",
-"price": 5.5,
-"url": "https://www.evogamesorion.com.au/products/gengar-2021-copyright-date-057-198-trick-or-trade-booster-bundle-holofoil?variant=68210723815645",
-"type": "new"
-},
-{
-"time": "2026-11-08T16:16+10:00",
-"store": "mint",
-"card": 113,
-"condition": "SEALED",
-"price": 140.0,
-"url": "https://mintcollectables.com.au/products/gengar-eb-games-exclusive-050-088-miscellaneous-cards-products-cosmos-holo-sealed?variant=51430443745444",
-"type": "new"
-},
-{
-"time": "2026-11-08T16:16+10:00",
-"store": "mint",
-"card": 113,
-"condition": "SEALED/DENT",
-"price": 100.0,
-"url": "https://mintcollectables.com.au/products/gengar-eb-games-exclusive-050-088-miscellaneous-cards-products-cosmos-holo-sealed-dent?variant=57606322815140",
-"type": "new"
-},
-{
-"time": "2026-11-08T16:16+10:00",
-"store": "raptor",
-"card": 113,
-"condition": "",
-"price": 200.0,
-"url": "https://raptorgames.com/products/gengar-cosmos-holo-eb-games-exclusive-sealed-050088-miscellaneous-cards-products-nmm-661095?variant=47471972843676",
-"type": "new"
-},
-{
-"time": "2026-11-08T16:16+10:00",
-"store": "raptor",
-"card": 87,
-"condition": "",
-"price": 120.0,
-"url": "https://raptorgames.com/products/gengar-ex-154128-special-illustration-rare-me-30th-celebration-holo-nmm-028072?variant=47818044276892",
-"type": "new"
-},
-{
-"time": "2026-11-08T16:16+10:00",
-"store": "raptor",
-"card": 114,
-"condition": "",
-"price": 5.0,
-"url": "https://raptorgames.com/products/gengar-ex-090128-me-30th-celebration-nmm-974201?variant=47783126466716",
-"type": "new"
-},
-{
-"time": "2026-11-08T16:16+10:00",
-"store": "raptor",
-"card": 73,
-"condition": "",
-"price": 15.0,
-"url": "https://raptorgames.com/products/gengar-094165-rare-reverse-holo-151-nmm-275785?variant=47969242120348",
-"type": "new"
-},
-{
-"time": "2026-11-08T16:16+10:00",
-"store": "raptor",
-"card": 103,
-"condition": "",
-"price": 3.0,
-"url": "https://raptorgames.com/products/gengar-057198-promo-trick-or-trade-booster-holo-nmm-645919?variant=47522612871324",
-"type": "new"
-},
-{
-"time": "2026-11-08T16:16+10:00",
-"store": "raptor",
-"card": 34,
-"condition": "",
-"price": 50.0,
-"url": "https://raptorgames.com/products/gengar-1799-rare-arceus-lp-550511?variant=47818044211356",
-"type": "new"
-},
-{
-"time": "2026-11-08T16:16+10:00",
-"store": "raptor",
-"card": 106,
-"condition": "",
-"price": 85.0,
-"url": "https://raptorgames.com/products/gengar-tg06tg30-trainer-gallery-rare-lost-origin-trainer-gallery-holo-nmm-140680?variant=47006479777948",
-"type": "new"
-},
-{
-"time": "2026-11-08T16:16+10:00",
-"store": "raptor",
-"card": 88,
-"condition": "",
-"price": 100.0,
-"url": "https://raptorgames.com/products/gengar-prime-94102-me-30th-celebration-classic-collection-holo-nmm-039732?variant=48184616878236",
-"type": "new"
-},
-{
-"time": "2026-11-08T16:16+10:00",
-"store": "raptor",
-"card": 39,
-"condition": "",
-"price": 50.0,
-"url": "https://raptorgames.com/products/gengar-ex-34119-ultra-rare-phantom-forces-holo-mphp-962387?variant=48214154903708",
-"type": "new"
-},
-{
-"time": "2026-11-08T16:16+10:00",
-"store": "raptor",
-"card": 3,
-"condition": "",
-"price": 40.0,
-"url": "https://raptorgames.com/products/gengar-2062-rare-fossil-unlimited-lp-779225?variant=47551149375644",
-"type": "new"
-},
-{
-"time": "2026-11-08T16:16+10:00",
-"store": "raptor",
-"card": 47,
-"condition": "",
-"price": 55.0,
-"url": "https://raptorgames.com/products/gengar-3583-rare-generations-holo-nmm-833529?variant=47550814617756",
-"type": "new"
-},
-{
-"time": "2026-11-08T16:16+10:00",
-"store": "raptor",
-"card": 27,
-"condition": "",
-"price": 50.0,
-"url": "https://raptorgames.com/products/gengar-18100-rare-stormfront-lp-758557?variant=47513231917212",
-"type": "new"
-},
-{
-"time": "2026-11-08T16:16+10:00",
-"store": "raptor",
-"card": 105,
-"condition": "",
-"price": 70.0,
-"url": "https://raptorgames.com/products/gengar-vmax-157264-vmax-rare-fusion-strike-holo-nmm-190442?variant=47484565520540",
 "type": "new"
 }
 ]
