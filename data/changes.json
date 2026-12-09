@@ -1,6 +1,152 @@
 {
-"updated": "2026-12-09T07:24+10:00",
+"updated": "2026-12-10T02:46+10:00",
 "events": [
+{
+"time": "2026-12-10T02:46+10:00",
+"store": "evo",
+"key": "pack|White Flare",
+"title": "Pokémon White Flare Booster Pack",
+"url": "https://www.evogames.com.au/product/pok-mon-white-flare-booster-pack/PTW2TLT5FG2IOYGKNU6J7CV2",
+"category": "pack",
+"lang": "EN",
+"type": "new",
+"new": 30.0,
+"available": true
+},
+{
+"time": "2026-12-10T02:46+10:00",
+"store": "evo",
+"key": "pack|Black Bolt",
+"title": "Pokémon Black Bolt Booster Pack",
+"url": "https://www.evogames.com.au/product/pok-mon-black-bolt-booster-pack/QF24DOVZ76GPEFSF5LJ4ZXLM",
+"category": "pack",
+"lang": "EN",
+"type": "new",
+"new": 30.0,
+"available": true
+},
+{
+"time": "2026-12-10T02:46+10:00",
+"store": "eden",
+"key": "other|pokemon nullify booster pack",
+"title": "Pokemon Nullify Booster Pack",
+"url": "https://www.edenhunter.com.au/product/pokemon-nullify-booster-pack/WIUH5RNUBABJNEMA6G5PDTFV",
+"category": "other",
+"lang": "EN",
+"type": "new",
+"new": 7.0,
+"available": true
+},
+{
+"time": "2026-12-10T02:46+10:00",
+"store": "sidequest",
+"key": "SCH|pack|30th Celebration",
+"title": "Pokémon TCG 30th Anniversary Celebration - Booster Pack (Simplified Chinese)",
+"url": "https://sidequestcards.com.au/products/pokemon-30th-celebration-booster-pack-simplified-chinese",
+"category": "pack",
+"lang": "SCH",
+"type": "in-stock",
+"new": 8.0
+},
+{
+"time": "2026-12-10T02:46+10:00",
+"store": "sidequest",
+"key": "SCH|pack|Scarlet & Violet",
+"title": "(Simplified Chinese) Pokémon TCG Scarlet & Violet - Terastal Gathering Booster Pack",
+"url": "https://sidequestcards.com.au/products/pokemon-terastal-gathering-booster-pack-simplified-chinese",
+"category": "pack",
+"lang": "SCH",
+"type": "in-stock",
+"new": 12.0
+},
+{
+"time": "2026-12-10T02:46+10:00",
+"store": "raptor",
+"key": "other|pokemon tcg 30th celebration mini tin",
+"title": "Pokemon TCG: 30th Celebration Mini Tin",
+"url": "https://raptorgames.com/products/preorder-pokemon-tcg-30th-celebration-mini-tin",
+"category": "other",
+"lang": "EN",
+"type": "sold-out",
+"old": 60.0
+},
+{
+"time": "2026-12-10T02:46+10:00",
+"store": "raptor",
+"key": "pack|Perfect Order",
+"title": "Pokemon TCG: Mega Evolution Perfect Order Booster Pack",
+"url": "https://raptorgames.com/products/pokemon-tcg-mega-evolution-perfect-order-booster-pack",
+"category": "pack",
+"lang": "EN",
+"type": "sold-out",
+"old": 12.0
+},
+{
+"time": "2026-12-10T02:46+10:00",
+"store": "evo",
+"key": "KOR|box|30th Celebration",
+"title": "Pokémon | Korean 30th Celebration Booster Box",
+"url": "https://www.evogames.com.au/product/pok-mon-korean-30th-celebration-booster-box/CDII3CJDBTNOD5ZQN2ESE25W",
+"category": "box",
+"lang": "KOR",
+"type": "removed",
+"old": 290.0
+},
+{
+"time": "2026-12-10T02:46+10:00",
+"store": "eden",
+"key": "etb|Hidden Fates",
+"title": "Pokemon TCG - Hidden Fates Elite Trainer Box",
+"url": "https://www.edenhunter.com.au/product/pokemon-tcg-hidden-fates-elite-trainer-box/ATOSFPK2F7GRPER2YE7XI7T5",
+"category": "etb",
+"lang": "EN",
+"type": "removed",
+"old": 795.0
+},
+{
+"time": "2026-12-10T02:46+10:00",
+"store": "everson",
+"key": "other|pokemon tcg mega rayquaza ex premium tournament collection",
+"title": "Pokémon TCG: Mega Rayquaza ex Premium Tournament Collection",
+"url": "https://eetcg.com.au/products/pokemon-tcg-mega-rayquaza-ex-premium-tournament-collection",
+"category": "other",
+"lang": "EN",
+"type": "removed",
+"old": 110.0
+},
+{
+"time": "2026-12-10T02:46+10:00",
+"store": "everson",
+"key": "other|pokemon tcg pokemon day 2027 collection",
+"title": "Pokémon TCG: Pokémon Day 2027 Collection",
+"url": "https://eetcg.com.au/products/pokemon-tcg-pokemon-day-2027-collection",
+"category": "other",
+"lang": "EN",
+"type": "removed",
+"old": 40.0
+},
+{
+"time": "2026-12-10T02:46+10:00",
+"store": "everson",
+"key": "other|pokemon tcg valentines box",
+"title": "Pokémon TCG: Valentine’s Box",
+"url": "https://eetcg.com.au/products/pokemon-tcg-valentine-s-box",
+"category": "other",
+"lang": "EN",
+"type": "removed",
+"old": 35.0
+},
+{
+"time": "2026-12-10T02:46+10:00",
+"store": "everson",
+"key": "other|pokemon tcg mega evolution - ascended heroes focused fighters premium collection",
+"title": "Pokémon TCG: Mega Evolution - Ascended Heroes Focused Fighters Premium Collection",
+"url": "https://eetcg.com.au/products/pokemon-tcg-mega-evolution-ascended-heroes-focused-fighters-premium-collection",
+"category": "other",
+"lang": "EN",
+"type": "removed",
+"old": 140.0
+},
 {
 "time": "2026-12-09T07:24+10:00",
 "store": "misty",
@@ -5049,63 +5195,6 @@
 "type": "price-up",
 "old": 72.0,
 "new": 80.0
-},
-{
-"time": "2026-11-09T20:29+10:00",
-"store": "sidequest",
-"key": "SCH|box|30th Celebration",
-"title": "Pokémon TCG 30th Anniversary Celebration - Booster Box (Simplified Chinese)",
-"url": "https://sidequestcards.com.au/products/pokemon-30th-celebration-booster-box-simplified-chinese",
-"category": "box",
-"lang": "SCH",
-"type": "in-stock",
-"new": 160.0
-},
-{
-"time": "2026-11-09T20:29+10:00",
-"store": "raptor",
-"key": "bundle|Delta Reign",
-"title": "Pokemon TCG: Mega Evolution Delta Reign Booster Bundle",
-"url": "https://raptorgames.com/products/pokemon-tcg-mega-evolution-delta-reign-booster-bundle",
-"category": "bundle",
-"lang": "EN",
-"type": "sold-out",
-"old": 80.0
-},
-{
-"time": "2026-11-09T20:29+10:00",
-"store": "raptor",
-"key": "other|pokemon tcg first partner illustration collection - series 2",
-"title": "Pokemon TCG First Partner Illustration Collection - Series 2",
-"url": "https://raptorgames.com/products/pokemon-tcg-first-partner-illustration-collection-series-2",
-"category": "other",
-"lang": "EN",
-"type": "sold-out",
-"old": 80.0
-},
-{
-"time": "2026-11-09T10:56+10:00",
-"store": "misty",
-"key": "box|Chilling Reign",
-"title": "Chilling Reign Booster Box",
-"url": "https://mistyscollectables.com.au/sealed/product/chilling-reign-booster-box",
-"category": "box",
-"lang": "EN",
-"type": "price-down",
-"old": 767.01,
-"new": 766.08
-},
-{
-"time": "2026-11-09T10:56+10:00",
-"store": "misty",
-"key": "box|Temporal Forces",
-"title": "Temporal Forces Booster Box",
-"url": "https://mistyscollectables.com.au/sealed/product/temporal-forces-booster-box",
-"category": "box",
-"lang": "EN",
-"type": "price-down",
-"old": 534.23,
-"new": 533.9
 }
 ]
 }
