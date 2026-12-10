@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T02:46+10:00",
+"updated": "2026-12-10T19:40+10:00",
 "listings": [
 {
 "store": "misty",
@@ -1584,7 +1584,7 @@
 {
 "store": "misty",
 "title": "Temporal Forces Booster Box",
-"price": 528.84,
+"price": 528.61,
 "available": true,
 "url": "https://mistyscollectables.com.au/sealed/product/temporal-forces-booster-box",
 "image": "https://images.scrydex.com/pokemon/sv5-s2/large",
@@ -1599,7 +1599,7 @@
 "key": "box|Temporal Forces",
 "skip": null,
 "first_seen": null,
-"changed": "2026-12-09T07:24+10:00"
+"changed": "2026-12-10T19:40+10:00"
 },
 {
 "store": "misty",
@@ -1834,10 +1834,10 @@
 {
 "store": "misty",
 "title": "XY 3-Pack Blister; Xerneas Promo with Pikachu Coin · (not mint, see photo)",
-"price": 499.95,
+"price": 475.0,
 "available": true,
-"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-xerneas-promo-with-pikachu-coin",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubz904a5xigah7q79mj5xiv/art-540f3c06.png",
+"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-xerneas-promo-with-pikachu-coin-2",
+"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubzbdzn5xioah7qld0czzu3/art-d42cc85a.png",
 "lang": "EN",
 "auto_packs": [
 {
@@ -1859,10 +1859,10 @@
 {
 "store": "misty",
 "title": "XY 3-Pack Blister; Xerneas Promo with Pikachu Coin · (not mint, see photo)",
-"price": 475.0,
+"price": 499.95,
 "available": true,
-"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-xerneas-promo-with-pikachu-coin-2",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubzbdzn5xioah7qld0czzu3/art-d42cc85a.png",
+"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-xerneas-promo-with-pikachu-coin",
+"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubz904a5xigah7q79mj5xiv/art-540f3c06.png",
 "lang": "EN",
 "auto_packs": [
 {
@@ -2824,10 +2824,10 @@
 {
 "store": "misty",
 "title": "Black Bolt Elite Trainer Box",
-"price": 261.8,
+"price": 299.0,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/black-bolt-elite-trainer-box-zsv10pt5-s3",
-"image": "https://images.scrydex.com/pokemon/zsv10pt5-s3/large",
+"url": "https://mistyscollectables.com.au/sealed/product/black-bolt-elite-trainer-box",
+"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmtrxj8jb07317vfqbvxkatz1/art-7dcbcfb4.png",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -2844,10 +2844,10 @@
 {
 "store": "misty",
 "title": "Black Bolt Elite Trainer Box",
-"price": 299.0,
+"price": 261.8,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/black-bolt-elite-trainer-box",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmtrxj8jb07317vfqbvxkatz1/art-7dcbcfb4.png",
+"url": "https://mistyscollectables.com.au/sealed/product/black-bolt-elite-trainer-box-zsv10pt5-s3",
+"image": "https://images.scrydex.com/pokemon/zsv10pt5-s3/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -3774,10 +3774,10 @@
 {
 "store": "misty",
 "title": "Brilliant Stars Booster Box",
-"price": 889.81,
+"price": 949.0,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/brilliant-stars-booster-box-swsh9-s2",
-"image": "https://images.scrydex.com/pokemon/swsh9-s2/large",
+"url": "https://mistyscollectables.com.au/sealed/product/brilliant-stars-booster-box",
+"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmtrxa41w071m7vfqjtk2iusu/art-a220b297.png",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -3794,10 +3794,10 @@
 {
 "store": "misty",
 "title": "Brilliant Stars Booster Box",
-"price": 949.0,
+"price": 889.81,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/brilliant-stars-booster-box",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmtrxa41w071m7vfqjtk2iusu/art-a220b297.png",
+"url": "https://mistyscollectables.com.au/sealed/product/brilliant-stars-booster-box-swsh9-s2",
+"image": "https://images.scrydex.com/pokemon/swsh9-s2/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -6926,8 +6926,8 @@
 "title": "EX Trainer Kit - Latias & Latios",
 "price": null,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-latias-latios-tk1b-s1",
-"image": "https://images.scrydex.com/pokemon/tk1b-s1/large",
+"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-latias-latios",
+"image": "https://images.scrydex.com/pokemon/tk1a-s1/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -6946,8 +6946,8 @@
 "title": "EX Trainer Kit - Latias & Latios",
 "price": null,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-latias-latios",
-"image": "https://images.scrydex.com/pokemon/tk1a-s1/large",
+"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-latias-latios-tk1b-s1",
+"image": "https://images.scrydex.com/pokemon/tk1b-s1/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -19166,8 +19166,8 @@
 "title": "XY 3-Pack Blister with Groudon Pin · (not mint, see photo)",
 "price": 1000.0,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-with-groudon-pin-2",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubzqyr15xk2ah7qyzvs1dpa/art-e67e3f94.png",
+"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-with-groudon-pin",
+"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubzpg3n5xjuah7qrjl1jb8r/art-7be46e5a.png",
 "lang": "EN",
 "auto_packs": [
 {
@@ -19191,8 +19191,8 @@
 "title": "XY 3-Pack Blister with Groudon Pin · (not mint, see photo)",
 "price": 1000.0,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-with-groudon-pin",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubzpg3n5xjuah7qrjl1jb8r/art-7be46e5a.png",
+"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-with-groudon-pin-2",
+"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubzqyr15xk2ah7qyzvs1dpa/art-e67e3f94.png",
 "lang": "EN",
 "auto_packs": [
 {
@@ -19712,26 +19712,6 @@
 "product": null,
 "packs": 1,
 "key": "pack|Rebel Clash",
-"skip": null,
-"first_seen": null,
-"changed": null
-},
-{
-"store": "evo",
-"title": "Pokémon TCG: Lost Origin Booster Pack",
-"price": 35.0,
-"available": true,
-"url": "https://www.evogames.com.au/product/pok-mon-tcg-lost-origin-booster-pack/363",
-"image": "https://145776091.cdn6.editmysite.com/uploads/1/4/5/7/145776091/F3CPWDPMSUZO57B667HSW4LQ.png",
-"lang": "EN",
-"auto_packs": null,
-"variant": null,
-"category": "pack",
-"set": "Lost Origin",
-"year": 2022,
-"product": null,
-"packs": 1,
-"key": "pack|Lost Origin",
 "skip": null,
 "first_seen": null,
 "changed": null
@@ -21270,7 +21250,7 @@
 "store": "sidequest",
 "title": "Pokémon TCG 30th Anniversary Celebration - Booster Box (Simplified Chinese)",
 "price": 160.0,
-"available": false,
+"available": true,
 "url": "https://sidequestcards.com.au/products/pokemon-30th-celebration-booster-box-simplified-chinese",
 "image": "https://cdn.shopify.com/s/files/1/0734/1781/8190/files/InjHR6Ex77aLpi1fkHjWpbag6vtIV-aXP7j0nGqU5QpDGV_Syxjg4Ti8tSsiq3b8WpOompgQQ1wFnyWI7K2De2UoRF1_s1l1mdcl0I1N_RXP0nc68gLJaXpCiPyqvRcv79V3bFk1QmNHQ1sKgChajHR5FTTdMZKqKUlq7n15DxxrSCJvzSJJ8rs.jpg?v=1793671942",
 "lang": "SCH",
@@ -21284,7 +21264,7 @@
 "key": "SCH|box|30th Celebration",
 "skip": null,
 "first_seen": "2026-11-06T21:58+10:00",
-"changed": "2026-11-22T21:26+10:00"
+"changed": "2026-12-10T19:40+10:00"
 },
 {
 "store": "sidequest",
@@ -23955,7 +23935,7 @@
 "store": "raptor",
 "title": "Pokémon TCG Mega Zygarde ex Premium Collection",
 "price": 85.0,
-"available": true,
+"available": false,
 "url": "https://raptorgames.com/products/pokemon-tcg-mega-zygarde-ex-premium-collection",
 "image": "https://cdn.shopify.com/s/files/1/0602/7021/5324/files/Pokemon-TCG-Mega-Zygarde-ex-Premium-Collection_EN-1024x762.jpg?v=1778031089",
 "lang": "EN",
@@ -23969,7 +23949,7 @@
 "key": "other|Mega Zygarde ex Premium Collection",
 "skip": null,
 "first_seen": null,
-"changed": "2026-12-05T21:59+10:00"
+"changed": "2026-12-10T19:40+10:00"
 },
 {
 "store": "raptor",
@@ -28909,7 +28889,7 @@
 {
 "store": "everson",
 "title": "Pokémon TCG: Mega Evolution— Ascended Heroes Elite Trainer Box  RESTOCKING SOON",
-"price": 125.0,
+"price": 150.0,
 "available": false,
 "url": "https://eetcg.com.au/products/pokemon-tcg-mega-evolution-ascended-heroes-elite-trainer-box",
 "image": "https://cdn.shopify.com/s/files/1/0417/0219/5361/files/10-10315-101-ME-Ascended-Heroes-ETB-4-1024x976.jpg?v=1796623873",
@@ -28924,7 +28904,7 @@
 "key": "etb|Ascended Heroes",
 "skip": null,
 "first_seen": "2026-12-08T17:07+10:00",
-"changed": "2026-12-08T17:07+10:00"
+"changed": "2026-12-10T19:40+10:00"
 },
 {
 "store": "dorky",
@@ -32120,7 +32100,7 @@
 "store": "gatekeepers",
 "title": "Pikachu 120/SV-P Promo Gym Pokemon Japanese NM",
 "price": 15.0,
-"available": true,
+"available": false,
 "url": "https://gatekeeperstcg.com/products/pikachu-120sv-p-promo-gym-pokemon-japanese-nm-345984",
 "image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/a0624a25a2dc8411dcb8c7bcd8daeef8.jpg?v=1795678999",
 "lang": "JP",
@@ -32134,13 +32114,13 @@
 "key": "JP|other|pikachu 120 sv-p promo gym pokemon japanese nm",
 "skip": null,
 "first_seen": "2026-11-27T05:01+10:00",
-"changed": "2026-11-27T05:01+10:00"
+"changed": "2026-12-10T19:40+10:00"
 },
 {
 "store": "gatekeepers",
 "title": "Pikachu 197/SV-P Common SV-P Promotional Cards Pokemon Japanese NM",
 "price": 15.0,
-"available": true,
+"available": false,
 "url": "https://gatekeeperstcg.com/products/pikachu-197sv-p-common-sv-p-promotional-cards-pokemon-japanese-nm-463756",
 "image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/db63c2e0ccf1d2815f31ceb1f6a74d73.jpg?v=1795678998",
 "lang": "JP",
@@ -32154,7 +32134,7 @@
 "key": "JP|other|pikachu 197 sv-p common sv-p promotional cards pokemon japanese nm",
 "skip": null,
 "first_seen": "2026-11-27T05:01+10:00",
-"changed": "2026-11-27T05:01+10:00"
+"changed": "2026-12-10T19:40+10:00"
 },
 {
 "store": "gatekeepers",
