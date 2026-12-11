@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:40+10:00",
+ "updated": "2026-12-11T20:55+10:00",
  "stores": {
   "misty": {
    "ok": true,
@@ -13,23 +13,23 @@
   },
   "eden": {
    "ok": true,
-   "found": 68,
-   "kept": 39
+   "found": 67,
+   "kept": 38
   },
   "sidequest": {
    "ok": true,
-   "found": 60,
-   "kept": 60
+   "found": 62,
+   "kept": 62
   },
   "raptor": {
    "ok": true,
-   "found": 409,
-   "kept": 310
+   "found": 410,
+   "kept": 311
   },
   "everson": {
    "ok": true,
-   "found": 10,
-   "kept": 9
+   "found": 7,
+   "kept": 6
   },
   "dorky": {
    "ok": true,
