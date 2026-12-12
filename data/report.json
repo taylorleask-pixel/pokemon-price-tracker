@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T20:55+10:00",
+ "updated": "2026-12-12T21:08+10:00",
  "stores": {
   "misty": {
    "ok": true,
@@ -8,8 +8,8 @@
   },
   "evo": {
    "ok": true,
-   "found": 54,
-   "kept": 33
+   "found": 55,
+   "kept": 34
   },
   "eden": {
    "ok": true,
@@ -18,8 +18,8 @@
   },
   "sidequest": {
    "ok": true,
-   "found": 62,
-   "kept": 62
+   "found": 63,
+   "kept": 63
   },
   "raptor": {
    "ok": true,

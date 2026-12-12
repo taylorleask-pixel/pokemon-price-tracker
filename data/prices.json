@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T20:55+10:00",
+"updated": "2026-12-12T21:08+10:00",
 "listings": [
 {
 "store": "misty",
@@ -1634,10 +1634,10 @@
 {
 "store": "misty",
 "title": "XY 3-Pack Blister; Xerneas Promo with Pikachu Coin · (not mint, see photo)",
-"price": 475.0,
+"price": 499.95,
 "available": true,
-"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-xerneas-promo-with-pikachu-coin-2",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubzbdzn5xioah7qld0czzu3/art-d42cc85a.png",
+"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-xerneas-promo-with-pikachu-coin",
+"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubz904a5xigah7q79mj5xiv/art-540f3c06.png",
 "lang": "EN",
 "auto_packs": [
 {
@@ -1659,10 +1659,10 @@
 {
 "store": "misty",
 "title": "XY 3-Pack Blister; Xerneas Promo with Pikachu Coin · (not mint, see photo)",
-"price": 499.95,
+"price": 475.0,
 "available": true,
-"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-xerneas-promo-with-pikachu-coin",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubz904a5xigah7q79mj5xiv/art-540f3c06.png",
+"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-xerneas-promo-with-pikachu-coin-2",
+"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubzbdzn5xioah7qld0czzu3/art-d42cc85a.png",
 "lang": "EN",
 "auto_packs": [
 {
@@ -6746,8 +6746,8 @@
 "title": "EX Trainer Kit - Latias & Latios",
 "price": null,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-latias-latios-tk1b-s1",
-"image": "https://images.scrydex.com/pokemon/tk1b-s1/large",
+"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-latias-latios",
+"image": "https://images.scrydex.com/pokemon/tk1a-s1/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -6766,8 +6766,8 @@
 "title": "EX Trainer Kit - Latias & Latios",
 "price": null,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-latias-latios",
-"image": "https://images.scrydex.com/pokemon/tk1a-s1/large",
+"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-latias-latios-tk1b-s1",
+"image": "https://images.scrydex.com/pokemon/tk1b-s1/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -6786,8 +6786,8 @@
 "title": "EX Trainer Kit 2 - Plusle & Minun",
 "price": null,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-2-plusle-minun",
-"image": "https://images.scrydex.com/pokemon/tk2a-s1/large",
+"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-2-plusle-minun-tk2b-s1",
+"image": "https://images.scrydex.com/pokemon/tk2b-s1/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -6806,8 +6806,8 @@
 "title": "EX Trainer Kit 2 - Plusle & Minun",
 "price": null,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-2-plusle-minun-tk2b-s1",
-"image": "https://images.scrydex.com/pokemon/tk2b-s1/large",
+"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-2-plusle-minun",
+"image": "https://images.scrydex.com/pokemon/tk2a-s1/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -19919,7 +19919,7 @@
 {
 "store": "evo",
 "title": "POKEMON TCG: Inferno X Korean Booster Box",
-"price": 140.0,
+"price": 120.0,
 "available": true,
 "url": "https://www.evogames.com.au/product/pokemon-tcg-inferno-x-korean-booster-box/J3JSRONVKCQYFXNUK4VPPFC4",
 "image": "https://145776091.cdn6.editmysite.com/uploads/1/4/5/7/145776091/6CJ2S6XAVAD4DAO3BLURQWUU.jpeg",
@@ -19934,7 +19934,7 @@
 "key": "KOR|box|pokemon tcg inferno x korean booster box",
 "skip": null,
 "first_seen": "2026-11-06T21:58+10:00",
-"changed": "2026-11-06T21:58+10:00"
+"changed": "2026-12-12T21:08+10:00"
 },
 {
 "store": "evo",
@@ -20155,6 +20155,26 @@
 "skip": null,
 "first_seen": null,
 "changed": null
+},
+{
+"store": "evo",
+"title": "Pokemon | Inferno X Korean Booster Pack",
+"price": 6.0,
+"available": true,
+"url": "https://www.evogames.com.au/product/pokemon-inferno-x-korean-booster-pack/UKS23D2PDKYLIK72TSO5ZYP7",
+"image": "https://145776091.cdn6.editmysite.com/uploads/1/4/5/7/145776091/VZCCPMETTTJEGBNHZYRFAUFN.png",
+"lang": "KOR",
+"auto_packs": null,
+"variant": null,
+"category": "pack",
+"set": null,
+"year": null,
+"product": null,
+"packs": 1,
+"key": "KOR|pack|pokemon inferno x korean booster pack",
+"skip": null,
+"first_seen": "2026-12-12T21:08+10:00",
+"changed": "2026-12-12T21:08+10:00"
 },
 {
 "store": "evo",
@@ -21208,6 +21228,26 @@
 },
 {
 "store": "sidequest",
+"title": "Pokémon TCG - Black Bolt Slim Booster Pack (Simplified Chinese)",
+"price": 5.0,
+"available": true,
+"url": "https://sidequestcards.com.au/products/pokemon-black-bolt-slim-booster-pack-simplified-chinese",
+"image": "https://cdn.shopify.com/s/files/1/0734/1781/8190/files/1lUnCgE9fUA3WfrHRo4iFoS0AycCl_bNT8MolaatlhQVwC9LYGPik4uveJDq49ukxptNV2XY10QaOmfBUCvBEECJgXYRDOrD9cgY31CY3edObBgsOtIMBT5abzbqEAgRi6zIeKBuRU6rS-4P7MRy_AIQiDqITxMXWa_WA1YzYQ4eT4fbAyXWnee.jpg?v=1796986718",
+"lang": "SCH",
+"auto_packs": null,
+"variant": null,
+"category": "pack",
+"set": "Black Bolt",
+"year": 2025,
+"product": null,
+"packs": 1,
+"key": "SCH|pack|Black Bolt",
+"skip": null,
+"first_seen": "2026-12-12T21:08+10:00",
+"changed": "2026-12-12T21:08+10:00"
+},
+{
+"store": "sidequest",
 "title": "Pokémon TCG - Gem Pack Vol. 5 Booster Box (Simplified Chinese)",
 "price": 85.0,
 "available": true,
@@ -21270,7 +21310,7 @@
 "store": "sidequest",
 "title": "Pokémon TCG 30th Anniversary Celebration - Booster Box (Simplified Chinese)",
 "price": 160.0,
-"available": true,
+"available": false,
 "url": "https://sidequestcards.com.au/products/pokemon-30th-celebration-booster-box-simplified-chinese",
 "image": "https://cdn.shopify.com/s/files/1/0734/1781/8190/files/InjHR6Ex77aLpi1fkHjWpbag6vtIV-aXP7j0nGqU5QpDGV_Syxjg4Ti8tSsiq3b8WpOompgQQ1wFnyWI7K2De2UoRF1_s1l1mdcl0I1N_RXP0nc68gLJaXpCiPyqvRcv79V3bFk1QmNHQ1sKgChajHR5FTTdMZKqKUlq7n15DxxrSCJvzSJJ8rs.jpg?v=1793671942",
 "lang": "SCH",
@@ -21284,7 +21324,7 @@
 "key": "SCH|box|30th Celebration",
 "skip": null,
 "first_seen": "2026-11-06T21:58+10:00",
-"changed": "2026-12-10T19:40+10:00"
+"changed": "2026-12-12T21:08+10:00"
 },
 {
 "store": "sidequest",
@@ -22599,7 +22639,7 @@
 {
 "store": "raptor",
 "title": "Pokemon TCG: Mega Forces Tin",
-"price": 75.0,
+"price": 50.0,
 "available": true,
 "url": "https://raptorgames.com/products/pokemon-tcg-mega-forces-tin",
 "image": "https://cdn.shopify.com/s/files/1/0602/7021/5324/files/thumbbmbn-high.webp?v=1790656854",
@@ -22614,7 +22654,7 @@
 "key": "other|Mega Forces Tin",
 "skip": null,
 "first_seen": "2026-12-11T20:55+10:00",
-"changed": "2026-12-11T20:55+10:00"
+"changed": "2026-12-12T21:08+10:00"
 },
 {
 "store": "raptor",
@@ -23150,7 +23190,7 @@
 "store": "raptor",
 "title": "Pokemon TCG: Pitch Black Build and Battle Box",
 "price": 75.0,
-"available": true,
+"available": false,
 "url": "https://raptorgames.com/products/pokemon-tcg-pitch-black-build-and-battle-box",
 "image": "https://cdn.shopify.com/s/files/1/0602/7021/5324/files/pokemon_tcg_mega_evolution_pitch_black_build_and_battle_box_a748e.webp?v=1786001336",
 "lang": "EN",
@@ -23169,7 +23209,7 @@
 "key": "other|pokemon tcg pitch black build and battle box",
 "skip": null,
 "first_seen": null,
-"changed": "2026-12-01T19:57+10:00"
+"changed": "2026-12-12T21:08+10:00"
 },
 {
 "store": "raptor",
