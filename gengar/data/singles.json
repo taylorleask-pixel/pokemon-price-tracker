@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11T20:40+10:00",
+"updated": "2026-12-12T20:46+10:00",
 "listings": [
 {
 "store": "evo-flinders",
@@ -1575,7 +1575,7 @@
 "card": 97,
 "title": "Surprise Box 187 (Unbroken Bonds) - Reverse Holo",
 "condition": "",
-"price": 22.12,
+"price": 21.49,
 "available": true,
 "stock": 5,
 "url": "https://mistyscollectables.com.au/cards/cmqz5d9rh44o311fkg4oauc9b"
@@ -1585,7 +1585,7 @@
 "card": 60,
 "title": "Gengar 85 (Sword & Shield) - Unlimited",
 "condition": "",
-"price": 16.68,
+"price": 16.39,
 "available": true,
 "stock": 7,
 "url": "https://mistyscollectables.com.au/cards/cmqz5c1yz3ipj11fkja88v8t5"
@@ -1725,7 +1725,7 @@
 "card": 73,
 "title": "Gengar 94 (151) - Reverse Holo",
 "condition": "",
-"price": 15.36,
+"price": 15.28,
 "available": false,
 "stock": 0,
 "url": "https://mistyscollectables.com.au/cards/cmqz57qvm1fbj11fk9evrofe1"
@@ -1735,7 +1735,7 @@
 "card": 107,
 "title": "Gengar 94 (151) - Unlimited",
 "condition": "",
-"price": 4.44,
+"price": 3.87,
 "available": true,
 "stock": 19,
 "url": "https://mistyscollectables.com.au/cards/cmqz57qvm1fbj11fk9evrofe1"
@@ -1755,7 +1755,7 @@
 "card": 75,
 "title": "Gengar 57 (Paldean Fates) - Reverse Holo",
 "condition": "",
-"price": 2.79,
+"price": 2.46,
 "available": true,
 "stock": 18,
 "url": "https://mistyscollectables.com.au/cards/cmqz5774m16fl11fkm2i17a5r"
@@ -1765,7 +1765,7 @@
 "card": 108,
 "title": "Gengar 57 (Paldean Fates) - Unlimited",
 "condition": "",
-"price": 0.55,
+"price": 0.51,
 "available": false,
 "stock": 0,
 "url": "https://mistyscollectables.com.au/cards/cmqz5774m16fl11fkm2i17a5r"
@@ -1775,7 +1775,7 @@
 "card": 109,
 "title": "Gengar ex 104 (Temporal Forces) - Unlimited",
 "condition": "",
-"price": 12.12,
+"price": 12.32,
 "available": true,
 "stock": 20,
 "url": "https://mistyscollectables.com.au/cards/cmqz572h113jl11fkvnv7ie6z"
@@ -2695,40 +2695,45 @@
 ],
 "report": {
 "evo-flinders": {
-"ok": true,
+"ok": false,
 "count": 3,
 "cards": 3,
-"checked": "2026-12-11T20:40+10:00"
+"checked": "2026-12-12T20:46+10:00",
+"problem": "found nothing this time (site may be down), kept the last prices"
 },
 "evo-orion": {
-"ok": true,
+"ok": false,
 "count": 31,
 "cards": 31,
-"checked": "2026-12-11T20:40+10:00"
+"checked": "2026-12-12T20:46+10:00",
+"problem": "found nothing this time (site may be down), kept the last prices"
 },
 "mint": {
-"ok": true,
+"ok": false,
 "count": 97,
 "cards": 52,
-"checked": "2026-12-11T20:40+10:00"
+"checked": "2026-12-12T20:46+10:00",
+"problem": "found nothing this time (site may be down), kept the last prices"
 },
 "misty": {
 "ok": true,
 "count": 72,
 "cards": 72,
-"checked": "2026-12-11T20:40+10:00"
+"checked": "2026-12-12T20:46+10:00"
 },
 "raptor": {
-"ok": true,
+"ok": false,
 "count": 24,
 "cards": 19,
-"checked": "2026-12-11T20:40+10:00"
+"checked": "2026-12-12T20:46+10:00",
+"problem": "found nothing this time (site may be down), kept the last prices"
 },
 "card-house": {
-"ok": true,
+"ok": false,
 "count": 64,
 "cards": 64,
-"checked": "2026-12-11T20:40+10:00"
+"checked": "2026-12-12T20:46+10:00",
+"problem": "found nothing this time (site may be down), kept the last prices"
 }
 }
 }
