@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12T21:08+10:00",
+"updated": "2026-12-13T19:07+10:00",
 "listings": [
 {
 "store": "misty",
@@ -1634,10 +1634,10 @@
 {
 "store": "misty",
 "title": "XY 3-Pack Blister; Xerneas Promo with Pikachu Coin · (not mint, see photo)",
-"price": 499.95,
+"price": 475.0,
 "available": true,
-"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-xerneas-promo-with-pikachu-coin",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubz904a5xigah7q79mj5xiv/art-540f3c06.png",
+"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-xerneas-promo-with-pikachu-coin-2",
+"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubzbdzn5xioah7qld0czzu3/art-d42cc85a.png",
 "lang": "EN",
 "auto_packs": [
 {
@@ -1659,10 +1659,10 @@
 {
 "store": "misty",
 "title": "XY 3-Pack Blister; Xerneas Promo with Pikachu Coin · (not mint, see photo)",
-"price": 475.0,
+"price": 499.95,
 "available": true,
-"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-xerneas-promo-with-pikachu-coin-2",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubzbdzn5xioah7qld0czzu3/art-d42cc85a.png",
+"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-xerneas-promo-with-pikachu-coin",
+"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubz904a5xigah7q79mj5xiv/art-540f3c06.png",
 "lang": "EN",
 "auto_packs": [
 {
@@ -7594,26 +7594,6 @@
 {
 "store": "misty",
 "title": "Fusion Strike Build & Battle Stadium",
-"price": 449.0,
-"available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/fusion-strike-build-battle-stadium",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmtrx6vp7071a7vfqajcmyj3f/art-7aee4562.png",
-"lang": "EN",
-"auto_packs": null,
-"variant": null,
-"category": "other",
-"set": "Fusion Strike",
-"year": 2021,
-"product": "Fusion Strike Build & Battle Stadium",
-"packs": 12,
-"key": "other|Fusion Strike Build & Battle Stadium",
-"skip": null,
-"first_seen": null,
-"changed": "2026-11-19T21:41+10:00"
-},
-{
-"store": "misty",
-"title": "Fusion Strike Build & Battle Stadium",
 "price": 474.74,
 "available": false,
 "url": "https://mistyscollectables.com.au/sealed/product/fusion-strike-build-battle-stadium-swsh8-s8",
@@ -7630,6 +7610,26 @@
 "skip": null,
 "first_seen": null,
 "changed": null
+},
+{
+"store": "misty",
+"title": "Fusion Strike Build & Battle Stadium",
+"price": 449.0,
+"available": false,
+"url": "https://mistyscollectables.com.au/sealed/product/fusion-strike-build-battle-stadium",
+"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmtrx6vp7071a7vfqajcmyj3f/art-7aee4562.png",
+"lang": "EN",
+"auto_packs": null,
+"variant": null,
+"category": "other",
+"set": "Fusion Strike",
+"year": 2021,
+"product": "Fusion Strike Build & Battle Stadium",
+"packs": 12,
+"key": "other|Fusion Strike Build & Battle Stadium",
+"skip": null,
+"first_seen": null,
+"changed": "2026-11-19T21:41+10:00"
 },
 {
 "store": "misty",
@@ -12889,10 +12889,10 @@
 {
 "store": "misty",
 "title": "Phantom Forces Booster Box",
-"price": null,
+"price": 22000.0,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/phantom-forces-booster-box-xy4-s3",
-"image": "https://images.scrydex.com/pokemon/xy4-s3/large",
+"url": "https://mistyscollectables.com.au/sealed/product/phantom-forces-booster-box",
+"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmu1tukuhi02aeb5bogd2saa4/art-3a403ca5.png",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -12909,10 +12909,10 @@
 {
 "store": "misty",
 "title": "Phantom Forces Booster Box",
-"price": 22000.0,
+"price": null,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/phantom-forces-booster-box",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmu1tukuhi02aeb5bogd2saa4/art-3a403ca5.png",
+"url": "https://mistyscollectables.com.au/sealed/product/phantom-forces-booster-box-xy4-s3",
+"image": "https://images.scrydex.com/pokemon/xy4-s3/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -19166,8 +19166,8 @@
 "title": "XY 3-Pack Blister with Groudon Pin · (not mint, see photo)",
 "price": 1000.0,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-with-groudon-pin",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubzpg3n5xjuah7qrjl1jb8r/art-7be46e5a.png",
+"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-with-groudon-pin-2",
+"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubzqyr15xk2ah7qyzvs1dpa/art-e67e3f94.png",
 "lang": "EN",
 "auto_packs": [
 {
@@ -19191,8 +19191,8 @@
 "title": "XY 3-Pack Blister with Groudon Pin · (not mint, see photo)",
 "price": 1000.0,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-with-groudon-pin-2",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubzqyr15xk2ah7qyzvs1dpa/art-e67e3f94.png",
+"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-with-groudon-pin",
+"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubzpg3n5xjuah7qrjl1jb8r/art-7be46e5a.png",
 "lang": "EN",
 "auto_packs": [
 {
@@ -19739,7 +19739,7 @@
 {
 "store": "evo",
 "title": "Pokemon | Mega Brave Korean Booster Box",
-"price": 116.0,
+"price": 95.0,
 "available": true,
 "url": "https://www.evogames.com.au/product/pokemon-mega-brave-korean-booster-box/3CKPYBGE5QMY7VKGGCOUPHUA",
 "image": "https://145776091.cdn6.editmysite.com/uploads/1/4/5/7/145776091/YMPENN5Q6NUVWLOG3JWWCWYC.png",
@@ -19754,7 +19754,7 @@
 "key": "KOR|box|pokemon mega brave korean booster box",
 "skip": null,
 "first_seen": "2026-11-06T21:58+10:00",
-"changed": "2026-11-06T21:58+10:00"
+"changed": "2026-12-13T19:07+10:00"
 },
 {
 "store": "evo",
@@ -20039,7 +20039,7 @@
 {
 "store": "evo",
 "title": "POKEMON TCG: Paradise Dragona Korean Booster Box",
-"price": 100.0,
+"price": 95.0,
 "available": true,
 "url": "https://www.evogames.com.au/product/pokemon-tcg-paradise-dragona-korean-booster-box/OXD433ZHF5GDWWN2NC3DXTES",
 "image": "https://145776091.cdn6.editmysite.com/uploads/1/4/5/7/145776091/JJR44ZAHTYUWWFXURXAYSWO7.jpeg",
@@ -20054,7 +20054,7 @@
 "key": "KOR|box|pokemon tcg paradise dragona korean booster box",
 "skip": null,
 "first_seen": "2026-11-06T21:58+10:00",
-"changed": "2026-11-06T21:58+10:00"
+"changed": "2026-12-13T19:07+10:00"
 },
 {
 "store": "evo",
@@ -20199,7 +20199,7 @@
 {
 "store": "evo",
 "title": "Pokemon TCG: Munikis Zero Korean Booster Box",
-"price": 100.0,
+"price": 80.0,
 "available": true,
 "url": "https://www.evogames.com.au/product/pokemon-tcg-munikis-zero-korean-booster-box/WSDYMD5EILGCAKAHTLIDHCNN",
 "image": "https://145776091.cdn6.editmysite.com/uploads/1/4/5/7/145776091/7SJ7OSYLX3ESNAUGCTXRZW2K.jpeg",
@@ -20214,12 +20214,12 @@
 "key": "KOR|box|pokemon tcg munikis zero korean booster box",
 "skip": null,
 "first_seen": "2026-11-06T21:58+10:00",
-"changed": "2026-11-06T21:58+10:00"
+"changed": "2026-12-13T19:07+10:00"
 },
 {
 "store": "evo",
 "title": "POKEMON TCG: Abyss Eye Korean Booster Box",
-"price": 140.0,
+"price": 115.0,
 "available": true,
 "url": "https://www.evogames.com.au/product/pokemon-tcg-abyss-eye-korean-booster-box/YP4GPFAYDUEQE4YJH6UMFZWR",
 "image": "https://145776091.cdn6.editmysite.com/uploads/1/4/5/7/145776091/WPUPJ7PIDESXRCX4VIAZ7YIK.png",
@@ -20234,7 +20234,7 @@
 "key": "KOR|box|pokemon tcg abyss eye korean booster box",
 "skip": null,
 "first_seen": "2026-11-06T21:58+10:00",
-"changed": "2026-11-06T21:58+10:00"
+"changed": "2026-12-13T19:07+10:00"
 },
 {
 "store": "evo",
@@ -21228,6 +21228,66 @@
 },
 {
 "store": "sidequest",
+"title": "Pokémon TCG - White Flare Jumbo Booster Pack (Simplified Chinese)",
+"price": 20.0,
+"available": true,
+"url": "https://sidequestcards.com.au/products/pokemon-white-flare-jumbo-booster-pack-simplified-chinese",
+"image": "https://cdn.shopify.com/s/files/1/0734/1781/8190/files/Pokemon-TCG-White-Flare-Booster-Full-Box-Jumbo-20-Card-Packs-Chinese-T-0-300x500.webp?v=1797120970",
+"lang": "SCH",
+"auto_packs": null,
+"variant": null,
+"category": "pack",
+"set": "White Flare",
+"year": 2025,
+"product": null,
+"packs": 1,
+"key": "SCH|pack|White Flare",
+"skip": null,
+"first_seen": "2026-12-13T19:07+10:00",
+"changed": "2026-12-13T19:07+10:00"
+},
+{
+"store": "sidequest",
+"title": "Pokémon TCG - White Flare Slim Booster Box (Simplified Chinese)",
+"price": 75.0,
+"available": true,
+"url": "https://sidequestcards.com.au/products/pokemon-white-flare-slim-booster-box-simplified-chinese",
+"image": "https://cdn.shopify.com/s/files/1/0734/1781/8190/files/white-flare-booster-box-slim-simplified-chinese-01-front.webp?v=1797120817",
+"lang": "SCH",
+"auto_packs": null,
+"variant": null,
+"category": "box",
+"set": "White Flare",
+"year": 2025,
+"product": null,
+"packs": 36,
+"key": "SCH|box|White Flare",
+"skip": null,
+"first_seen": "2026-12-13T19:07+10:00",
+"changed": "2026-12-13T19:07+10:00"
+},
+{
+"store": "sidequest",
+"title": "Pokémon TCG - White Flare Slim Booster Pack (Simplified Chinese)",
+"price": 5.0,
+"available": true,
+"url": "https://sidequestcards.com.au/products/pokemon-white-flare-slim-booster-pack-simplified-chinese",
+"image": "https://cdn.shopify.com/s/files/1/0734/1781/8190/files/Pokemon-TCG-White-Flare-Booster-Full-Box-Slim-5-Card-Packs-Chinese-TCG-0-1.webp?v=1797057591",
+"lang": "SCH",
+"auto_packs": null,
+"variant": null,
+"category": "pack",
+"set": "White Flare",
+"year": 2025,
+"product": null,
+"packs": 1,
+"key": "SCH|pack|White Flare",
+"skip": null,
+"first_seen": "2026-12-13T19:07+10:00",
+"changed": "2026-12-13T19:07+10:00"
+},
+{
+"store": "sidequest",
 "title": "Pokémon TCG - Black Bolt Slim Booster Pack (Simplified Chinese)",
 "price": 5.0,
 "available": true,
@@ -22199,7 +22259,7 @@
 {
 "store": "sidequest",
 "title": "Fusion Strike Elite Trainer Box & 6 Bonus Cards (Sam's Club) [Miscellaneous Cards & Products]",
-"price": 584.1,
+"price": 587.95,
 "available": false,
 "url": "https://sidequestcards.com.au/products/fusion-strike-elite-trainer-box-6-bonus-cards-sams-club-miscellaneous-cards-products",
 "image": "https://cdn.shopify.com/s/files/1/0734/1781/8190/files/673a5c23-8c43-4c7d-81f1-932eb26ab7e9.jpg?v=1780062987",
@@ -22214,7 +22274,7 @@
 "key": "etb|Fusion Strike",
 "skip": null,
 "first_seen": null,
-"changed": "2026-12-07T12:34+10:00"
+"changed": "2026-12-13T19:07+10:00"
 },
 {
 "store": "sidequest",
@@ -32680,7 +32740,7 @@
 "store": "gatekeepers",
 "title": "Totodile NO. 158 Common Neo Destiny Pokemon Japanese LP",
 "price": 15.0,
-"available": true,
+"available": false,
 "url": "https://gatekeeperstcg.com/products/totodile-no-158-common-neo-destiny-pokemon-japanese-lp-625053",
 "image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/abe4f11991aca6d7d1b06263f3052262.jpg?v=1795678946",
 "lang": "JP",
@@ -32694,13 +32754,13 @@
 "key": "JP|other|totodile no. 158 common neo destiny pokemon japanese lp",
 "skip": null,
 "first_seen": "2026-11-27T05:01+10:00",
-"changed": "2026-11-27T05:01+10:00"
+"changed": "2026-12-13T19:07+10:00"
 },
 {
 "store": "gatekeepers",
 "title": "Dark Croconaw NO. 159 Uncommon Neo Destiny Pokemon Japanese NM",
 "price": 15.0,
-"available": true,
+"available": false,
 "url": "https://gatekeeperstcg.com/products/dark-croconaw-no-159-uncommon-neo-destiny-pokemon-japanese-nm-966292",
 "image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/14f497dc4fb207e0110abe2a09f03fd4.jpg?v=1795678945",
 "lang": "JP",
@@ -32714,7 +32774,7 @@
 "key": "JP|other|dark croconaw no. 159 uncommon neo destiny pokemon japanese nm",
 "skip": null,
 "first_seen": "2026-11-27T05:01+10:00",
-"changed": "2026-11-27T05:01+10:00"
+"changed": "2026-12-13T19:07+10:00"
 },
 {
 "store": "gatekeepers",
