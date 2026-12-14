@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T10:55+10:00",
+"updated": "2026-12-15T05:18+10:00",
 "singles": [
 {
 "store": "eden",
@@ -1195,7 +1195,7 @@
 "store": "gatekeepers",
 "title": "Charmander 168/165 Art Rare Pokemon Card 151 Pokemon Japanese Holo NM F1.2",
 "price": 40.0,
-"available": true,
+"available": false,
 "url": "https://gatekeeperstcg.com/products/charmander-168165-art-rare-pokemon-card-151-pokemon-japanese-holo-nm-f12-786179",
 "image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/cf9337947a59d59682c38005f1013377.jpg?v=1795316488",
 "set": "151",
@@ -2025,7 +2025,7 @@
 "store": "gatekeepers",
 "title": "Charizard EX 134/108 Ruler of the Black Flame Pokemon Japanese Holo NM",
 "price": 250.0,
-"available": true,
+"available": false,
 "url": "https://gatekeeperstcg.com/products/charizard-ex-134108-ruler-of-the-black-flame-pokemon-japanese-holo-nm-616111",
 "image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/3ea8bbc5112fbba00663265f0d247904.jpg?v=1794464374",
 "set": null,

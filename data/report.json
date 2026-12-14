@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-14T10:55+10:00",
+ "updated": "2026-12-15T05:18+10:00",
  "stores": {
   "misty": {
    "ok": true,
-   "found": 938,
-   "kept": 915
+   "found": 940,
+   "kept": 917
   },
   "evo": {
    "ok": true,
@@ -32,9 +32,9 @@
    "kept": 6
   },
   "dorky": {
-   "ok": true,
-   "found": 40,
-   "kept": 31
+   "ok": false,
+   "error": "SSLError: HTTPSConnectionPool(host='www.dorkydesires.com.au', port=443): Max retries exceeded with url: /product-category/trading-card-games/pokemon/ (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.dorkydesires.com.au'. (_ssl.c:1011)\")))",
+   "carried_over": 31
   },
   "jojos": {
    "ok": true,
