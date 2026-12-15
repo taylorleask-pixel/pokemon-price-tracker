@@ -1263,5 +1263,61 @@
   "date": "2026-09-16",
   "date_text": "16 Sep 2026",
   "approx_date": false
- }
+ },
+
+{
+  "id": 116,
+  "name": "Pikachu ex",
+  "set": "30th Celebration",
+  "number": "150/128",
+  "variant": "SIR",
+  "variant_name": "Special Illustration Rare",
+  "date": "2026-09-16",
+  "date_text": "16 Sep 2026",
+  "approx_date": false
+},
+{
+  "id": 117,
+  "name": "Blaine's Quiz #1",
+  "set": "Gym Heroes",
+  "number": "97",
+  "variant": "U",
+  "variant_name": "Unlimited",
+  "date": "2000-08-14",
+  "date_text": "14 Aug 2000",
+  "approx_date": false
+},
+{
+  "id": 118,
+  "name": "Blaine's Quiz #1",
+  "set": "Gym Heroes",
+  "number": "97",
+  "variant": "1st",
+  "variant_name": "1st Edition",
+  "date": "2000-08-14",
+  "date_text": "14 Aug 2000",
+  "approx_date": false
+},
+{
+  "id": 119,
+  "name": "Sabrina's Haunter",
+  "set": "Gym Heroes",
+  "number": "58",
+  "variant": "U",
+  "variant_name": "Unlimited",
+  "date": "2000-08-14",
+  "date_text": "14 Aug 2000",
+  "approx_date": false
+},
+{
+  "id": 120,
+  "name": "Sabrina's Haunter",
+  "set": "Gym Heroes",
+  "number": "58",
+  "variant": "1st",
+  "variant_name": "1st Edition",
+  "date": "2000-08-14",
+  "date_text": "14 Aug 2000",
+  "approx_date": false
+}
 ]
