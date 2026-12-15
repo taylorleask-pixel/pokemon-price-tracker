@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T05:18+10:00",
+"updated": "2026-12-16T01:26+10:00",
 "listings": [
 {
 "store": "misty",
@@ -1184,7 +1184,7 @@
 {
 "store": "misty",
 "title": "Primal Clash Booster Pack",
-"price": 150.0,
+"price": 180.0,
 "available": true,
 "url": "https://mistyscollectables.com.au/sealed/product/primal-clash-booster-pack",
 "image": "https://images.scrydex.com/pokemon/xy5-s1/large",
@@ -1199,7 +1199,7 @@
 "key": "pack|Primal Clash",
 "skip": null,
 "first_seen": "2026-12-04T20:40+10:00",
-"changed": "2026-12-04T20:40+10:00"
+"changed": "2026-12-16T01:26+10:00"
 },
 {
 "store": "misty",
@@ -1237,26 +1237,6 @@
 "product": null,
 "packs": 9,
 "key": "etb|Prismatic Evolutions",
-"skip": null,
-"first_seen": null,
-"changed": null
-},
-{
-"store": "misty",
-"title": "Prismatic Evolutions Pokemon Centre Elite Trainer Box · Pokemon Centre",
-"price": 999.0,
-"available": true,
-"url": "https://mistyscollectables.com.au/sealed/product/prismatice-evolutions-pokemon-centre-elite-trainer-box",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmtkndgkjwmrm4e3hh015gi3e/art-30053536.png",
-"lang": "EN",
-"auto_packs": null,
-"variant": "Pokémon Center",
-"category": "etb",
-"set": "Prismatic Evolutions",
-"year": 2025,
-"product": null,
-"packs": 11,
-"key": "etb|Prismatic Evolutions|Pokémon Center",
 "skip": null,
 "first_seen": null,
 "changed": null
@@ -1634,10 +1614,10 @@
 {
 "store": "misty",
 "title": "XY 3-Pack Blister; Xerneas Promo with Pikachu Coin · (not mint, see photo)",
-"price": 499.95,
+"price": 475.0,
 "available": true,
-"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-xerneas-promo-with-pikachu-coin",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubz904a5xigah7q79mj5xiv/art-540f3c06.png",
+"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-xerneas-promo-with-pikachu-coin-2",
+"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubzbdzn5xioah7qld0czzu3/art-d42cc85a.png",
 "lang": "EN",
 "auto_packs": [
 {
@@ -1659,10 +1639,10 @@
 {
 "store": "misty",
 "title": "XY 3-Pack Blister; Xerneas Promo with Pikachu Coin · (not mint, see photo)",
-"price": 475.0,
+"price": 499.95,
 "available": true,
-"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-xerneas-promo-with-pikachu-coin-2",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubzbdzn5xioah7qld0czzu3/art-d42cc85a.png",
+"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-xerneas-promo-with-pikachu-coin",
+"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubz904a5xigah7q79mj5xiv/art-540f3c06.png",
 "lang": "EN",
 "auto_packs": [
 {
@@ -6826,8 +6806,8 @@
 "title": "EX Trainer Kit 2 - Plusle & Minun",
 "price": null,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-2-plusle-minun-tk2b-s1",
-"image": "https://images.scrydex.com/pokemon/tk2b-s1/large",
+"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-2-plusle-minun",
+"image": "https://images.scrydex.com/pokemon/tk2a-s1/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -6846,8 +6826,8 @@
 "title": "EX Trainer Kit 2 - Plusle & Minun",
 "price": null,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-2-plusle-minun",
-"image": "https://images.scrydex.com/pokemon/tk2a-s1/large",
+"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-2-plusle-minun-tk2b-s1",
+"image": "https://images.scrydex.com/pokemon/tk2b-s1/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -7634,26 +7614,6 @@
 {
 "store": "misty",
 "title": "Fusion Strike Build & Battle Stadium",
-"price": 449.0,
-"available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/fusion-strike-build-battle-stadium",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmtrx6vp7071a7vfqajcmyj3f/art-7aee4562.png",
-"lang": "EN",
-"auto_packs": null,
-"variant": null,
-"category": "other",
-"set": "Fusion Strike",
-"year": 2021,
-"product": "Fusion Strike Build & Battle Stadium",
-"packs": 12,
-"key": "other|Fusion Strike Build & Battle Stadium",
-"skip": null,
-"first_seen": null,
-"changed": "2026-11-19T21:41+10:00"
-},
-{
-"store": "misty",
-"title": "Fusion Strike Build & Battle Stadium",
 "price": 474.74,
 "available": false,
 "url": "https://mistyscollectables.com.au/sealed/product/fusion-strike-build-battle-stadium-swsh8-s8",
@@ -7670,6 +7630,26 @@
 "skip": null,
 "first_seen": null,
 "changed": null
+},
+{
+"store": "misty",
+"title": "Fusion Strike Build & Battle Stadium",
+"price": 449.0,
+"available": false,
+"url": "https://mistyscollectables.com.au/sealed/product/fusion-strike-build-battle-stadium",
+"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmtrx6vp7071a7vfqajcmyj3f/art-7aee4562.png",
+"lang": "EN",
+"auto_packs": null,
+"variant": null,
+"category": "other",
+"set": "Fusion Strike",
+"year": 2021,
+"product": "Fusion Strike Build & Battle Stadium",
+"packs": 12,
+"key": "other|Fusion Strike Build & Battle Stadium",
+"skip": null,
+"first_seen": null,
+"changed": "2026-11-19T21:41+10:00"
 },
 {
 "store": "misty",
@@ -12929,10 +12909,10 @@
 {
 "store": "misty",
 "title": "Phantom Forces Booster Box",
-"price": null,
+"price": 22000.0,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/phantom-forces-booster-box-xy4-s3",
-"image": "https://images.scrydex.com/pokemon/xy4-s3/large",
+"url": "https://mistyscollectables.com.au/sealed/product/phantom-forces-booster-box",
+"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmu1tukuhi02aeb5bogd2saa4/art-3a403ca5.png",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -12949,10 +12929,10 @@
 {
 "store": "misty",
 "title": "Phantom Forces Booster Box",
-"price": 22000.0,
+"price": null,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/phantom-forces-booster-box",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmu1tukuhi02aeb5bogd2saa4/art-3a403ca5.png",
+"url": "https://mistyscollectables.com.au/sealed/product/phantom-forces-booster-box-xy4-s3",
+"image": "https://images.scrydex.com/pokemon/xy4-s3/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -21062,46 +21042,6 @@
 "changed": "2026-11-06T21:58+10:00"
 },
 {
-"store": "eden",
-"title": "Pokemon TCG - Scarlet Violet Base Pokemon Center Elite Trainer Box (10 Booster Packs)",
-"price": 600.0,
-"available": true,
-"url": "https://www.edenhunter.com.au/product/pokemon-tcg-scarlet-violet-base-pokemon-center-elite-trainer-box-10-booster-packs-/WHF5JXWIKJRIKF2PFCJUTOGN",
-"image": "https://140825015.cdn6.editmysite.com/uploads/1/4/0/8/140825015/EOPSBESMCZF7M4ECXXBRBPJB.jpeg",
-"lang": "EN",
-"auto_packs": null,
-"variant": "Pokémon Center",
-"category": "etb",
-"set": "Scarlet & Violet",
-"year": 2023,
-"product": null,
-"packs": 10,
-"key": "etb|Scarlet & Violet|Pokémon Center",
-"skip": null,
-"first_seen": null,
-"changed": null
-},
-{
-"store": "eden",
-"title": "Pokemon Nullify Booster Pack",
-"price": 7.0,
-"available": true,
-"url": "https://www.edenhunter.com.au/product/pokemon-nullify-booster-pack/WIUH5RNUBABJNEMA6G5PDTFV",
-"image": null,
-"lang": "EN",
-"auto_packs": null,
-"variant": null,
-"category": "other",
-"set": null,
-"year": null,
-"product": null,
-"packs": null,
-"key": "other|pokemon nullify booster pack",
-"skip": null,
-"first_seen": "2026-12-10T02:46+10:00",
-"changed": "2026-12-10T02:46+10:00"
-},
-{
 "store": "sidequest",
 "title": "(Simplified Chinese) Legendary Celebration Pikachu Poké Ball Gift Set",
 "price": 30.0,
@@ -21285,6 +21225,26 @@
 "skip": null,
 "first_seen": "2026-11-06T21:58+10:00",
 "changed": "2026-11-06T21:58+10:00"
+},
+{
+"store": "sidequest",
+"title": "Pokémon TCG - White Flare Jumbo Booster Box (Simplified Chinese, 6 Packs)",
+"price": 120.0,
+"available": true,
+"url": "https://sidequestcards.com.au/products/pokemon-white-flare-jumbo-booster-box-simplified-chinese",
+"image": "https://cdn.shopify.com/s/files/1/0734/1781/8190/files/images_34.jpg?v=1797295477",
+"lang": "SCH",
+"auto_packs": null,
+"variant": null,
+"category": "box",
+"set": "White Flare",
+"year": 2025,
+"product": null,
+"packs": 36,
+"key": "SCH|box|White Flare",
+"skip": null,
+"first_seen": "2026-12-16T01:26+10:00",
+"changed": "2026-12-16T01:26+10:00"
 },
 {
 "store": "sidequest",
@@ -23085,7 +23045,7 @@
 "store": "raptor",
 "title": "Pokemon TCG: 30th Celebration Mini Tin",
 "price": 60.0,
-"available": false,
+"available": true,
 "url": "https://raptorgames.com/products/preorder-pokemon-tcg-30th-celebration-mini-tin",
 "image": "https://cdn.shopify.com/s/files/1/0602/7021/5324/files/Pokmon_TCG_-_30th_Celebration_Mini_Tins_-_Assorted__74392.jpg?v=1787801299",
 "lang": "EN",
@@ -23104,7 +23064,7 @@
 "key": "other|pokemon tcg 30th celebration mini tin",
 "skip": null,
 "first_seen": null,
-"changed": "2026-12-10T02:46+10:00"
+"changed": "2026-12-16T01:26+10:00"
 },
 {
 "store": "raptor",
@@ -24764,7 +24724,7 @@
 {
 "store": "raptor",
 "title": "Pokemon TCG: Mega Evolution -  Ascended Heroes Elite Trainer Box",
-"price": 350.0,
+"price": 200.0,
 "available": false,
 "url": "https://raptorgames.com/products/pokemon-tcg-mega-evolution-ascended-heroes-elite-trainer-box",
 "image": "https://cdn.shopify.com/s/files/1/0602/7021/5324/files/10-10315-101-ME-Ascended-Heroes-ETB-4-1024x976.jpg?v=1765970592",
@@ -24779,7 +24739,7 @@
 "key": "etb|Ascended Heroes",
 "skip": null,
 "first_seen": null,
-"changed": null
+"changed": "2026-12-16T01:26+10:00"
 },
 {
 "store": "raptor",

@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-15T05:18+10:00",
+ "updated": "2026-12-16T01:26+10:00",
  "stores": {
   "misty": {
    "ok": true,
-   "found": 940,
-   "kept": 917
+   "found": 939,
+   "kept": 916
   },
   "evo": {
    "ok": true,
@@ -13,13 +13,13 @@
   },
   "eden": {
    "ok": true,
-   "found": 67,
-   "kept": 38
+   "found": 65,
+   "kept": 36
   },
   "sidequest": {
    "ok": true,
-   "found": 66,
-   "kept": 66
+   "found": 67,
+   "kept": 67
   },
   "raptor": {
    "ok": true,
@@ -33,7 +33,7 @@
   },
   "dorky": {
    "ok": false,
-   "error": "SSLError: HTTPSConnectionPool(host='www.dorkydesires.com.au', port=443): Max retries exceeded with url: /product-category/trading-card-games/pokemon/ (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.dorkydesires.com.au'. (_ssl.c:1011)\")))",
+   "error": "ConnectionError: HTTPSConnectionPool(host='www.dorkydesires.com.au', port=443): Max retries exceeded with url: /product-category/trading-card-games/pokemon/ (Caused by NameResolutionError(\"HTTPSConnection(host='www.dorkydesires.com.au', port=443): Failed to resolve 'www.dorkydesires.com.au' ([Errno -3] Temporary failure in name resolution)\"))",
    "carried_over": 31
   },
   "jojos": {
