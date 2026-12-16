@@ -1,6 +1,156 @@
 {
-"updated": "2026-12-16T01:26+10:00",
+"updated": "2026-12-16T19:30+10:00",
 "events": [
+{
+"time": "2026-12-16T19:30+10:00",
+"store": "evo",
+"key": "pack|Chaos Rising",
+"title": "Pokemon TCG | Chaos Rising Booster Pack",
+"url": "https://www.evogames.com.au/product/pokemon-tcg-chaos-rising-booster-pack/32WKRGWCXUSUZC7FIVY2J3UO",
+"category": "pack",
+"lang": "EN",
+"type": "new",
+"new": 11.0,
+"available": true
+},
+{
+"time": "2026-12-16T19:30+10:00",
+"store": "evo",
+"key": "etb|Ascended Heroes",
+"title": "Pokémon TCG: Ascended Heroes Elite Trainer Box",
+"url": "https://www.evogames.com.au/product/pok-mon-tcg-ascended-heroes-elite-trainer-box/O7CLJDJXWCCS7EL7DR2WX3DE",
+"category": "etb",
+"lang": "EN",
+"type": "new",
+"new": 220.0,
+"available": true
+},
+{
+"time": "2026-12-16T19:30+10:00",
+"store": "eden",
+"key": "etb|Scarlet & Violet|Pokémon Center",
+"title": "Pokemon TCG - Scarlet Violet Base Pokemon Center Elite Trainer Box (10 Booster Packs)",
+"url": "https://www.edenhunter.com.au/product/pokemon-tcg-scarlet-violet-base-pokemon-center-elite-trainer-box-10-booster-packs-/WHF5JXWIKJRIKF2PFCJUTOGN",
+"category": "etb",
+"lang": "EN",
+"type": "new",
+"new": 600.0,
+"available": true
+},
+{
+"time": "2026-12-16T19:30+10:00",
+"store": "eden",
+"key": "other|pokemon nullify booster pack",
+"title": "Pokemon Nullify Booster Pack",
+"url": "https://www.edenhunter.com.au/product/pokemon-nullify-booster-pack/WIUH5RNUBABJNEMA6G5PDTFV",
+"category": "other",
+"lang": "EN",
+"type": "new",
+"new": 7.0,
+"available": true
+},
+{
+"time": "2026-12-16T19:30+10:00",
+"store": "sidequest",
+"key": "etb|Fusion Strike",
+"title": "Fusion Strike Elite Trainer Box & 6 Bonus Cards (Sam's Club) [Miscellaneous Cards & Products]",
+"url": "https://sidequestcards.com.au/products/fusion-strike-elite-trainer-box-6-bonus-cards-sams-club-miscellaneous-cards-products",
+"category": "etb",
+"lang": "EN",
+"type": "price-up",
+"old": 587.95,
+"new": 591.8
+},
+{
+"time": "2026-12-16T19:30+10:00",
+"store": "raptor",
+"key": "other|Unova Heavy Hitters Premium Collection",
+"title": "Pokemon TCG: Unova Heavy Hitters Premium Collection",
+"url": "https://raptorgames.com/products/pokemon-tcg-unova-heavy-hitters-premium-collection",
+"category": "other",
+"lang": "EN",
+"type": "sold-out",
+"old": 150.0
+},
+{
+"time": "2026-12-16T19:30+10:00",
+"store": "raptor",
+"key": "pack|Ascended Heroes",
+"title": "Pokemon TCG: Mega Evolution -  Ascended Heroes Booster Pack",
+"url": "https://raptorgames.com/products/me02-phantasmal-flames-pokemon-booster-pack-copy",
+"category": "pack",
+"lang": "EN",
+"type": "in-stock",
+"new": 16.0
+},
+{
+"time": "2026-12-16T19:30+10:00",
+"store": "raptor",
+"key": "pack|Ascended Heroes",
+"title": "Pokemon TCG: Mega Evolution -  Ascended Heroes Booster Pack",
+"url": "https://raptorgames.com/products/me02-phantasmal-flames-pokemon-booster-pack-copy",
+"category": "pack",
+"lang": "EN",
+"type": "price-down",
+"old": 25.0,
+"new": 16.0
+},
+{
+"time": "2026-12-16T19:30+10:00",
+"store": "raptor",
+"key": "etb|Ascended Heroes",
+"title": "Pokemon TCG: Mega Evolution -  Ascended Heroes Elite Trainer Box",
+"url": "https://raptorgames.com/products/pokemon-tcg-mega-evolution-ascended-heroes-elite-trainer-box",
+"category": "etb",
+"lang": "EN",
+"type": "in-stock",
+"new": 220.0
+},
+{
+"time": "2026-12-16T19:30+10:00",
+"store": "raptor",
+"key": "etb|Ascended Heroes",
+"title": "Pokemon TCG: Mega Evolution -  Ascended Heroes Elite Trainer Box",
+"url": "https://raptorgames.com/products/pokemon-tcg-mega-evolution-ascended-heroes-elite-trainer-box",
+"category": "etb",
+"lang": "EN",
+"type": "price-up",
+"old": 200.0,
+"new": 220.0
+},
+{
+"time": "2026-12-16T19:30+10:00",
+"store": "raptor",
+"key": "etb|151",
+"title": "Pokemon TCG: 151 Elite Trainer Box",
+"url": "https://raptorgames.com/products/pokemon-tcg-151-elite-trainer-box",
+"category": "etb",
+"lang": "EN",
+"type": "sold-out",
+"old": 750.0
+},
+{
+"time": "2026-12-16T19:30+10:00",
+"store": "evo",
+"key": "CN|pack|151",
+"title": "Pokemon Chinese 151 Vol 4 Slim Booster Pack",
+"url": "https://www.evogames.com.au/product/pokemon-chinese-151-vol-4-slim-booster-pack/HF3K74LFW26OQEOG7EXHSRKU",
+"category": "pack",
+"lang": "CN",
+"type": "removed",
+"old": 8.0
+},
+{
+"time": "2026-12-16T19:30+10:00",
+"store": "evo",
+"key": "CN|pack|151",
+"title": "Pokémon TCG: Chinese 151 Vol 3 Gengar Surprise Slim Booster Pack",
+"url": "https://www.evogames.com.au/product/pok-mon-tcg-chinese-151-vol-3-gengar-surprise-slim-booster-pack/PJG4FZM5CA2QHMXOZQJU4QA3",
+"category": "pack",
+"lang": "CN",
+"type": "removed",
+"old": 10.0
+},
 {
 "time": "2026-12-16T01:26+10:00",
 "store": "misty",
@@ -4701,30 +4851,6 @@
 "lang": "EN",
 "type": "removed",
 "old": 310.0
-},
-{
-"time": "2026-11-16T11:04+10:00",
-"store": "misty",
-"key": "box|Chilling Reign",
-"title": "Chilling Reign Booster Box",
-"url": "https://mistyscollectables.com.au/sealed/product/chilling-reign-booster-box",
-"category": "box",
-"lang": "EN",
-"type": "price-down",
-"old": 762.38,
-"new": 760.3
-},
-{
-"time": "2026-11-16T11:04+10:00",
-"store": "misty",
-"key": "box|Temporal Forces",
-"title": "Temporal Forces Booster Box",
-"url": "https://mistyscollectables.com.au/sealed/product/temporal-forces-booster-box",
-"category": "box",
-"lang": "EN",
-"type": "price-up",
-"old": 535.83,
-"new": 536.23
 }
 ]
 }
