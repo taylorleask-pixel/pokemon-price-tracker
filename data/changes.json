@@ -1,6 +1,119 @@
 {
-"updated": "2026-12-16T19:30+10:00",
+"updated": "2026-12-17T11:47+10:00",
 "events": [
+{
+"time": "2026-12-17T11:47+10:00",
+"store": "sidequest",
+"key": "etb|Fusion Strike",
+"title": "Fusion Strike Elite Trainer Box & 6 Bonus Cards (Sam's Club) [Miscellaneous Cards & Products]",
+"url": "https://sidequestcards.com.au/products/fusion-strike-elite-trainer-box-6-bonus-cards-sams-club-miscellaneous-cards-products",
+"category": "etb",
+"lang": "EN",
+"type": "price-up",
+"old": 591.8,
+"new": 595.65
+},
+{
+"time": "2026-12-17T11:47+10:00",
+"store": "raptor",
+"key": "other|Unova Heavy Hitters Premium Collection",
+"title": "Pokemon TCG: Unova Heavy Hitters Premium Collection",
+"url": "https://raptorgames.com/products/pokemon-tcg-unova-heavy-hitters-premium-collection",
+"category": "other",
+"lang": "EN",
+"type": "in-stock",
+"new": 150.0
+},
+{
+"time": "2026-12-17T11:47+10:00",
+"store": "raptor",
+"key": "other|pokemon tcg 30th celebration battle deck - umbreon",
+"title": "Pokemon TCG: 30th Celebration Battle Deck - Umbreon",
+"url": "https://raptorgames.com/products/preorder-pokemon-tcg-30th-celebration-battle-deck-umbreon",
+"category": "other",
+"lang": "EN",
+"type": "price-down",
+"old": 85.0,
+"new": 60.0
+},
+{
+"time": "2026-12-17T11:47+10:00",
+"store": "raptor",
+"key": "other|pokemon tcg 30th celebration battle deck - espeon",
+"title": "Pokemon TCG: 30th Celebration Battle Deck - Espeon",
+"url": "https://raptorgames.com/products/preorder-pokemon-tcg-30th-celebration-battle-deck",
+"category": "other",
+"lang": "EN",
+"type": "price-down",
+"old": 85.0,
+"new": 60.0
+},
+{
+"time": "2026-12-17T11:47+10:00",
+"store": "raptor",
+"key": "pack|Ascended Heroes",
+"title": "Pokemon TCG: Mega Evolution -  Ascended Heroes Booster Pack",
+"url": "https://raptorgames.com/products/me02-phantasmal-flames-pokemon-booster-pack-copy",
+"category": "pack",
+"lang": "EN",
+"type": "sold-out",
+"old": 16.0
+},
+{
+"time": "2026-12-17T11:47+10:00",
+"store": "raptor",
+"key": "pack|Black Bolt",
+"title": "SV Black Bolt | Pokemon Booster Pack",
+"url": "https://raptorgames.com/products/sv-black-bolt-pokemon-booster-pack",
+"category": "pack",
+"lang": "EN",
+"type": "sold-out",
+"old": 16.0
+},
+{
+"time": "2026-12-17T11:47+10:00",
+"store": "gatekeepers",
+"key": "JP|other|imakuni nasty plot glossy vending series 3 pokemon japanese lp",
+"title": "Imakuni Nasty Plot Glossy Vending Series 3 Pokemon Japanese LP",
+"url": "https://gatekeeperstcg.com/products/imakuni-nasty-plot-glossy-vending-series-3-pokemon-japanese-lp-644266",
+"category": "other",
+"lang": "JP",
+"type": "sold-out",
+"old": 85.0
+},
+{
+"time": "2026-12-17T11:47+10:00",
+"store": "gatekeepers",
+"key": "JP|other|growlithe no. 058 common neo destiny pokemon japanese lp",
+"title": "Growlithe NO. 058 Common Neo Destiny Pokemon Japanese LP",
+"url": "https://gatekeeperstcg.com/products/growlithe-no-058-common-neo-destiny-pokemon-japanese-lp-011413",
+"category": "other",
+"lang": "JP",
+"type": "sold-out",
+"old": 5.0
+},
+{
+"time": "2026-12-17T11:47+10:00",
+"store": "evo",
+"key": "pack|Ascended Heroes",
+"title": "POKEMON TCG: Ascended Heroes Booster Pack",
+"url": "https://www.evogames.com.au/product/pokemon-tcg-ascended-heroes-booster-pack/MPYEMKQWSDA5MMDZPGAYC6YZ",
+"category": "pack",
+"lang": "EN",
+"type": "removed",
+"old": 30.0
+},
+{
+"time": "2026-12-17T11:47+10:00",
+"store": "evo",
+"key": "etb|Ascended Heroes",
+"title": "Pokémon TCG: Ascended Heroes Elite Trainer Box",
+"url": "https://www.evogames.com.au/product/pok-mon-tcg-ascended-heroes-elite-trainer-box/O7CLJDJXWCCS7EL7DR2WX3DE",
+"category": "etb",
+"lang": "EN",
+"type": "removed",
+"old": 220.0
+},
 {
 "time": "2026-12-16T19:30+10:00",
 "store": "evo",

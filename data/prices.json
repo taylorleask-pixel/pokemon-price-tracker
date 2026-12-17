@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T19:30+10:00",
+"updated": "2026-12-17T11:47+10:00",
 "listings": [
 {
 "store": "misty",
@@ -1614,10 +1614,10 @@
 {
 "store": "misty",
 "title": "XY 3-Pack Blister; Xerneas Promo with Pikachu Coin · (not mint, see photo)",
-"price": 475.0,
+"price": 499.95,
 "available": true,
-"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-xerneas-promo-with-pikachu-coin-2",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubzbdzn5xioah7qld0czzu3/art-d42cc85a.png",
+"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-xerneas-promo-with-pikachu-coin",
+"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubz904a5xigah7q79mj5xiv/art-540f3c06.png",
 "lang": "EN",
 "auto_packs": [
 {
@@ -1639,10 +1639,10 @@
 {
 "store": "misty",
 "title": "XY 3-Pack Blister; Xerneas Promo with Pikachu Coin · (not mint, see photo)",
-"price": 499.95,
+"price": 475.0,
 "available": true,
-"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-xerneas-promo-with-pikachu-coin",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubz904a5xigah7q79mj5xiv/art-540f3c06.png",
+"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-xerneas-promo-with-pikachu-coin-2",
+"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubzbdzn5xioah7qld0czzu3/art-d42cc85a.png",
 "lang": "EN",
 "auto_packs": [
 {
@@ -3594,10 +3594,10 @@
 {
 "store": "misty",
 "title": "Brilliant Stars Booster Box",
-"price": 949.0,
+"price": 889.81,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/brilliant-stars-booster-box",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmtrxa41w071m7vfqjtk2iusu/art-a220b297.png",
+"url": "https://mistyscollectables.com.au/sealed/product/brilliant-stars-booster-box-swsh9-s2",
+"image": "https://images.scrydex.com/pokemon/swsh9-s2/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -3614,10 +3614,10 @@
 {
 "store": "misty",
 "title": "Brilliant Stars Booster Box",
-"price": 889.81,
+"price": 949.0,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/brilliant-stars-booster-box-swsh9-s2",
-"image": "https://images.scrydex.com/pokemon/swsh9-s2/large",
+"url": "https://mistyscollectables.com.au/sealed/product/brilliant-stars-booster-box",
+"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmtrxa41w071m7vfqjtk2iusu/art-a220b297.png",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -6766,8 +6766,8 @@
 "title": "EX Trainer Kit - Latias & Latios",
 "price": null,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-latias-latios-tk1b-s1",
-"image": "https://images.scrydex.com/pokemon/tk1b-s1/large",
+"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-latias-latios",
+"image": "https://images.scrydex.com/pokemon/tk1a-s1/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -6786,8 +6786,8 @@
 "title": "EX Trainer Kit - Latias & Latios",
 "price": null,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-latias-latios",
-"image": "https://images.scrydex.com/pokemon/tk1a-s1/large",
+"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-latias-latios-tk1b-s1",
+"image": "https://images.scrydex.com/pokemon/tk1b-s1/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -12909,10 +12909,10 @@
 {
 "store": "misty",
 "title": "Phantom Forces Booster Box",
-"price": 22000.0,
+"price": null,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/phantom-forces-booster-box",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmu1tukuhi02aeb5bogd2saa4/art-3a403ca5.png",
+"url": "https://mistyscollectables.com.au/sealed/product/phantom-forces-booster-box-xy4-s3",
+"image": "https://images.scrydex.com/pokemon/xy4-s3/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -12929,10 +12929,10 @@
 {
 "store": "misty",
 "title": "Phantom Forces Booster Box",
-"price": null,
+"price": 22000.0,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/phantom-forces-booster-box-xy4-s3",
-"image": "https://images.scrydex.com/pokemon/xy4-s3/large",
+"url": "https://mistyscollectables.com.au/sealed/product/phantom-forces-booster-box",
+"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmu1tukuhi02aeb5bogd2saa4/art-3a403ca5.png",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -19206,8 +19206,8 @@
 "title": "XY 3-Pack Blister with Groudon Pin · (not mint, see photo)",
 "price": 1000.0,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-with-groudon-pin-2",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubzqyr15xk2ah7qyzvs1dpa/art-e67e3f94.png",
+"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-with-groudon-pin",
+"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubzpg3n5xjuah7qrjl1jb8r/art-7be46e5a.png",
 "lang": "EN",
 "auto_packs": [
 {
@@ -19231,8 +19231,8 @@
 "title": "XY 3-Pack Blister with Groudon Pin · (not mint, see photo)",
 "price": 1000.0,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-with-groudon-pin",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubzpg3n5xjuah7qrjl1jb8r/art-7be46e5a.png",
+"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-with-groudon-pin-2",
+"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubzqyr15xk2ah7qyzvs1dpa/art-e67e3f94.png",
 "lang": "EN",
 "auto_packs": [
 {
@@ -20018,26 +20018,6 @@
 },
 {
 "store": "evo",
-"title": "POKEMON TCG: Ascended Heroes Booster Pack",
-"price": 30.0,
-"available": true,
-"url": "https://www.evogames.com.au/product/pokemon-tcg-ascended-heroes-booster-pack/MPYEMKQWSDA5MMDZPGAYC6YZ",
-"image": "https://145776091.cdn6.editmysite.com/uploads/1/4/5/7/145776091/GTY5BR7SSXTN5X4FZMCBNWS7.png",
-"lang": "EN",
-"auto_packs": null,
-"variant": null,
-"category": "pack",
-"set": "Ascended Heroes",
-"year": 2026,
-"product": null,
-"packs": 1,
-"key": "pack|Ascended Heroes",
-"skip": null,
-"first_seen": null,
-"changed": null
-},
-{
-"store": "evo",
 "title": "Pokemon Old Maid Blue Deck - Japanese",
 "price": 30.0,
 "available": true,
@@ -20075,26 +20055,6 @@
 "skip": null,
 "first_seen": "2026-11-06T21:58+10:00",
 "changed": "2026-11-06T21:58+10:00"
-},
-{
-"store": "evo",
-"title": "Pokémon TCG: Ascended Heroes Elite Trainer Box",
-"price": 220.0,
-"available": true,
-"url": "https://www.evogames.com.au/product/pok-mon-tcg-ascended-heroes-elite-trainer-box/O7CLJDJXWCCS7EL7DR2WX3DE",
-"image": "https://145776091.cdn6.editmysite.com/uploads/1/4/5/7/145776091/UYSCSG37GTN6BAYX7LTQ6A4F.jpeg",
-"lang": "EN",
-"auto_packs": null,
-"variant": null,
-"category": "etb",
-"set": "Ascended Heroes",
-"year": 2026,
-"product": null,
-"packs": 9,
-"key": "etb|Ascended Heroes",
-"skip": null,
-"first_seen": "2026-12-16T19:30+10:00",
-"changed": "2026-12-16T19:30+10:00"
 },
 {
 "store": "evo",
@@ -22319,7 +22279,7 @@
 {
 "store": "sidequest",
 "title": "Fusion Strike Elite Trainer Box & 6 Bonus Cards (Sam's Club) [Miscellaneous Cards & Products]",
-"price": 591.8,
+"price": 595.65,
 "available": false,
 "url": "https://sidequestcards.com.au/products/fusion-strike-elite-trainer-box-6-bonus-cards-sams-club-miscellaneous-cards-products",
 "image": "https://cdn.shopify.com/s/files/1/0734/1781/8190/files/673a5c23-8c43-4c7d-81f1-932eb26ab7e9.jpg?v=1780062987",
@@ -22334,7 +22294,7 @@
 "key": "etb|Fusion Strike",
 "skip": null,
 "first_seen": null,
-"changed": "2026-12-16T19:30+10:00"
+"changed": "2026-12-17T11:47+10:00"
 },
 {
 "store": "sidequest",
@@ -22620,7 +22580,7 @@
 "store": "raptor",
 "title": "Pokemon TCG: Unova Heavy Hitters Premium Collection",
 "price": 150.0,
-"available": false,
+"available": true,
 "url": "https://raptorgames.com/products/pokemon-tcg-unova-heavy-hitters-premium-collection",
 "image": "https://cdn.shopify.com/s/files/1/0602/7021/5324/files/110265881-1.avif?v=1793062224",
 "lang": "EN",
@@ -22634,7 +22594,7 @@
 "key": "other|Unova Heavy Hitters Premium Collection",
 "skip": null,
 "first_seen": "2026-12-14T10:55+10:00",
-"changed": "2026-12-16T19:30+10:00"
+"changed": "2026-12-17T11:47+10:00"
 },
 {
 "store": "raptor",
@@ -23024,7 +22984,7 @@
 {
 "store": "raptor",
 "title": "Pokemon TCG: 30th Celebration Battle Deck - Umbreon",
-"price": 85.0,
+"price": 60.0,
 "available": true,
 "url": "https://raptorgames.com/products/preorder-pokemon-tcg-30th-celebration-battle-deck-umbreon",
 "image": "https://cdn.shopify.com/s/files/1/0602/7021/5324/files/Pokmon_TCG_-_30th_Celebration_Battle_Deck_-_Umbreon_ex_EN__58507.jpg?v=1787801612",
@@ -23039,12 +22999,12 @@
 "key": "other|pokemon tcg 30th celebration battle deck - umbreon",
 "skip": null,
 "first_seen": null,
-"changed": null
+"changed": "2026-12-17T11:47+10:00"
 },
 {
 "store": "raptor",
 "title": "Pokemon TCG: 30th Celebration Battle Deck - Espeon",
-"price": 85.0,
+"price": 60.0,
 "available": true,
 "url": "https://raptorgames.com/products/preorder-pokemon-tcg-30th-celebration-battle-deck",
 "image": "https://cdn.shopify.com/s/files/1/0602/7021/5324/files/Pokmon_TCG_-_30th_Celebration_Battle_Deck_-_Espeon_ex_EN__04309.webp?v=1787801552",
@@ -23059,7 +23019,7 @@
 "key": "other|pokemon tcg 30th celebration battle deck - espeon",
 "skip": null,
 "first_seen": null,
-"changed": null
+"changed": "2026-12-17T11:47+10:00"
 },
 {
 "store": "raptor",
@@ -24410,7 +24370,7 @@
 "store": "raptor",
 "title": "Pokemon TCG: Mega Evolution -  Ascended Heroes Booster Pack",
 "price": 16.0,
-"available": true,
+"available": false,
 "url": "https://raptorgames.com/products/me02-phantasmal-flames-pokemon-booster-pack-copy",
 "image": "https://cdn.shopify.com/s/files/1/0602/7021/5324/files/shopify_asset_8.webp?v=1771473512",
 "lang": "EN",
@@ -24424,7 +24384,7 @@
 "key": "pack|Ascended Heroes",
 "skip": null,
 "first_seen": null,
-"changed": "2026-12-16T19:30+10:00"
+"changed": "2026-12-17T11:47+10:00"
 },
 {
 "store": "raptor",
@@ -25935,7 +25895,7 @@
 "store": "raptor",
 "title": "SV Black Bolt | Pokemon Booster Pack",
 "price": 16.0,
-"available": true,
+"available": false,
 "url": "https://raptorgames.com/products/sv-black-bolt-pokemon-booster-pack",
 "image": "https://cdn.shopify.com/s/files/1/0602/7021/5324/files/original_333f481b-0249-45ee-acbb-fcf6b7a8dd13.jpg?v=1758847899",
 "lang": "EN",
@@ -25949,7 +25909,7 @@
 "key": "pack|Black Bolt",
 "skip": null,
 "first_seen": null,
-"changed": "2026-12-14T10:55+10:00"
+"changed": "2026-12-17T11:47+10:00"
 },
 {
 "store": "raptor",
@@ -31610,7 +31570,7 @@
 "store": "gatekeepers",
 "title": "Imakuni Nasty Plot Glossy Vending Series 3 Pokemon Japanese LP",
 "price": 85.0,
-"available": true,
+"available": false,
 "url": "https://gatekeeperstcg.com/products/imakuni-nasty-plot-glossy-vending-series-3-pokemon-japanese-lp-644266",
 "image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/53ba6eea975917dbf4d57d2e6c857781.jpg?v=1795679002",
 "lang": "JP",
@@ -31624,7 +31584,7 @@
 "key": "JP|other|imakuni nasty plot glossy vending series 3 pokemon japanese lp",
 "skip": null,
 "first_seen": "2026-11-27T05:01+10:00",
-"changed": "2026-11-27T05:01+10:00"
+"changed": "2026-12-17T11:47+10:00"
 },
 {
 "store": "gatekeepers",
@@ -32230,7 +32190,7 @@
 "store": "gatekeepers",
 "title": "Growlithe NO. 058 Common Neo Destiny Pokemon Japanese LP",
 "price": 5.0,
-"available": true,
+"available": false,
 "url": "https://gatekeeperstcg.com/products/growlithe-no-058-common-neo-destiny-pokemon-japanese-lp-011413",
 "image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/72f68f35ec573ef7292f4a9dd140429f.jpg?v=1795678945",
 "lang": "JP",
@@ -32244,7 +32204,7 @@
 "key": "JP|other|growlithe no. 058 common neo destiny pokemon japanese lp",
 "skip": null,
 "first_seen": "2026-11-27T05:01+10:00",
-"changed": "2026-11-27T05:01+10:00"
+"changed": "2026-12-17T11:47+10:00"
 },
 {
 "store": "gatekeepers",
