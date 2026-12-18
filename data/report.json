@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:52+10:00",
+ "updated": "2026-12-18T10:36+10:00",
  "stores": {
   "misty": {
    "ok": true,
@@ -33,7 +33,7 @@
   },
   "dorky": {
    "ok": false,
-   "error": "ConnectionError: HTTPSConnectionPool(host='www.dorkydesires.com.au', port=443): Max retries exceeded with url: /product-category/trading-card-games/pokemon/ (Caused by NameResolutionError(\"HTTPSConnection(host='www.dorkydesires.com.au', port=443): Failed to resolve 'www.dorkydesires.com.au' ([Errno -3] Temporary failure in name resolution)\"))",
+   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.dorkydesires.com.au/product-category/trading-card-games/pokemon/",
    "carried_over": 31
   },
   "jojos": {
