@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T10:36+10:00",
+ "updated": "2026-12-18T19:38+10:00",
  "stores": {
   "misty": {
    "ok": true,
@@ -8,8 +8,8 @@
   },
   "evo": {
    "ok": true,
-   "found": 74,
-   "kept": 53
+   "found": 75,
+   "kept": 54
   },
   "eden": {
    "ok": true,
@@ -38,8 +38,8 @@
   },
   "jojos": {
    "ok": true,
-   "found": 135,
-   "kept": 105
+   "found": 137,
+   "kept": 107
   },
   "gatekeepers": {
    "ok": true,
