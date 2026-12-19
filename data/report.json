@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:30+10:00",
+ "updated": "2026-12-19T19:15+10:00",
  "stores": {
   "misty": {
    "ok": true,
@@ -8,8 +8,8 @@
   },
   "evo": {
    "ok": true,
-   "found": 75,
-   "kept": 54
+   "found": 73,
+   "kept": 53
   },
   "eden": {
    "ok": true,

@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T10:30+10:00",
+"updated": "2026-12-19T19:15+10:00",
 "listings": [
 {
 "store": "misty",
@@ -19858,26 +19858,6 @@
 },
 {
 "store": "evo",
-"title": "Pokémon TCG: Rebel Clash Booster Pack",
-"price": 22.0,
-"available": true,
-"url": "https://www.evogames.com.au/product/pok-mon-tcg-rebel-clash-booster-pack/307",
-"image": "https://145776091.cdn6.editmysite.com/uploads/1/4/5/7/145776091/GFKEB6CODV3O5HO6YAE4AY5S.png",
-"lang": "EN",
-"auto_packs": null,
-"variant": null,
-"category": "pack",
-"set": "Rebel Clash",
-"year": 2020,
-"product": null,
-"packs": 1,
-"key": "pack|Rebel Clash",
-"skip": null,
-"first_seen": null,
-"changed": null
-},
-{
-"store": "evo",
 "title": "Pokemon TCG | Chaos Rising Booster Pack",
 "price": 11.0,
 "available": true,
@@ -23250,7 +23230,7 @@
 "store": "raptor",
 "title": "Pokemon TCG: Mega Evolution Delta Reign Booster Bundle",
 "price": 80.0,
-"available": true,
+"available": false,
 "url": "https://raptorgames.com/products/pokemon-tcg-mega-evolution-delta-reign-booster-bundle",
 "image": "https://cdn.shopify.com/s/files/1/0602/7021/5324/files/pokemon_tcg_mega_evolution_delta_reign_booster_bundle_ef9b6.webp?v=1789611001",
 "lang": "EN",
@@ -23264,7 +23244,7 @@
 "key": "bundle|Delta Reign",
 "skip": null,
 "first_seen": null,
-"changed": "2026-12-04T07:00+10:00"
+"changed": "2026-12-19T19:15+10:00"
 },
 {
 "store": "raptor",
