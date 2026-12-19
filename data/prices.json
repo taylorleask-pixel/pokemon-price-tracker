@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T19:38+10:00",
+"updated": "2026-12-19T10:30+10:00",
 "listings": [
 {
 "store": "misty",
@@ -764,7 +764,7 @@
 {
 "store": "misty",
 "title": "Lost Origin Booster Box Case",
-"price": 7542.36,
+"price": 7444.42,
 "available": true,
 "url": "https://mistyscollectables.com.au/sealed/product/lost-origin-booster-box-case",
 "image": "https://images.scrydex.com/pokemon/swsh11-s8/large",
@@ -779,7 +779,7 @@
 "key": "case|Lost Origin",
 "skip": null,
 "first_seen": null,
-"changed": "2026-12-18T10:36+10:00"
+"changed": "2026-12-19T10:30+10:00"
 },
 {
 "store": "misty",
@@ -7634,26 +7634,6 @@
 {
 "store": "misty",
 "title": "Fusion Strike Build & Battle Stadium",
-"price": 474.74,
-"available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/fusion-strike-build-battle-stadium-swsh8-s8",
-"image": "https://images.scrydex.com/pokemon/swsh8-s8/large",
-"lang": "EN",
-"auto_packs": null,
-"variant": null,
-"category": "other",
-"set": "Fusion Strike",
-"year": 2021,
-"product": "Fusion Strike Build & Battle Stadium",
-"packs": 12,
-"key": "other|Fusion Strike Build & Battle Stadium",
-"skip": null,
-"first_seen": null,
-"changed": null
-},
-{
-"store": "misty",
-"title": "Fusion Strike Build & Battle Stadium",
 "price": 449.0,
 "available": false,
 "url": "https://mistyscollectables.com.au/sealed/product/fusion-strike-build-battle-stadium",
@@ -7670,6 +7650,26 @@
 "skip": null,
 "first_seen": null,
 "changed": "2026-11-19T21:41+10:00"
+},
+{
+"store": "misty",
+"title": "Fusion Strike Build & Battle Stadium",
+"price": 474.74,
+"available": false,
+"url": "https://mistyscollectables.com.au/sealed/product/fusion-strike-build-battle-stadium-swsh8-s8",
+"image": "https://images.scrydex.com/pokemon/swsh8-s8/large",
+"lang": "EN",
+"auto_packs": null,
+"variant": null,
+"category": "other",
+"set": "Fusion Strike",
+"year": 2021,
+"product": "Fusion Strike Build & Battle Stadium",
+"packs": 12,
+"key": "other|Fusion Strike Build & Battle Stadium",
+"skip": null,
+"first_seen": null,
+"changed": null
 },
 {
 "store": "misty",
@@ -12909,10 +12909,10 @@
 {
 "store": "misty",
 "title": "Phantom Forces Booster Box",
-"price": null,
+"price": 22000.0,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/phantom-forces-booster-box-xy4-s3",
-"image": "https://images.scrydex.com/pokemon/xy4-s3/large",
+"url": "https://mistyscollectables.com.au/sealed/product/phantom-forces-booster-box",
+"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmu1tukuhi02aeb5bogd2saa4/art-3a403ca5.png",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -12929,10 +12929,10 @@
 {
 "store": "misty",
 "title": "Phantom Forces Booster Box",
-"price": 22000.0,
+"price": null,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/phantom-forces-booster-box",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmu1tukuhi02aeb5bogd2saa4/art-3a403ca5.png",
+"url": "https://mistyscollectables.com.au/sealed/product/phantom-forces-booster-box-xy4-s3",
+"image": "https://images.scrydex.com/pokemon/xy4-s3/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -23025,7 +23025,7 @@
 "store": "raptor",
 "title": "Pokemon TCG: Unova Heavy Hitters Premium Collection",
 "price": 150.0,
-"available": true,
+"available": false,
 "url": "https://raptorgames.com/products/pokemon-tcg-unova-heavy-hitters-premium-collection",
 "image": "https://cdn.shopify.com/s/files/1/0602/7021/5324/files/110265881-1.avif?v=1793062224",
 "lang": "EN",
@@ -23039,7 +23039,7 @@
 "key": "other|Unova Heavy Hitters Premium Collection",
 "skip": null,
 "first_seen": "2026-12-14T10:55+10:00",
-"changed": "2026-12-17T11:47+10:00"
+"changed": "2026-12-19T10:30+10:00"
 },
 {
 "store": "raptor",
