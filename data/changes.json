@@ -1,6 +1,18 @@
 {
-"updated": "2026-12-20T01:02+10:00",
+"updated": "2026-12-20T09:53+10:00",
 "events": [
+{
+"time": "2026-12-20T09:53+10:00",
+"store": "misty",
+"key": "case|Lost Origin",
+"title": "Lost Origin Booster Box Case",
+"url": "https://mistyscollectables.com.au/sealed/product/lost-origin-booster-box-case",
+"category": "case",
+"lang": "EN",
+"type": "price-down",
+"old": 7444.42,
+"new": 7399.77
+},
 {
 "time": "2026-12-19T19:15+10:00",
 "store": "raptor",
