@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T19:15+10:00",
+"updated": "2026-12-20T01:02+10:00",
 "listings": [
 {
 "store": "misty",
@@ -12909,10 +12909,10 @@
 {
 "store": "misty",
 "title": "Phantom Forces Booster Box",
-"price": 22000.0,
+"price": null,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/phantom-forces-booster-box",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmu1tukuhi02aeb5bogd2saa4/art-3a403ca5.png",
+"url": "https://mistyscollectables.com.au/sealed/product/phantom-forces-booster-box-xy4-s3",
+"image": "https://images.scrydex.com/pokemon/xy4-s3/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -12929,10 +12929,10 @@
 {
 "store": "misty",
 "title": "Phantom Forces Booster Box",
-"price": null,
+"price": 22000.0,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/phantom-forces-booster-box-xy4-s3",
-"image": "https://images.scrydex.com/pokemon/xy4-s3/large",
+"url": "https://mistyscollectables.com.au/sealed/product/phantom-forces-booster-box",
+"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmu1tukuhi02aeb5bogd2saa4/art-3a403ca5.png",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -31753,6 +31753,26 @@
 },
 {
 "store": "gatekeepers",
+"title": "Pokemon: Paldea Evolved Sleeved Booster Pack",
+"price": 25.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/pokemon-paldea-evolved-sleeved-booster-pack",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/images_2.jpg?v=1793263441",
+"lang": "EN",
+"auto_packs": null,
+"variant": null,
+"category": "blister-single",
+"set": "Paldea Evolved",
+"year": 2023,
+"product": null,
+"packs": 1,
+"key": "blister-single|Paldea Evolved",
+"skip": null,
+"first_seen": null,
+"changed": null
+},
+{
+"store": "gatekeepers",
 "title": "Pokemon: Mega Dream Booster Box",
 "price": 170.0,
 "available": true,
@@ -31850,26 +31870,6 @@
 "skip": null,
 "first_seen": "2026-11-27T05:01+10:00",
 "changed": "2026-12-17T11:47+10:00"
-},
-{
-"store": "gatekeepers",
-"title": "Pokemon: Paldea Evolved Sleeved Booster Pack",
-"price": 25.0,
-"available": true,
-"url": "https://gatekeeperstcg.com/products/pokemon-paldea-evolved-sleeved-booster-pack",
-"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/images_2.jpg?v=1793263441",
-"lang": "EN",
-"auto_packs": null,
-"variant": null,
-"category": "blister-single",
-"set": "Paldea Evolved",
-"year": 2023,
-"product": null,
-"packs": 1,
-"key": "blister-single|Paldea Evolved",
-"skip": null,
-"first_seen": null,
-"changed": null
 },
 {
 "store": "gatekeepers",
