@@ -1,6 +1,94 @@
 {
-"updated": "2026-12-20T09:53+10:00",
+"updated": "2026-12-20T19:24+10:00",
 "events": [
+{
+"time": "2026-12-20T19:24+10:00",
+"store": "misty",
+"key": "box|Forbidden Light",
+"title": "Forbidden Light Booster Box",
+"url": "https://mistyscollectables.com.au/sealed/product/forbidden-light-booster-box",
+"category": "box",
+"lang": "EN",
+"type": "sold-out",
+"old": 2861.81
+},
+{
+"time": "2026-12-20T19:24+10:00",
+"store": "raptor",
+"key": "other|Mega Forces Tin",
+"title": "Pokemon TCG: Mega Forces Tin",
+"url": "https://raptorgames.com/products/pokemon-tcg-mega-forces-tin",
+"category": "other",
+"lang": "EN",
+"type": "sold-out",
+"old": 50.0
+},
+{
+"time": "2026-12-20T19:24+10:00",
+"store": "raptor",
+"key": "etb|Delta Reign",
+"title": "Pokemon TCG: Mega Evolution Delta Reign Elite Trainer Box",
+"url": "https://raptorgames.com/products/pokemon-tcg-mega-evolution-delta-reign-elite-trainer-box",
+"category": "etb",
+"lang": "EN",
+"type": "sold-out",
+"old": 160.0
+},
+{
+"time": "2026-12-20T19:24+10:00",
+"store": "raptor",
+"key": "other|pokemon tcg 30th celebration mini tin",
+"title": "Pokemon TCG: 30th Celebration Mini Tin",
+"url": "https://raptorgames.com/products/preorder-pokemon-tcg-30th-celebration-mini-tin",
+"category": "other",
+"lang": "EN",
+"type": "sold-out",
+"old": 60.0
+},
+{
+"time": "2026-12-20T19:24+10:00",
+"store": "raptor",
+"key": "other|pokemon tcg 2025 world championships deck - riley mckay flutter devo gardevoir",
+"title": "Pokemon TCG: 2025 World Championships Deck - Riley McKay (Flutter Devo Gardevoir)",
+"url": "https://raptorgames.com/products/pokemon-tcg-2025-world-championships-deck-riley-mckay-flutter-devo-gardevoir",
+"category": "other",
+"lang": "EN",
+"type": "sold-out",
+"old": 40.0
+},
+{
+"time": "2026-12-20T19:24+10:00",
+"store": "evo",
+"key": "other|30th Celebration Tech Sticker Collection",
+"title": "POKEMON TCG: 30th Celebration Tech Sticker Collection - Assorted",
+"url": "https://www.evogames.com.au/product/pokemon-tcg-30th-celebration-tech-sticker-collection-assorted/3QBLV2EFUSRC55VNW63PNRTZ",
+"category": "other",
+"lang": "EN",
+"type": "removed",
+"old": 85.0
+},
+{
+"time": "2026-12-20T19:24+10:00",
+"store": "evo",
+"key": "other|30th Celebration ex Box",
+"title": "POKEMON TCG: 30th Celebration Sylveon ex Box / Greninja ex Box",
+"url": "https://www.evogames.com.au/product/pokemon-tcg-30th-celebration-sylveon-ex-box-greninja-ex-box/B4MYGL4ZKIJMG3PTIW4FCBTA",
+"category": "other",
+"lang": "EN",
+"type": "removed",
+"old": 100.0
+},
+{
+"time": "2026-12-20T19:24+10:00",
+"store": "evo",
+"key": "KOR|box|30th Celebration",
+"title": "Pokémon | Korean 30th Celebration Booster Box",
+"url": "https://www.evogames.com.au/product/pok-mon-korean-30th-celebration-booster-box/CDII3CJDBTNOD5ZQN2ESE25W",
+"category": "box",
+"lang": "KOR",
+"type": "removed",
+"old": 290.0
+},
 {
 "time": "2026-12-20T09:53+10:00",
 "store": "misty",
@@ -4793,169 +4881,6 @@
 "lang": "EN",
 "type": "sold-out",
 "old": 60.0
-},
-{
-"time": "2026-11-20T12:20+10:00",
-"store": "misty",
-"key": "box|Chilling Reign",
-"title": "Chilling Reign Booster Box",
-"url": "https://mistyscollectables.com.au/sealed/product/chilling-reign-booster-box",
-"category": "box",
-"lang": "EN",
-"type": "price-down",
-"old": 757.87,
-"new": 753.64
-},
-{
-"time": "2026-11-20T12:20+10:00",
-"store": "misty",
-"key": "box|Rebel Clash",
-"title": "Rebel Clash Booster Box",
-"url": "https://mistyscollectables.com.au/sealed/product/rebel-clash-booster-box",
-"category": "box",
-"lang": "EN",
-"type": "price-up",
-"old": 798.38,
-"new": 799.88
-},
-{
-"time": "2026-11-20T12:20+10:00",
-"store": "misty",
-"key": "box|Temporal Forces",
-"title": "Temporal Forces Booster Box",
-"url": "https://mistyscollectables.com.au/sealed/product/temporal-forces-booster-box",
-"category": "box",
-"lang": "EN",
-"type": "price-down",
-"old": 535.8,
-"new": 532.76
-},
-{
-"time": "2026-11-20T12:20+10:00",
-"store": "sidequest",
-"key": "etb|Fusion Strike",
-"title": "Fusion Strike Elite Trainer Box & 6 Bonus Cards (Sam's Club) [Miscellaneous Cards & Products]",
-"url": "https://sidequestcards.com.au/products/fusion-strike-elite-trainer-box-6-bonus-cards-sams-club-miscellaneous-cards-products",
-"category": "etb",
-"lang": "EN",
-"type": "price-up",
-"old": 858.2,
-"new": 863.8
-},
-{
-"time": "2026-11-20T12:20+10:00",
-"store": "everson",
-"key": "box|Mega Evolution",
-"title": "Pokémon TCG: Mega Evolution - Flowing Fists Booster Box",
-"url": "https://eetcg.com.au/products/pokemon-tcg-mega-evolution-flowing-fists-booster",
-"category": "box",
-"lang": "EN",
-"type": "new",
-"new": 320.0,
-"available": true
-},
-{
-"time": "2026-11-20T12:20+10:00",
-"store": "everson",
-"key": "etb|Mega Evolution",
-"title": "Pokémon TCG: Mega Evolution - Flowing Fists Elite Trainer Box",
-"url": "https://eetcg.com.au/products/pokemon-tcg-mega-evolution-flowing-fists-elite-trainer-box",
-"category": "etb",
-"lang": "EN",
-"type": "new",
-"new": 120.0,
-"available": false
-},
-{
-"time": "2026-11-20T12:20+10:00",
-"store": "jojos",
-"key": "etb|Mega Evolution",
-"title": "Pokémon TCG: Mega Evolution - Flowing Fists Elite Trainer Box",
-"url": "https://www.jojoshobbyhouse.com.au/product/pok-mon-tcg-mega-evolution-flowing-fists-elite-trainer-box/EVPNJ5Y2HQ4V2IEYRUNNFEWE",
-"category": "etb",
-"lang": "EN",
-"type": "new",
-"new": 120.0,
-"available": false
-},
-{
-"time": "2026-11-20T12:20+10:00",
-"store": "jojos",
-"key": "blister-multi|pokemon tcg mega evolution - flowing fists three booster blister",
-"title": "Pokémon TCG: Mega Evolution - Flowing Fists Three Booster Blister",
-"url": "https://www.jojoshobbyhouse.com.au/product/pok-mon-tcg-mega-evolution-flowing-fists-three-booster-blister/FPRQL2B4XGV5W4RUQVCT4DWO",
-"category": "blister-multi",
-"lang": "EN",
-"type": "new",
-"new": 30.0,
-"available": false
-},
-{
-"time": "2026-11-20T12:20+10:00",
-"store": "jojos",
-"key": "bundle|Mega Evolution",
-"title": "Pokémon TCG: Mega Evolution - Flowing Fists Booster Bundle",
-"url": "https://www.jojoshobbyhouse.com.au/product/pok-mon-tcg-mega-evolution-flowing-fists-booster-bundle/RVZFQB5QGE34LDTWRQFB2Z4W",
-"category": "bundle",
-"lang": "EN",
-"type": "new",
-"new": 60.0,
-"available": false
-},
-{
-"time": "2026-11-20T12:20+10:00",
-"store": "misty",
-"key": "box|Crimson Invasion",
-"title": "Crimson Invasion Booster Box",
-"url": "https://mistyscollectables.com.au/sealed/product/crimson-invasion-booster-box",
-"category": "box",
-"lang": "EN",
-"type": "removed",
-"old": 1199.0
-},
-{
-"time": "2026-11-20T12:20+10:00",
-"store": "misty",
-"key": "pack|Crimson Invasion",
-"title": "Crimson Invasion Booster Pack",
-"url": "https://mistyscollectables.com.au/sealed/product/crimson-invasion-booster-pack",
-"category": "pack",
-"lang": "EN",
-"type": "removed",
-"old": 30.54
-},
-{
-"time": "2026-11-20T12:20+10:00",
-"store": "misty",
-"key": "etb|Crimson Invasion",
-"title": "Crimson Invasion Elite Trainer Box",
-"url": "https://mistyscollectables.com.au/sealed/product/crimson-invasion-elite-trainer-box",
-"category": "etb",
-"lang": "EN",
-"type": "removed",
-"old": 367.89
-},
-{
-"time": "2026-11-20T12:20+10:00",
-"store": "misty",
-"key": "other|crimson invasion sleeved booster pack art bundle set of 4",
-"title": "Crimson Invasion Sleeved Booster Pack Art Bundle (Set of 4)",
-"url": "https://mistyscollectables.com.au/sealed/product/crimson-invasion-sleeved-booster-pack-art-bundle-set-of-4",
-"category": "other",
-"lang": "EN",
-"type": "removed",
-"old": 149.95
-},
-{
-"time": "2026-11-20T12:20+10:00",
-"store": "misty",
-"key": "blister-single|Unified Minds",
-"title": "Unified Minds Single Pack Blister - Sudowoodo",
-"url": "https://mistyscollectables.com.au/sealed/product/unified-minds-single-pack-blister-sudowoodo",
-"category": "blister-single",
-"lang": "EN",
-"type": "removed",
-"old": 159.0
 }
 ]
 }
