@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T09:36+10:00",
+"updated": "2026-12-20T18:46+10:00",
 "listings": [
 {
 "store": "evo-flinders",
@@ -25,7 +25,7 @@
 "title": "Gengar 38/111 (SM - Crimson Invasion) - Holofoil",
 "condition": "NM",
 "price": 55.0,
-"available": true,
+"available": false,
 "url": "https://www.evogamescards.com.au/products/gengar-38-111-sm-crimson-invasion-holofoil?variant=50806301687970"
 },
 {
@@ -63,15 +63,6 @@
 "price": 71.0,
 "available": true,
 "url": "https://www.evogamesorion.com.au/products/gengar-35-83-generations-holofoil?variant=68883766280413"
-},
-{
-"store": "evo-orion",
-"card": 87,
-"title": "Gengar ex 154/128 (ME: 30th Celebration) - Holofoil",
-"condition": "NM",
-"price": 83.5,
-"available": true,
-"url": "https://www.evogamesorion.com.au/products/gengar-ex-154-128-me-30th-celebration-holofoil?variant=50213053464797"
 },
 {
 "store": "evo-orion",
@@ -180,6 +171,15 @@
 "price": 80.5,
 "available": false,
 "url": "https://www.evogamesorion.com.au/products/gengar-prime-94-102-me-30th-celebration-classic-collection-holofoil?variant=67960284020957"
+},
+{
+"store": "evo-orion",
+"card": 87,
+"title": "Gengar ex 154/128 (ME: 30th Celebration) - Holofoil",
+"condition": "NM",
+"price": 83.5,
+"available": false,
+"url": "https://www.evogamesorion.com.au/products/gengar-ex-154-128-me-30th-celebration-holofoil?variant=50213053464797"
 },
 {
 "store": "evo-orion",
@@ -363,21 +363,21 @@
 },
 {
 "store": "mint",
-"card": 112,
-"title": "Gengar 050/088 (ME03: Perfect Order) - Holofoil",
-"condition": "NM",
-"price": 1.0,
-"available": true,
-"url": "https://mintcollectables.com.au/products/gengar-050-088-me03-perfect-order-holofoil?variant=57613383434404"
-},
-{
-"store": "mint",
 "card": 2,
 "title": "Gengar 05/62 (Fossil) - 1st Edition Holofoil",
 "condition": "LP",
 "price": 1100.0,
 "available": true,
 "url": "https://mintcollectables.com.au/products/gengar-05-62-fossil-1st-edition-holofoil?variant=57647367946404"
+},
+{
+"store": "mint",
+"card": 112,
+"title": "Gengar 050/088 (ME03: Perfect Order) - Holofoil",
+"condition": "NM",
+"price": 1.0,
+"available": true,
+"url": "https://mintcollectables.com.au/products/gengar-050-088-me03-perfect-order-holofoil?variant=57613383434404"
 },
 {
 "store": "mint",
@@ -444,15 +444,6 @@
 },
 {
 "store": "mint",
-"card": 114,
-"title": "Gengar ex 090/128 (ME: 30th Celebration) - Holofoil",
-"condition": "NM",
-"price": 3.0,
-"available": false,
-"url": "https://mintcollectables.com.au/products/gengar-ex-090-128-me-30th-celebration-holofoil?variant=57633525268644"
-},
-{
-"store": "mint",
 "card": 69,
 "title": "Gengar 066/196 (SWSH11: Lost Origin) - Holofoil",
 "condition": "NM",
@@ -471,15 +462,6 @@
 },
 {
 "store": "mint",
-"card": 60,
-"title": "Gengar 085/202 (SWSH01: Sword & Shield Base Set) - Holofoil",
-"condition": "NM",
-"price": 20.0,
-"available": false,
-"url": "https://mintcollectables.com.au/products/gengar-085-202-swsh01-sword-shield-base-set-holofoil?variant=51404997722276"
-},
-{
-"store": "mint",
 "card": 47,
 "title": "Gengar 35/83 (Generations) - Holofoil",
 "condition": "NM",
@@ -489,30 +471,12 @@
 },
 {
 "store": "mint",
-"card": 110,
-"title": "Mega Gengar ex 056/094 (ME02: Phantasmal Flames) - Holofoil",
+"card": 60,
+"title": "Gengar 085/202 (SWSH01: Sword & Shield Base Set) - Holofoil",
 "condition": "NM",
-"price": 5.0,
+"price": 20.0,
 "available": false,
-"url": "https://mintcollectables.com.au/products/mega-gengar-ex-056-094-me02-phantasmal-flames-holofoil?variant=57606519259300"
-},
-{
-"store": "mint",
-"card": 72,
-"title": "Gengar 066/196 (Trick or Trade BOOster Bundle 2023) - Holofoil",
-"condition": "NM",
-"price": 2.0,
-"available": false,
-"url": "https://mintcollectables.com.au/products/gengar-066-196-trick-or-trade-booster-bundle-2023-holofoil?variant=51444209385636"
-},
-{
-"store": "mint",
-"card": 105,
-"title": "Gengar VMAX 157/264 (SWSH08: Fusion Strike) - Holofoil",
-"condition": "NM",
-"price": 70.0,
-"available": false,
-"url": "https://mintcollectables.com.au/products/gengar-vmax-157-264-swsh08-fusion-strike-holofoil-1?variant=53846312124580"
+"url": "https://mintcollectables.com.au/products/gengar-085-202-swsh01-sword-shield-base-set-holofoil?variant=51404997722276"
 },
 {
 "store": "mint",
@@ -525,6 +489,33 @@
 },
 {
 "store": "mint",
+"card": 114,
+"title": "Gengar ex 090/128 (ME: 30th Celebration) - Holofoil",
+"condition": "NM",
+"price": 3.0,
+"available": false,
+"url": "https://mintcollectables.com.au/products/gengar-ex-090-128-me-30th-celebration-holofoil?variant=57633525268644"
+},
+{
+"store": "mint",
+"card": 72,
+"title": "Gengar 066/196 (Trick or Trade BOOster Bundle 2023) - Holofoil",
+"condition": "NM",
+"price": 2.0,
+"available": false,
+"url": "https://mintcollectables.com.au/products/gengar-066-196-trick-or-trade-booster-bundle-2023-holofoil?variant=51444209385636"
+},
+{
+"store": "mint",
+"card": 80,
+"title": "Mega Gengar ex 269/217 (ME: Ascended Heroes) - Holofoil",
+"condition": "NM",
+"price": 105.0,
+"available": false,
+"url": "https://mintcollectables.com.au/products/mega-gengar-ex-269-217-me-ascended-heroes-holofoil?variant=51399103316132"
+},
+{
+"store": "mint",
 "card": 3,
 "title": "Gengar 20/62 (Fossil) - Unlimited",
 "condition": "NM",
@@ -534,12 +525,12 @@
 },
 {
 "store": "mint",
-"card": 44,
-"title": "Gengar 60/162 (XY - BREAKthrough) - Holofoil",
+"card": 31,
+"title": "Gengar GL 40/111 (Rising Rivals) - Reverse Holofoil",
 "condition": "NM",
-"price": 65.0,
+"price": 141.0,
 "available": false,
-"url": "https://mintcollectables.com.au/products/gengar-60-162-xy-breakthrough-holofoil?variant=51402602512548"
+"url": "https://mintcollectables.com.au/products/gengar-gl-40-111-rising-rivals-reverse-holofoil?variant=57606360858788"
 },
 {
 "store": "mint",
@@ -561,21 +552,21 @@
 },
 {
 "store": "mint",
-"card": 103,
-"title": "Gengar 2021 Copyright Date 057/198 (Trick or Trade BOOster Bundle) - Holofoil",
-"condition": "NM",
-"price": 7.0,
-"available": false,
-"url": "https://mintcollectables.com.au/products/gengar-2021-copyright-date-057-198-trick-or-trade-booster-bundle-holofoil-1?variant=57606360793252"
-},
-{
-"store": "mint",
 "card": 78,
 "title": "Mega Gengar ex 073 (ME: Mega Evolution Promo) - Holofoil",
 "condition": "NM",
 "price": 15.0,
 "available": false,
 "url": "https://mintcollectables.com.au/products/mega-gengar-ex-073-me-mega-evolution-promo-holofoil-1?variant=57606519619748"
+},
+{
+"store": "mint",
+"card": 27,
+"title": "Gengar 18/100 (Stormfront)",
+"condition": "NM",
+"price": 114.5,
+"available": false,
+"url": "https://mintcollectables.com.au/products/gengar-18-100-stormfront?variant=57606360891556"
 },
 {
 "store": "mint",
@@ -588,15 +579,6 @@
 },
 {
 "store": "mint",
-"card": 39,
-"title": "Gengar EX 34/119 (XY - Phantom Forces) - Holofoil",
-"condition": "NM",
-"price": 110.0,
-"available": false,
-"url": "https://mintcollectables.com.au/products/gengar-ex-34-119-xy-phantom-forces-holofoil?variant=51405656785060"
-},
-{
-"store": "mint",
 "card": 3,
 "title": "Gengar 20/62 (Fossil) - Unlimited HP",
 "condition": "HP",
@@ -606,12 +588,12 @@
 },
 {
 "store": "mint",
-"card": 80,
-"title": "Mega Gengar ex 269/217 (ME: Ascended Heroes) - Holofoil",
+"card": 39,
+"title": "Gengar EX 34/119 (XY - Phantom Forces) - Holofoil",
 "condition": "NM",
-"price": 105.0,
+"price": 110.0,
 "available": false,
-"url": "https://mintcollectables.com.au/products/mega-gengar-ex-269-217-me-ascended-heroes-holofoil?variant=51399103316132"
+"url": "https://mintcollectables.com.au/products/gengar-ex-34-119-xy-phantom-forces-holofoil?variant=51405656785060"
 },
 {
 "store": "mint",
@@ -675,15 +657,6 @@
 "price": 482.0,
 "available": false,
 "url": "https://mintcollectables.com.au/products/m-gengar-ex-xy166-xy-promos-holofoil?variant=53852545384612"
-},
-{
-"store": "mint",
-"card": 27,
-"title": "Gengar 18/100 (Stormfront)",
-"condition": "NM",
-"price": 114.5,
-"available": false,
-"url": "https://mintcollectables.com.au/products/gengar-18-100-stormfront?variant=57606360891556"
 },
 {
 "store": "mint",
@@ -885,30 +858,21 @@
 },
 {
 "store": "mint",
-"card": 27,
-"title": "Gengar 18/100 (Stormfront) LP",
-"condition": "LP",
-"price": 75.0,
-"available": false,
-"url": "https://mintcollectables.com.au/products/gengar-18-100-stormfront-lp?variant=57606458572964"
-},
-{
-"store": "mint",
-"card": 18,
-"title": "Gengar 010/144 (Skyridge)",
-"condition": "LP",
-"price": 775.0,
-"available": false,
-"url": "https://mintcollectables.com.au/products/gengar-010-144-skyridge?variant=57627621556388"
-},
-{
-"store": "mint",
 "card": 64,
 "title": "Gengar 057/198 (SWSH06: Chilling Reign) - Reverse Holofoil",
 "condition": "NM",
 "price": 20.0,
 "available": false,
 "url": "https://mintcollectables.com.au/products/gengar-057-198-swsh06-chilling-reign-reverse-holofoil?variant=57606519554212"
+},
+{
+"store": "mint",
+"card": 105,
+"title": "Gengar VMAX 157/264 (SWSH08: Fusion Strike) - Holofoil LP",
+"condition": "LP",
+"price": 60.0,
+"available": false,
+"url": "https://mintcollectables.com.au/products/gengar-vmax-157-264-swsh08-fusion-strike-holofoil-lp?variant=57606376816804"
 },
 {
 "store": "mint",
@@ -921,30 +885,12 @@
 },
 {
 "store": "mint",
-"card": 40,
-"title": "M Gengar EX 35/119 (XY - Phantom Forces) - Holofoil LP",
-"condition": "LP",
-"price": 180.0,
-"available": false,
-"url": "https://mintcollectables.com.au/products/m-gengar-ex-35-119-xy-phantom-forces-holofoil-lp?variant=53848468979876"
-},
-{
-"store": "mint",
 "card": 42,
 "title": "M Gengar EX 121/119 (XY - Phantom Forces) - Holofoil",
 "condition": "NM",
 "price": 850.0,
 "available": false,
 "url": "https://mintcollectables.com.au/products/m-gengar-ex-121-119-xy-phantom-forces-holofoil?variant=51429047402660"
-},
-{
-"store": "mint",
-"card": 104,
-"title": "Gengar V 156/264 (SWSH08: Fusion Strike) - Holofoil",
-"condition": "NM",
-"price": 25.0,
-"available": false,
-"url": "https://mintcollectables.com.au/products/gengar-v-156-264-swsh08-fusion-strike-holofoil-1?variant=57615501263012"
 },
 {
 "store": "mint",
@@ -966,12 +912,12 @@
 },
 {
 "store": "mint",
-"card": 105,
-"title": "Gengar VMAX 157/264 (SWSH08: Fusion Strike) - Holofoil LP",
+"card": 18,
+"title": "Gengar 010/144 (Skyridge)",
 "condition": "LP",
-"price": 60.0,
+"price": 775.0,
 "available": false,
-"url": "https://mintcollectables.com.au/products/gengar-vmax-157-264-swsh08-fusion-strike-holofoil-lp?variant=57606376816804"
+"url": "https://mintcollectables.com.au/products/gengar-010-144-skyridge?variant=57627621556388"
 },
 {
 "store": "mint",
@@ -984,15 +930,6 @@
 },
 {
 "store": "mint",
-"card": 42,
-"title": "M Gengar EX 121/119 (XY - Phantom Forces) - Holofoil MP",
-"condition": "MP",
-"price": 250.0,
-"available": false,
-"url": "https://mintcollectables.com.au/products/m-gengar-ex-121-119-xy-phantom-forces-holofoil-mp?variant=51429050122404"
-},
-{
-"store": "mint",
 "card": 39,
 "title": "Gengar EX 34/119 (XY - Phantom Forces) - Holofoil LP",
 "condition": "LP",
@@ -1002,12 +939,12 @@
 },
 {
 "store": "mint",
-"card": 31,
-"title": "Gengar GL 40/111 (Rising Rivals) - Reverse Holofoil",
-"condition": "NM",
-"price": 141.0,
+"card": 42,
+"title": "M Gengar EX 121/119 (XY - Phantom Forces) - Holofoil MP",
+"condition": "MP",
+"price": 250.0,
 "available": false,
-"url": "https://mintcollectables.com.au/products/gengar-gl-40-111-rising-rivals-reverse-holofoil?variant=57606360858788"
+"url": "https://mintcollectables.com.au/products/m-gengar-ex-121-119-xy-phantom-forces-holofoil-mp?variant=51429050122404"
 },
 {
 "store": "mint",
@@ -1020,24 +957,6 @@
 },
 {
 "store": "mint",
-"card": 105,
-"title": "Gengar VMAX 157/264 (SWSH08: Fusion Strike) - Holofoil",
-"condition": "NM",
-"price": 80.0,
-"available": false,
-"url": "https://mintcollectables.com.au/products/gengar-vmax-157-264-swsh08-fusion-strike-holofoil?variant=51402602610852"
-},
-{
-"store": "mint",
-"card": 30,
-"title": "Gengar GL 40/111 (Rising Rivals)",
-"condition": "NM",
-"price": 65.0,
-"available": false,
-"url": "https://mintcollectables.com.au/products/gengar-gl-40-111-rising-rivals?variant=57606361186468"
-},
-{
-"store": "mint",
 "card": 50,
 "title": "Gengar 38/111 (SM - Crimson Invasion) - Holofoil",
 "condition": "NM",
@@ -1047,12 +966,12 @@
 },
 {
 "store": "mint",
-"card": 34,
-"title": "Gengar 17/99 (Arceus) *HP*",
-"condition": "HP",
-"price": 40.0,
+"card": 30,
+"title": "Gengar GL 40/111 (Rising Rivals)",
+"condition": "NM",
+"price": 65.0,
 "available": false,
-"url": "https://mintcollectables.com.au/products/gengar-17-99-arceus-hp?variant=51419113193636"
+"url": "https://mintcollectables.com.au/products/gengar-gl-40-111-rising-rivals?variant=57606361186468"
 },
 {
 "store": "mint",
@@ -1074,6 +993,24 @@
 },
 {
 "store": "mint",
+"card": 105,
+"title": "Gengar VMAX 157/264 (SWSH08: Fusion Strike) - Holofoil",
+"condition": "NM",
+"price": 80.0,
+"available": false,
+"url": "https://mintcollectables.com.au/products/gengar-vmax-157-264-swsh08-fusion-strike-holofoil?variant=51402602610852"
+},
+{
+"store": "mint",
+"card": 22,
+"title": "Gengar 5/92 (EX Legend Maker) - Holofoil",
+"condition": "NM",
+"price": 371.0,
+"available": false,
+"url": "https://mintcollectables.com.au/products/gengar-5-92-legend-maker-holofoil-1?variant=57606519488676"
+},
+{
+"store": "mint",
 "card": 44,
 "title": "Gengar 60/162 (XY - BREAKthrough) - Holofoil HP",
 "condition": "HP",
@@ -1092,12 +1029,12 @@
 },
 {
 "store": "mint",
-"card": 22,
-"title": "Gengar 5/92 (EX Legend Maker) - Holofoil",
-"condition": "NM",
-"price": 371.0,
+"card": 34,
+"title": "Gengar 17/99 (Arceus) *HP*",
+"condition": "HP",
+"price": 40.0,
 "available": false,
-"url": "https://mintcollectables.com.au/products/gengar-5-92-legend-maker-holofoil-1?variant=57606519488676"
+"url": "https://mintcollectables.com.au/products/gengar-17-99-arceus-hp?variant=51419113193636"
 },
 {
 "store": "mint",
@@ -2162,24 +2099,6 @@
 },
 {
 "store": "raptor",
-"card": 80,
-"title": "Mega Gengar ex 269/217 Mega Attack Rare Ascended Heroes Holo NM/M",
-"condition": "",
-"price": 60.0,
-"available": false,
-"url": "https://raptorgames.com/products/mega-gengar-ex-269217-mega-attack-rare-ascended-heroes-holo-nmm-758030?variant=48876987056284"
-},
-{
-"store": "raptor",
-"card": 55,
-"title": "Gengar & Mimikyu GX 186/181 Rainbow Rare Team Up NM/M",
-"condition": "",
-"price": 925.0,
-"available": true,
-"url": "https://raptorgames.com/products/gengar-mimikyu-gx-186181-rainbow-rare-team-up-nmm-714959?variant=48524696027292"
-},
-{
-"store": "raptor",
 "card": 113,
 "title": "Gengar (Cosmos Holo) (EB Games Exclusive) 050/088 Miscellaneous Cards & Products NM/M",
 "condition": "",
@@ -2225,12 +2144,12 @@
 },
 {
 "store": "raptor",
-"card": 34,
-"title": "Gengar 17/99 Rare Arceus LP",
+"card": 80,
+"title": "Mega Gengar ex 269/217 Mega Attack Rare Ascended Heroes Holo NM/M",
 "condition": "",
-"price": 50.0,
+"price": 60.0,
 "available": false,
-"url": "https://raptorgames.com/products/gengar-1799-rare-arceus-lp-550511?variant=47818044211356"
+"url": "https://raptorgames.com/products/mega-gengar-ex-269217-mega-attack-rare-ascended-heroes-holo-nmm-758030?variant=48876987056284"
 },
 {
 "store": "raptor",
@@ -2270,12 +2189,30 @@
 },
 {
 "store": "raptor",
+"card": 55,
+"title": "Gengar & Mimikyu GX 186/181 Rainbow Rare Team Up NM/M",
+"condition": "",
+"price": 925.0,
+"available": false,
+"url": "https://raptorgames.com/products/gengar-mimikyu-gx-186181-rainbow-rare-team-up-nmm-714959?variant=48524696027292"
+},
+{
+"store": "raptor",
 "card": 105,
 "title": "Gengar VMAX 157/264 Ultra Rare Fusion Strike Holo NM/M",
 "condition": "",
 "price": 70.0,
 "available": false,
 "url": "https://raptorgames.com/products/gengar-vmax-157264-ultra-rare-fusion-strike-holo-nmm-306628?variant=48299453677724"
+},
+{
+"store": "raptor",
+"card": 34,
+"title": "Gengar 17/99 Rare Arceus LP",
+"condition": "",
+"price": 50.0,
+"available": false,
+"url": "https://raptorgames.com/products/gengar-1799-rare-arceus-lp-550511?variant=47818044211356"
 },
 {
 "store": "raptor",
@@ -2426,7 +2363,7 @@
 "card": 88,
 "title": "Gengar (Prime) 094/102 - Holofoil ME 30th Celebration Classic Collection - Classic Collection",
 "condition": "Near Mint",
-"price": 80.5,
+"price": 79.0,
 "available": false,
 "url": "https://www.cardhouse.com.au/products/gengar-prime-094-102-holofoil-me-30th-celebration-classic-collection-classic-collection?variant=46206845911231"
 },
@@ -2570,7 +2507,7 @@
 "card": 105,
 "title": "Gengar VMAX (157/264) [Sword & Shield: Fusion Strike]",
 "condition": "Near Mint Holofoil",
-"price": 96.5,
+"price": 97.0,
 "available": false,
 "url": "https://www.cardhouse.com.au/products/gengar-vmax-157-264-sword-shield-fusion-strike?variant=42396519104703"
 },
@@ -2606,7 +2543,7 @@
 "card": 87,
 "title": "Gengar ex 154/128 - Holofoil ME 30th Celebration - Special Illustration Rare",
 "condition": "Near Mint",
-"price": 116.5,
+"price": 118.5,
 "available": false,
 "url": "https://www.cardhouse.com.au/products/gengar-ex-154-128-holofoil-me-30th-celebration-special-illustration-rare?variant=67862176792767"
 },
@@ -2723,7 +2660,7 @@
 "card": 64,
 "title": "Gengar (057/198) [Sword & Shield: Chilling Reign]",
 "condition": "Near Mint Holofoil",
-"price": 9.5,
+"price": 10.0,
 "available": false,
 "url": "https://www.cardhouse.com.au/products/gengar-057-198-sword-shield-chilling-reign?variant=42397041459391"
 },
@@ -2967,37 +2904,37 @@
 "ok": true,
 "count": 4,
 "cards": 4,
-"checked": "2026-12-20T09:36+10:00"
+"checked": "2026-12-20T18:46+10:00"
 },
 "evo-orion": {
 "ok": true,
 "count": 34,
 "cards": 34,
-"checked": "2026-12-20T09:36+10:00"
+"checked": "2026-12-20T18:46+10:00"
 },
 "mint": {
 "ok": true,
-"count": 100,
+"count": 93,
 "cards": 54,
-"checked": "2026-12-20T09:36+10:00"
+"checked": "2026-12-20T18:46+10:00"
 },
 "misty": {
 "ok": true,
 "count": 89,
 "cards": 89,
-"checked": "2026-12-20T09:36+10:00"
+"checked": "2026-12-20T18:46+10:00"
 },
 "raptor": {
 "ok": true,
 "count": 27,
 "cards": 21,
-"checked": "2026-12-20T09:36+10:00"
+"checked": "2026-12-20T18:46+10:00"
 },
 "card-house": {
 "ok": true,
 "count": 65,
 "cards": 65,
-"checked": "2026-12-20T09:36+10:00"
+"checked": "2026-12-20T18:46+10:00"
 }
 }
 }
