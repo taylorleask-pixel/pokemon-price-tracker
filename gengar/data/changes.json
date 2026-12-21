@@ -1,6 +1,650 @@
 {
 "events": [
 {
+"time": "2026-12-21T09:57+10:00",
+"store": "evo-flinders",
+"card": 77,
+"condition": "NM",
+"price": 85.0,
+"url": "https://www.evogamescards.com.au/products/gengar-ex-193-162-sv05-temporal-forces-holofoil?variant=51267684171938",
+"type": "price-down",
+"old": 85.5
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "evo-flinders",
+"card": 67,
+"condition": "NM",
+"price": 1601.0,
+"url": "https://www.evogamescards.com.au/products/gengar-vmax-271-264-swsh08-fusion-strike-holofoil?variant=50806424600738",
+"type": "price-up",
+"old": 1599.0
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "evo-orion",
+"card": 111,
+"condition": "NM",
+"price": 5.5,
+"url": "https://www.evogamesorion.com.au/products/mega-gengar-ex-125-217-me-ascended-heroes-holofoil?variant=48528972087517",
+"type": "price-down",
+"old": 7.0
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "evo-orion",
+"card": 57,
+"condition": "NM",
+"price": 216.0,
+"url": "https://www.evogamesorion.com.au/products/gengar-swsh052-swsh-sword-shield-promo-cards-holofoil?variant=69211276345565",
+"type": "price-up",
+"old": 215.5
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "evo-orion",
+"card": 67,
+"condition": "NM",
+"price": 1601.0,
+"url": "https://www.evogamesorion.com.au/products/gengar-vmax-271-264-swsh08-fusion-strike-holofoil?variant=48540999450845",
+"type": "price-up",
+"old": 1599.0
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "evo-orion",
+"card": 106,
+"condition": "NM",
+"price": 89.0,
+"url": "https://www.evogamesorion.com.au/products/gengar-tg06-tg30-swsh11-lost-origin-trainer-gallery-holofoil?variant=67874225520861",
+"type": "price-down",
+"old": 90.0
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "evo-orion",
+"card": 38,
+"condition": "MP",
+"price": 306.5,
+"url": "https://www.evogamesorion.com.au/products/m-gengar-ex-xy166-xy-promos-holofoil?variant=50292088340701",
+"type": "price-down",
+"old": 307.0
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "evo-orion",
+"card": 39,
+"condition": "MP",
+"price": 85.5,
+"url": "https://www.evogamesorion.com.au/products/gengar-ex-34-119-xy-phantom-forces-holofoil?variant=68312988745949",
+"type": "price-down",
+"old": 87.0
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "evo-orion",
+"card": 99,
+"condition": "NM",
+"price": 128.5,
+"url": "https://www.evogamesorion.com.au/products/gastly-177-162-sv05-temporal-forces-holofoil?variant=68280874369245",
+"type": "price-up",
+"old": 127.5
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "mint",
+"card": 111,
+"condition": "NM",
+"price": 3.0,
+"url": "https://mintcollectables.com.au/products/mega-gengar-ex-125-217-me-ascended-heroes-holofoil?variant=57638716047524",
+"type": "price-down",
+"old": 4.0
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "mint",
+"card": 104,
+"condition": "NM",
+"price": 20.0,
+"url": "https://mintcollectables.com.au/products/gengar-v-156-264-swsh08-fusion-strike-holofoil?variant=51402597367972",
+"type": "in-stock"
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "mint",
+"card": 69,
+"condition": "NM",
+"price": 7.0,
+"url": "https://mintcollectables.com.au/products/gengar-066-196-swsh11-lost-origin-holofoil?variant=51405862437028",
+"type": "price-down",
+"old": 12.0
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "mint",
+"card": 42,
+"condition": "NM",
+"price": 850.0,
+"url": "https://mintcollectables.com.au/products/m-gengar-ex-121-119-xy-phantom-forces-holofoil?variant=51429047402660",
+"type": "new"
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "misty",
+"card": 119,
+"condition": "",
+"price": 36.11,
+"url": "https://mistyscollectables.com.au/cards/cmqz5oqn59zxv11fkp9bgoovg",
+"type": "price-down",
+"old": 37.98
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "misty",
+"card": 120,
+"condition": "",
+"price": 101.01,
+"url": "https://mistyscollectables.com.au/cards/cmqz5oqn59zxv11fkp9bgoovg",
+"type": "price-up",
+"old": 100.91
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "misty",
+"card": 8,
+"condition": "",
+"price": 354.22,
+"url": "https://mistyscollectables.com.au/cards/cmqz5omek9x4z11fkt6epa3v3",
+"type": "price-down",
+"old": 356.21
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "misty",
+"card": 9,
+"condition": "",
+"price": 1397.87,
+"url": "https://mistyscollectables.com.au/cards/cmqz5omek9x4z11fkt6epa3v3",
+"type": "price-up",
+"old": 1310.47
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "misty",
+"card": 91,
+"condition": "",
+"price": 19.31,
+"url": "https://mistyscollectables.com.au/cards/cmqz5obfh9sgz11fkte83js6a",
+"type": "price-up",
+"old": 19.01
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "misty",
+"card": 92,
+"condition": "",
+"price": 58.95,
+"url": "https://mistyscollectables.com.au/cards/cmqz5obfh9sgz11fkte83js6a",
+"type": "price-down",
+"old": 61.18
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "misty",
+"card": 16,
+"condition": "",
+"price": 343.24,
+"url": "https://mistyscollectables.com.au/cards/cmqz5o1ap9l1f11fkxhwmlx33",
+"type": "price-up",
+"old": 340.3
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "misty",
+"card": 18,
+"condition": "",
+"price": 1238.88,
+"url": "https://mistyscollectables.com.au/cards/cmqz5npua9fr111fkg2qpwjkt",
+"type": "price-up",
+"old": 1135.64
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "misty",
+"card": 21,
+"condition": "",
+"price": 9085.21,
+"url": "https://mistyscollectables.com.au/cards/cmr48zejq68s1fcyve20wzzjd",
+"type": "price-up",
+"old": 5814.53
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "misty",
+"card": 22,
+"condition": "",
+"price": 377.75,
+"url": "https://mistyscollectables.com.au/cards/cmqz5lzop8ihl11fk9uigjyt5",
+"type": "price-down",
+"old": 380.77
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "misty",
+"card": 31,
+"condition": "",
+"price": 172.04,
+"url": "https://mistyscollectables.com.au/cards/cmqz5juw57h1l11fk2rvv5zog",
+"type": "price-up",
+"old": 164.13
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "misty",
+"card": 32,
+"condition": "",
+"price": 77.08,
+"url": "https://mistyscollectables.com.au/cards/cmqz5jl0p7b6z11fkdns8w59w",
+"type": "price-up",
+"old": 75.66
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "misty",
+"card": 34,
+"condition": "",
+"price": 169.15,
+"url": "https://mistyscollectables.com.au/cards/cmqz5jl1n7b7x11fknjh9eg9t",
+"type": "price-up",
+"old": 168.77
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "misty",
+"card": 39,
+"condition": "",
+"price": 131.95,
+"url": "https://mistyscollectables.com.au/cards/cmqz5gfc15orj11fk9nj4bg51",
+"type": "price-down",
+"old": 132.89
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "misty",
+"card": 40,
+"condition": "",
+"price": 278.59,
+"url": "https://mistyscollectables.com.au/cards/cmqz5gfcn5osb11fkgav43qc7",
+"type": "price-up",
+"old": 277.08
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "misty",
+"card": 93,
+"condition": "",
+"price": 8.95,
+"url": "https://mistyscollectables.com.au/cards/cmqz5ghf65qct11fkbpesnk5k",
+"type": "price-up",
+"old": 8.87
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "misty",
+"card": 41,
+"condition": "",
+"price": 1363.54,
+"url": "https://mistyscollectables.com.au/cards/cmr48tbco3jvvfcyv8ntlsxn2",
+"type": "price-down",
+"old": 1389.76
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "misty",
+"card": 47,
+"condition": "",
+"price": 83.39,
+"url": "https://mistyscollectables.com.au/cards/cmqz5fiwd59at11fkrh7cg7rp",
+"type": "price-up",
+"old": 81.9
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "misty",
+"card": 48,
+"condition": "",
+"price": 98.14,
+"url": "https://mistyscollectables.com.au/cards/cmqz5fiwd59at11fkrh7cg7rp",
+"type": "price-down",
+"old": 100.65
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "misty",
+"card": 52,
+"condition": "",
+"price": 628.58,
+"url": "https://mistyscollectables.com.au/cards/cmqz5deya46ef11fkfb3tgmnh",
+"type": "price-up",
+"old": 627.87
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "misty",
+"card": 53,
+"condition": "",
+"price": 710.25,
+"url": "https://mistyscollectables.com.au/cards/cmr48q0um1xppfcyv9kbap5ug",
+"type": "price-up",
+"old": 706.85
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "misty",
+"card": 54,
+"condition": "",
+"price": 4639.25,
+"url": "https://mistyscollectables.com.au/cards/cmr48q0uz1xq7fcyvzchoqjp1",
+"type": "price-up",
+"old": 4253.03
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "misty",
+"card": 55,
+"condition": "",
+"price": 961.68,
+"url": "https://mistyscollectables.com.au/cards/cmr48q13q1y09fcyv5yj1llw6",
+"type": "price-up",
+"old": 927.52
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "misty",
+"card": 97,
+"condition": "",
+"price": 20.58,
+"url": "https://mistyscollectables.com.au/cards/cmqz5d9rh44o311fkg4oauc9b",
+"type": "price-down",
+"old": 20.81
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "misty",
+"card": 60,
+"condition": "",
+"price": 17.48,
+"url": "https://mistyscollectables.com.au/cards/cmqz5c1yz3ipj11fkja88v8t5",
+"type": "price-up",
+"old": 17.46
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "misty",
+"card": 61,
+"condition": "",
+"price": 21.08,
+"url": "https://mistyscollectables.com.au/cards/cmqz5c1yz3ipj11fkja88v8t5",
+"type": "price-up",
+"old": 21.0
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "misty",
+"card": 57,
+"condition": "",
+"price": 228.14,
+"url": "https://mistyscollectables.com.au/cards/cmqz5caq43m8v11fkle2gh4o7",
+"type": "price-up",
+"old": 227.49
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "misty",
+"card": 58,
+"condition": "",
+"price": 46.32,
+"url": "https://mistyscollectables.com.au/cards/cmr48p7df1g5bfcyvg2sb9pvo",
+"type": "price-down",
+"old": 46.45
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "misty",
+"card": 63,
+"condition": "",
+"price": 7.7,
+"url": "https://mistyscollectables.com.au/cards/cmqz5ar322u8111fk703pb1ro",
+"type": "price-up",
+"old": 6.08
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "misty",
+"card": 64,
+"condition": "",
+"price": 13.79,
+"url": "https://mistyscollectables.com.au/cards/cmqz5ar322u8111fk703pb1ro",
+"type": "price-down",
+"old": 16.24
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "misty",
+"card": 104,
+"condition": "",
+"price": 22.61,
+"url": "https://mistyscollectables.com.au/cards/cmqz5admw2n1v11fkweg4oj7w",
+"type": "price-down",
+"old": 22.93
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "misty",
+"card": 105,
+"condition": "",
+"price": 78.05,
+"url": "https://mistyscollectables.com.au/cards/cmqz5adng2n2h11fkyu0bam4z",
+"type": "price-up",
+"old": 72.67
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "misty",
+"card": 67,
+"condition": "",
+"price": 1616.87,
+"url": "https://mistyscollectables.com.au/cards/cmr48nhm50m71fcyvpzgoks5m",
+"type": "price-down",
+"old": 1626.65
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "misty",
+"card": 98,
+"condition": "",
+"price": 153.33,
+"url": "https://mistyscollectables.com.au/cards/cmqz5a2fn2h3311fkcs1yy59p",
+"type": "price-up",
+"old": 150.4
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "misty",
+"card": 106,
+"condition": "",
+"price": 76.35,
+"url": "https://mistyscollectables.com.au/cards/cmqz59edl25o711fk2jrtpw6v",
+"type": "price-up",
+"old": 68.87
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "misty",
+"card": 115,
+"condition": "",
+"price": 30.28,
+"url": "https://mistyscollectables.com.au/cards/cmr47qiky1rvnvh9ljtid9rfg",
+"type": "price-down",
+"old": 30.58
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "misty",
+"card": 73,
+"condition": "",
+"price": 14.34,
+"url": "https://mistyscollectables.com.au/cards/cmqz57qvm1fbj11fk9evrofe1",
+"type": "price-down",
+"old": 15.21
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "misty",
+"card": 107,
+"condition": "",
+"price": 4.79,
+"url": "https://mistyscollectables.com.au/cards/cmqz57qvm1fbj11fk9evrofe1",
+"type": "price-up",
+"old": 4.71
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "misty",
+"card": 100,
+"condition": "",
+"price": 80.48,
+"url": "https://mistyscollectables.com.au/cards/cmqz57tzn1h2311fkhwxpz2jk",
+"type": "price-down",
+"old": 85.86
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "misty",
+"card": 75,
+"condition": "",
+"price": 2.69,
+"url": "https://mistyscollectables.com.au/cards/cmqz5774m16fl11fkm2i17a5r",
+"type": "price-up",
+"old": 2.64
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "misty",
+"card": 109,
+"condition": "",
+"price": 11.61,
+"url": "https://mistyscollectables.com.au/cards/cmqz572h113jl11fkvnv7ie6z",
+"type": "price-up",
+"old": 11.56
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "misty",
+"card": 99,
+"condition": "",
+"price": 123.31,
+"url": "https://mistyscollectables.com.au/cards/cmqz5747w151111fktytreqx4",
+"type": "price-down",
+"old": 124.62
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "misty",
+"card": 77,
+"condition": "",
+"price": 82.61,
+"url": "https://mistyscollectables.com.au/cards/cmqz574h9158r11fkezne6udi",
+"type": "price-down",
+"old": 91.08
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "misty",
+"card": 101,
+"condition": "",
+"price": 86.23,
+"url": "https://mistyscollectables.com.au/cards/cmr47pf9115sxvh9lydcgnbq2",
+"type": "price-up",
+"old": 85.34
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "misty",
+"card": 78,
+"condition": "",
+"price": 4.08,
+"url": "https://mistyscollectables.com.au/cards/cmqz55j480bxr11fkynud3lg7",
+"type": "price-down",
+"old": 5.05
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "misty",
+"card": 81,
+"condition": "",
+"price": 1028.2,
+"url": "https://mistyscollectables.com.au/cards/cmr47nk7l079jvh9ldt7xbzwd",
+"type": "price-up",
+"old": 997.81
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "card-house",
+"card": 110,
+"condition": "Near Mint",
+"price": 4.0,
+"url": "https://www.cardhouse.com.au/products/mega-gengar-ex-056-holofoil-me02-phantasmal-flames-double-rare?variant=44670445224127",
+"type": "price-up",
+"old": 3.5
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "card-house",
+"card": 80,
+"condition": "Near Mint",
+"price": 55.0,
+"url": "https://www.cardhouse.com.au/products/mega-gengar-ex-269-217-holofoil-me-ascended-heroes-mega-attack-rare?variant=45114870563007",
+"type": "price-up",
+"old": 54.5
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "mint",
+"card": 61,
+"condition": "NM",
+"price": 20.0,
+"url": "https://mintcollectables.com.au/products/gengar-085-202-swsh01-sword-shield-base-set-reverse-holofoil?variant=57631302090916",
+"type": "removed"
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "mint",
+"card": 40,
+"condition": "LP",
+"price": 180.0,
+"url": "https://mintcollectables.com.au/products/m-gengar-ex-35-119-xy-phantom-forces-holofoil-lp?variant=53848468979876",
+"type": "removed"
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "mint",
+"card": 63,
+"condition": "NM",
+"price": 10.0,
+"url": "https://mintcollectables.com.au/products/gengar-057-198-swsh06-chilling-reign-holofoil?variant=51405862371492",
+"type": "removed"
+},
+{
+"time": "2026-12-21T09:57+10:00",
+"store": "mint",
+"card": 64,
+"condition": "NM",
+"price": 20.0,
+"url": "https://mintcollectables.com.au/products/gengar-057-198-swsh06-chilling-reign-reverse-holofoil?variant=57606519554212",
+"type": "removed"
+},
+{
 "time": "2026-12-21T00:54+10:00",
 "store": "mint",
 "card": 110,
