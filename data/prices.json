@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T10:24+10:00",
+"updated": "2026-12-21T20:36+10:00",
 "listings": [
 {
 "store": "misty",
@@ -19658,26 +19658,6 @@
 },
 {
 "store": "evo",
-"title": "POKÉMON TCG: Scarlet & Violet 6.5 Shrouded Fable Elite Trainer Box With Acrylic Case",
-"price": 240.0,
-"available": true,
-"url": "https://www.evogames.com.au/product/pok-mon-tcg-scarlet-violet-6-5-shrouded-fable-elite-trainer-box-with-acrylic-case/1728",
-"image": "https://145776091.cdn6.editmysite.com/uploads/1/4/5/7/145776091/DLA3AZMON7MBNC3SUVGVHN4E.png",
-"lang": "EN",
-"auto_packs": null,
-"variant": null,
-"category": "etb",
-"set": "Shrouded Fable",
-"year": 2024,
-"product": null,
-"packs": 9,
-"key": "etb|Shrouded Fable",
-"skip": null,
-"first_seen": "2026-12-17T19:52+10:00",
-"changed": "2026-12-17T19:52+10:00"
-},
-{
-"store": "evo",
 "title": "Pokemon Assorted Japanese Booster Packs",
 "price": 6.0,
 "available": true,
@@ -19772,26 +19752,6 @@
 "product": "Celebrations Elite Trainer Box",
 "packs": 15,
 "key": "etb|Celebrations Elite Trainer Box",
-"skip": null,
-"first_seen": "2026-12-17T19:52+10:00",
-"changed": "2026-12-17T19:52+10:00"
-},
-{
-"store": "evo",
-"title": "Pokémon TCG: 30th Celebration Tin",
-"price": 90.0,
-"available": true,
-"url": "https://www.evogames.com.au/product/pok-mon-tcg-30th-celebration-tin/242BR26KZH5N3Y662LJ6PNGG",
-"image": "https://145776091.cdn6.editmysite.com/uploads/1/4/5/7/145776091/UBNGHFJIC3GDRDWHAH72OPED.jpeg",
-"lang": "EN",
-"auto_packs": null,
-"variant": null,
-"category": "other",
-"set": "30th Celebration",
-"year": 2026,
-"product": "30th Celebration ex Tin",
-"packs": 4,
-"key": "other|30th Celebration ex Tin",
 "skip": null,
 "first_seen": "2026-12-17T19:52+10:00",
 "changed": "2026-12-17T19:52+10:00"
@@ -20095,6 +20055,26 @@
 "skip": null,
 "first_seen": "2026-12-17T19:52+10:00",
 "changed": "2026-12-17T19:52+10:00"
+},
+{
+"store": "evo",
+"title": "Pokémon | Korean 30th Celebration Booster Box",
+"price": 290.0,
+"available": true,
+"url": "https://www.evogames.com.au/product/pok-mon-korean-30th-celebration-booster-box/CDII3CJDBTNOD5ZQN2ESE25W",
+"image": "https://145776091.cdn6.editmysite.com/uploads/1/4/5/7/145776091/NVVF5VFG4LBFQHACX6LX5SF2.jpeg",
+"lang": "KOR",
+"auto_packs": null,
+"variant": null,
+"category": "box",
+"set": "30th Celebration",
+"year": 2026,
+"product": null,
+"packs": 36,
+"key": "KOR|box|30th Celebration",
+"skip": null,
+"first_seen": "2026-12-21T20:36+10:00",
+"changed": "2026-12-21T20:36+10:00"
 },
 {
 "store": "evo",
@@ -20523,26 +20503,6 @@
 },
 {
 "store": "evo",
-"title": "Pokemon TCG: Chinese Gem Vol 5 Booster Pack",
-"price": 8.0,
-"available": true,
-"url": "https://www.evogames.com.au/product/pokemon-tcg-chinese-gem-vol-5-booster-pack/VYBRR77UBE72IGSACGID7TKW",
-"image": "https://145776091.cdn6.editmysite.com/uploads/1/4/5/7/145776091/CRW66ZDMHJHSDIKRUOI7DCTR.png",
-"lang": "CN",
-"auto_packs": null,
-"variant": null,
-"category": "pack",
-"set": null,
-"year": null,
-"product": null,
-"packs": 1,
-"key": "CN|pack|pokemon tcg chinese gem vol 5 booster pack",
-"skip": null,
-"first_seen": "2026-11-06T21:58+10:00",
-"changed": "2026-11-06T21:58+10:00"
-},
-{
-"store": "evo",
 "title": "Pokemon TCG: Munikis Zero Korean Booster Box",
 "price": 80.0,
 "available": true,
@@ -20620,6 +20580,26 @@
 "skip": null,
 "first_seen": "2026-11-06T21:58+10:00",
 "changed": "2026-11-06T21:58+10:00"
+},
+{
+"store": "evo",
+"title": "Pokemon | Mega Symphonia Korean Booster Box",
+"price": 120.0,
+"available": true,
+"url": "https://www.evogames.com.au/product/pokemon-mega-symphonia-korean-booster-box/ZOYF3JW6G3M67ZTCJKNP7QUS",
+"image": "https://145776091.cdn6.editmysite.com/uploads/1/4/5/7/145776091/FILFC7ZPOW7OJL5QWHLRPFMH.png",
+"lang": "KOR",
+"auto_packs": null,
+"variant": null,
+"category": "box",
+"set": null,
+"year": null,
+"product": null,
+"packs": 36,
+"key": "KOR|box|pokemon mega symphonia korean booster box",
+"skip": null,
+"first_seen": "2026-12-21T20:36+10:00",
+"changed": "2026-12-21T20:36+10:00"
 },
 {
 "store": "eden",
@@ -20865,6 +20845,26 @@
 "skip": null,
 "first_seen": null,
 "changed": null
+},
+{
+"store": "eden",
+"title": "Pokemon TCG - Evolving Skies Vaporeon Elite Trainer Box (8 Booster Packs)",
+"price": 850.0,
+"available": true,
+"url": "https://www.edenhunter.com.au/product/pokemon-tcg-evolving-skies-vaporeon-elite-trainer-box-8-booster-packs-/BRJIMMPX4OYG7BECQJWAPJQB",
+"image": "https://140825015.cdn6.editmysite.com/uploads/1/4/0/8/140825015/IAOLL5KDQ73IPE3SI37Y7ABJ.jpeg",
+"lang": "EN",
+"auto_packs": null,
+"variant": null,
+"category": "etb",
+"set": "Evolving Skies",
+"year": 2021,
+"product": null,
+"packs": 8,
+"key": "etb|Evolving Skies",
+"skip": null,
+"first_seen": "2026-12-21T20:36+10:00",
+"changed": "2026-12-21T20:36+10:00"
 },
 {
 "store": "eden",
@@ -21303,26 +21303,6 @@
 },
 {
 "store": "eden",
-"title": "Pokemon TCG - Evolving Skies Flareon Elite Trainer Box (8 Booster Packs)",
-"price": 995.0,
-"available": true,
-"url": "https://www.edenhunter.com.au/product/pokemon-tcg-evolving-skies-flareon-elite-trainer-box-8-booster-packs-/UFNWD32E6JEHTTJIZGFKYNJN",
-"image": "https://140825015.cdn6.editmysite.com/uploads/1/4/0/8/140825015/7WTV6R67BTMDAURTTPQ2ZUJ3.png",
-"lang": "EN",
-"auto_packs": null,
-"variant": null,
-"category": "etb",
-"set": "Evolving Skies",
-"year": 2021,
-"product": null,
-"packs": 8,
-"key": "etb|Evolving Skies",
-"skip": null,
-"first_seen": null,
-"changed": null
-},
-{
-"store": "eden",
 "title": "Pokemon TCG - Evolving Skies Build & Battle Stadium (12 Booster Packs)",
 "price": 1100.0,
 "available": true,
@@ -21410,7 +21390,7 @@
 "store": "sidequest",
 "title": "(Simplified Chinese) Legendary Celebration Pikachu Poké Ball Gift Set",
 "price": 30.0,
-"available": true,
+"available": false,
 "url": "https://sidequestcards.com.au/products/simplified-chinese-legendary-celebration-pikachu-poke-ball-gift-set",
 "image": "https://cdn.shopify.com/s/files/1/0734/1781/8190/files/PokemonCNPokeBallGiftSetPikachuLegendaryCelebrationSimplifiedChineseVersion_02.webp?v=1782195590",
 "lang": "SCH",
@@ -21424,7 +21404,7 @@
 "key": "SCH|other|simplified chinese legendary celebration pikachu poke ball gift set",
 "skip": null,
 "first_seen": "2026-11-06T21:58+10:00",
-"changed": "2026-11-11T03:04+10:00"
+"changed": "2026-12-21T20:36+10:00"
 },
 {
 "store": "sidequest",
@@ -21450,7 +21430,7 @@
 "store": "sidequest",
 "title": "(Simplified Chinese) Legendary Celebration Pikachu Great Ball Gift Set",
 "price": 30.0,
-"available": true,
+"available": false,
 "url": "https://sidequestcards.com.au/products/simplified-chinese-legendary-celebration-pikachu-great-ball-gift-set",
 "image": "https://cdn.shopify.com/s/files/1/0734/1781/8190/files/PokemonCNGreatBallGiftSetPikachuLegendaryCelebrationSimplifiedChineseVersion_02.webp?v=1782195624",
 "lang": "SCH",
@@ -21464,7 +21444,7 @@
 "key": "SCH|other|simplified chinese legendary celebration pikachu great ball gift set",
 "skip": null,
 "first_seen": "2026-11-06T21:58+10:00",
-"changed": "2026-11-29T21:58+10:00"
+"changed": "2026-12-21T20:36+10:00"
 },
 {
 "store": "sidequest",
@@ -22945,7 +22925,7 @@
 "store": "raptor",
 "title": "Pokemon TCG: Unova Heavy Hitters Premium Collection",
 "price": 150.0,
-"available": false,
+"available": true,
 "url": "https://raptorgames.com/products/pokemon-tcg-unova-heavy-hitters-premium-collection",
 "image": "https://cdn.shopify.com/s/files/1/0602/7021/5324/files/110265881-1.avif?v=1793062224",
 "lang": "EN",
@@ -22959,7 +22939,7 @@
 "key": "other|Unova Heavy Hitters Premium Collection",
 "skip": null,
 "first_seen": "2026-12-14T10:55+10:00",
-"changed": "2026-12-19T10:30+10:00"
+"changed": "2026-12-21T20:36+10:00"
 },
 {
 "store": "raptor",
@@ -23190,7 +23170,7 @@
 "store": "raptor",
 "title": "Pokemon TCG: Mega Evolution Delta Reign Booster Box",
 "price": 360.0,
-"available": true,
+"available": false,
 "url": "https://raptorgames.com/products/pokemon-tcg-mega-evolution-delta-reign-booster-box",
 "image": "https://cdn.shopify.com/s/files/1/0602/7021/5324/files/pokemon_tcg_mega_evolution_delta_reign_booster_box_18fd8.webp?v=1789610798",
 "lang": "EN",
@@ -23204,7 +23184,7 @@
 "key": "box|Delta Reign",
 "skip": null,
 "first_seen": null,
-"changed": "2026-12-04T07:00+10:00"
+"changed": "2026-12-21T20:36+10:00"
 },
 {
 "store": "raptor",
