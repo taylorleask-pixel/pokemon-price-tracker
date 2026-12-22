@@ -1,6 +1,97 @@
 {
-"updated": "2026-12-22T12:41+10:00",
+"updated": "2026-12-22T20:16+10:00",
 "events": [
+{
+"time": "2026-12-22T20:16+10:00",
+"store": "evo",
+"key": "other|pokemon tcg ascended heroes mini tin",
+"title": "Pokémon TCG: Ascended Heroes Mini Tin",
+"url": "https://www.evogames.com.au/product/pok-mon-tcg-ascended-heroes-mini-tin/SHL2IY5TI3EGEFFBBBGV2ZP2",
+"category": "other",
+"lang": "EN",
+"type": "new",
+"new": 55.0,
+"available": true
+},
+{
+"time": "2026-12-22T20:16+10:00",
+"store": "evo",
+"key": "box|Chaos Rising",
+"title": "Pokémon TCG: Chaos Rising Booster Box",
+"url": "https://www.evogames.com.au/product/pok-mon-tcg-chaos-rising-booster-box/ZGEMPK5IRGCHQ7LLB42NOPRD",
+"category": "box",
+"lang": "EN",
+"type": "new",
+"new": 308.0,
+"available": true
+},
+{
+"time": "2026-12-22T20:16+10:00",
+"store": "raptor",
+"key": "other|pokemon tcg delta reign build and battle box",
+"title": "Pokemon TCG: Delta Reign Build and Battle Box",
+"url": "https://raptorgames.com/products/pokemon-tcg-delta-reign-build-and-battle-box",
+"category": "other",
+"lang": "EN",
+"type": "new",
+"new": 60.0,
+"available": true
+},
+{
+"time": "2026-12-22T20:16+10:00",
+"store": "raptor",
+"key": "other|Unova Heavy Hitters Premium Collection",
+"title": "Pokemon TCG: Unova Heavy Hitters Premium Collection",
+"url": "https://raptorgames.com/products/pokemon-tcg-unova-heavy-hitters-premium-collection",
+"category": "other",
+"lang": "EN",
+"type": "sold-out",
+"old": 150.0
+},
+{
+"time": "2026-12-22T20:16+10:00",
+"store": "raptor",
+"key": "other|pokemon tcg 30th celebration mini tin",
+"title": "Pokemon TCG: 30th Celebration Mini Tin",
+"url": "https://raptorgames.com/products/preorder-pokemon-tcg-30th-celebration-mini-tin",
+"category": "other",
+"lang": "EN",
+"type": "in-stock",
+"new": 60.0
+},
+{
+"time": "2026-12-22T20:16+10:00",
+"store": "raptor",
+"key": "blister-multi|pokemon tcg mega evolution chaos rising 3-booster blister",
+"title": "Pokémon TCG: Mega Evolution Chaos Rising 3-Booster Blister",
+"url": "https://raptorgames.com/products/pokemon-tcg-mega-evolution-chaos-rising-3-booster-blister",
+"category": "blister-multi",
+"lang": "EN",
+"type": "sold-out",
+"old": 40.0
+},
+{
+"time": "2026-12-22T20:16+10:00",
+"store": "evo",
+"key": "KOR|pack|Celebrations",
+"title": "Pokemon | Korean 30th Celebrations Booster Pack",
+"url": "https://www.evogames.com.au/product/pokemon-korean-30th-celebrations-booster-pack/EWKNE7UNIJ3GTVCH7YDKC3QY",
+"category": "pack",
+"lang": "KOR",
+"type": "removed",
+"old": 16.0
+},
+{
+"time": "2026-12-22T20:16+10:00",
+"store": "evo",
+"key": "other|pokemon tcg 30th celebration mini tin",
+"title": "POKEMON TCG:  30th Celebration Mini Tin",
+"url": "https://www.evogames.com.au/product/pokemon-tcg-30th-celebration-mini-tin/P6AHUWOUTI2HSM3EVE3G5GYZ",
+"category": "other",
+"lang": "EN",
+"type": "removed",
+"old": 50.0
+},
 {
 "time": "2026-12-22T12:41+10:00",
 "store": "misty",

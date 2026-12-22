@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T12:41+10:00",
+ "updated": "2026-12-22T20:16+10:00",
  "stores": {
   "misty": {
    "ok": true,
@@ -23,8 +23,8 @@
   },
   "raptor": {
    "ok": true,
-   "found": 411,
-   "kept": 312
+   "found": 412,
+   "kept": 313
   },
   "everson": {
    "ok": true,
@@ -33,7 +33,7 @@
   },
   "dorky": {
    "ok": false,
-   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.dorkydesires.com.au/product-category/trading-card-games/pokemon/",
+   "error": "RuntimeError: returned no products (had 31 last time) - the site may be down or have changed, keeping last good prices",
    "carried_over": 31
   },
   "jojos": {
