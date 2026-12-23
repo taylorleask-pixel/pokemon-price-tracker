@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T11:25+10:00",
+"updated": "2026-12-23T20:01+10:00",
 "listings": [
 {
 "store": "misty",
@@ -260,6 +260,51 @@
 "skip": null,
 "first_seen": null,
 "changed": null
+},
+{
+"store": "misty",
+"title": "Cosmic Eclipse Sleeved Booster Pack",
+"price": 220.0,
+"available": true,
+"url": "https://mistyscollectables.com.au/sealed/product/cosmic-eclipse-sleeved-booster-pack",
+"image": "https://images.scrydex.com/pokemon/sm12-s6/large",
+"lang": "EN",
+"auto_packs": null,
+"variant": null,
+"category": "blister-single",
+"set": "Cosmic Eclipse",
+"year": 2019,
+"product": null,
+"packs": 1,
+"key": "blister-single|Cosmic Eclipse",
+"skip": null,
+"first_seen": null,
+"changed": "2026-12-23T20:01+10:00"
+},
+{
+"store": "misty",
+"title": "Cosmic Eclipse Sleeved Booster Pack Art Bundle (Set of 4)",
+"price": 875.0,
+"available": true,
+"url": "https://mistyscollectables.com.au/sealed/product/cosmic-eclipse-sleeved-booster-pack-art-bundle-set-of-4",
+"image": "https://images.scrydex.com/pokemon/sm12-s7/large",
+"lang": "EN",
+"auto_packs": [
+{
+"set": "Cosmic Eclipse",
+"qty": 4
+}
+],
+"variant": null,
+"category": "other",
+"set": "Cosmic Eclipse",
+"year": 2019,
+"product": null,
+"packs": 4,
+"key": "other|cosmic eclipse sleeved booster pack art bundle set of 4",
+"skip": null,
+"first_seen": "2026-12-23T20:01+10:00",
+"changed": "2026-12-23T20:01+10:00"
 },
 {
 "store": "misty",
@@ -3222,66 +3267,6 @@
 "product": "Combined Powers Premium Collection Case",
 "packs": 66,
 "key": "case|Combined Powers Premium Collection Case",
-"skip": null,
-"first_seen": null,
-"changed": null
-},
-{
-"store": "misty",
-"title": "Cosmic Eclipse Booster Pack",
-"price": 119.51,
-"available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/cosmic-eclipse-booster-pack",
-"image": "https://images.scrydex.com/pokemon/sm12-s1/large",
-"lang": "EN",
-"auto_packs": null,
-"variant": null,
-"category": "pack",
-"set": "Cosmic Eclipse",
-"year": 2019,
-"product": null,
-"packs": 1,
-"key": "pack|Cosmic Eclipse",
-"skip": null,
-"first_seen": null,
-"changed": null
-},
-{
-"store": "misty",
-"title": "Cosmic Eclipse Elite Trainer Box",
-"price": 3096.41,
-"available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/cosmic-eclipse-elite-trainer-box",
-"image": "https://images.scrydex.com/pokemon/sm12-s3/large",
-"lang": "EN",
-"auto_packs": null,
-"variant": null,
-"category": "etb",
-"set": "Cosmic Eclipse",
-"year": 2019,
-"product": null,
-"packs": 8,
-"key": "etb|Cosmic Eclipse",
-"skip": null,
-"first_seen": null,
-"changed": null
-},
-{
-"store": "misty",
-"title": "Cosmic Eclipse Sleeved Booster Pack",
-"price": 199.0,
-"available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/cosmic-eclipse-sleeved-booster-pack",
-"image": "https://images.scrydex.com/pokemon/sm12-s6/large",
-"lang": "EN",
-"auto_packs": null,
-"variant": null,
-"category": "blister-single",
-"set": "Cosmic Eclipse",
-"year": 2019,
-"product": null,
-"packs": 1,
-"key": "blister-single|Cosmic Eclipse",
 "skip": null,
 "first_seen": null,
 "changed": null
@@ -16919,7 +16904,7 @@
 {
 "store": "evo",
 "title": "Pokemon | Black Bolt Korean Booster Box",
-"price": 135.0,
+"price": 140.0,
 "available": true,
 "url": "https://www.evogames.com.au/product/pokemon-black-bolt-korean-booster-box/HWQ4SUWDACVLZRZOOLYB44DE",
 "image": "https://145776091.cdn6.editmysite.com/uploads/1/4/5/7/145776091/RHOUNBWMFW4AI54Q5CSNEFL6.png",
@@ -16934,7 +16919,7 @@
 "key": "KOR|box|Black Bolt",
 "skip": null,
 "first_seen": "2026-11-07T11:01+10:00",
-"changed": "2026-11-07T11:01+10:00"
+"changed": "2026-12-23T20:01+10:00"
 },
 {
 "store": "evo",
@@ -17263,6 +17248,26 @@
 },
 {
 "store": "evo",
+"title": "Pokemon TCG: Chinese Gem Vol 5 Booster Pack",
+"price": 8.0,
+"available": true,
+"url": "https://www.evogames.com.au/product/pokemon-tcg-chinese-gem-vol-5-booster-pack/VYBRR77UBE72IGSACGID7TKW",
+"image": "https://145776091.cdn6.editmysite.com/uploads/1/4/5/7/145776091/CRW66ZDMHJHSDIKRUOI7DCTR.png",
+"lang": "CN",
+"auto_packs": null,
+"variant": null,
+"category": "pack",
+"set": null,
+"year": null,
+"product": null,
+"packs": 1,
+"key": "CN|pack|pokemon tcg chinese gem vol 5 booster pack",
+"skip": null,
+"first_seen": "2026-12-23T20:01+10:00",
+"changed": "2026-12-23T20:01+10:00"
+},
+{
+"store": "evo",
 "title": "Pokemon TCG: Munikis Zero Korean Booster Box",
 "price": 80.0,
 "available": true,
@@ -17323,26 +17328,6 @@
 },
 {
 "store": "evo",
-"title": "Pokémon TCG: Chaos Rising Booster Box",
-"price": 308.0,
-"available": true,
-"url": "https://www.evogames.com.au/product/pok-mon-tcg-chaos-rising-booster-box/ZGEMPK5IRGCHQ7LLB42NOPRD",
-"image": "https://145776091.cdn6.editmysite.com/uploads/1/4/5/7/145776091/VPMITNE2JCUXXVPOWHVZ7EAM.jpeg",
-"lang": "EN",
-"auto_packs": null,
-"variant": null,
-"category": "box",
-"set": "Chaos Rising",
-"year": 2026,
-"product": null,
-"packs": 36,
-"key": "box|Chaos Rising",
-"skip": null,
-"first_seen": "2026-12-22T20:16+10:00",
-"changed": "2026-12-22T20:16+10:00"
-},
-{
-"store": "evo",
 "title": "Pokemon TCG: Chinese Gem Vol 5 Booster Box",
 "price": 144.0,
 "available": true,
@@ -17360,26 +17345,6 @@
 "skip": null,
 "first_seen": "2026-11-06T21:58+10:00",
 "changed": "2026-11-06T21:58+10:00"
-},
-{
-"store": "evo",
-"title": "Pokemon | Mega Symphonia Korean Booster Box",
-"price": 95.0,
-"available": true,
-"url": "https://www.evogames.com.au/product/pokemon-mega-symphonia-korean-booster-box/ZOYF3JW6G3M67ZTCJKNP7QUS",
-"image": "https://145776091.cdn6.editmysite.com/uploads/1/4/5/7/145776091/FILFC7ZPOW7OJL5QWHLRPFMH.png",
-"lang": "KOR",
-"auto_packs": null,
-"variant": null,
-"category": "box",
-"set": null,
-"year": null,
-"product": null,
-"packs": 36,
-"key": "KOR|box|pokemon mega symphonia korean booster box",
-"skip": null,
-"first_seen": "2026-12-21T20:36+10:00",
-"changed": "2026-12-22T12:41+10:00"
 },
 {
 "store": "eden",
@@ -20195,7 +20160,7 @@
 "store": "raptor",
 "title": "Pokemon TCG: 30th Celebration Mini Tin",
 "price": 60.0,
-"available": true,
+"available": false,
 "url": "https://raptorgames.com/products/preorder-pokemon-tcg-30th-celebration-mini-tin",
 "image": "https://cdn.shopify.com/s/files/1/0602/7021/5324/files/Pokmon_TCG_-_30th_Celebration_Mini_Tins_-_Assorted__74392.jpg?v=1787801299",
 "lang": "EN",
@@ -20214,7 +20179,7 @@
 "key": "other|pokemon tcg 30th celebration mini tin",
 "skip": null,
 "first_seen": null,
-"changed": "2026-12-22T20:16+10:00"
+"changed": "2026-12-23T20:01+10:00"
 },
 {
 "store": "raptor",
@@ -20555,7 +20520,7 @@
 "store": "raptor",
 "title": "Pokemon TCG: Mega Evolution Pitch Black Booster Pack",
 "price": 12.0,
-"available": true,
+"available": false,
 "url": "https://raptorgames.com/products/pokemon-tcg-mega-evolution-pitch-black-booster-pack",
 "image": "https://cdn.shopify.com/s/files/1/0602/7021/5324/files/a4f1d9edaaaf4fce9d9978141f4b23a8_Original.jpg?v=1783911928",
 "lang": "EN",
@@ -20569,7 +20534,7 @@
 "key": "pack|Pitch Black",
 "skip": null,
 "first_seen": null,
-"changed": "2026-11-29T03:34+10:00"
+"changed": "2026-12-23T20:01+10:00"
 },
 {
 "store": "raptor",
@@ -21225,7 +21190,7 @@
 "store": "raptor",
 "title": "Pokemon TCG: Mega Evolution Chaos Rising Booster Pack",
 "price": 12.0,
-"available": true,
+"available": false,
 "url": "https://raptorgames.com/products/pokemon-tcg-mega-evolution-chaos-rising-booster-pack",
 "image": "https://cdn.shopify.com/s/files/1/0602/7021/5324/files/ddcac2c59d154c11abfdd6c65e938e34_Large_6cb91f8d-d23b-42f2-bc6a-fc2005427dc0.jpg?v=1779511648",
 "lang": "EN",
@@ -21239,7 +21204,7 @@
 "key": "pack|Chaos Rising",
 "skip": null,
 "first_seen": null,
-"changed": "2026-11-23T22:44+10:00"
+"changed": "2026-12-23T20:01+10:00"
 },
 {
 "store": "raptor",
@@ -21350,7 +21315,7 @@
 "store": "raptor",
 "title": "Pokemon TCG: Mega Evolution Chaos Rising Booster Box",
 "price": 360.0,
-"available": true,
+"available": false,
 "url": "https://raptorgames.com/products/pokemon-tcg-mega-evolution-chaos-rising-booster-box",
 "image": "https://cdn.shopify.com/s/files/1/0602/7021/5324/files/Pokemon-TCG-Mega-Evolution_Chaos-Rising-Booster-Display_EN-762x1024.jpg?v=1778030349",
 "lang": "EN",
@@ -21364,7 +21329,7 @@
 "key": "box|Chaos Rising",
 "skip": null,
 "first_seen": null,
-"changed": null
+"changed": "2026-12-23T20:01+10:00"
 },
 {
 "store": "raptor",
