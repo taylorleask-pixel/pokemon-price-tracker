@@ -1,6 +1,137 @@
 {
 "events": [
 {
+"time": "2026-12-23T19:13+10:00",
+"store": "evo-orion",
+"card": 88,
+"condition": "NM",
+"price": 63.5,
+"url": "https://www.evogamesorion.com.au/products/gengar-prime-94-102-me-30th-celebration-classic-collection-holofoil?variant=67960284020957",
+"type": "in-stock"
+},
+{
+"time": "2026-12-23T19:13+10:00",
+"store": "evo-orion",
+"card": 60,
+"condition": "NM",
+"price": 20.0,
+"url": "https://www.evogamesorion.com.au/products/gengar-085-202-swsh01-sword-shield-base-set-holofoil?variant=48883426984157",
+"type": "new"
+},
+{
+"time": "2026-12-23T19:13+10:00",
+"store": "evo-orion",
+"card": 116,
+"condition": "NM",
+"price": 63.5,
+"url": "https://www.evogamesorion.com.au/products/pikachu-ex-150-128-me-30th-celebration-holofoil?variant=50218034987229",
+"type": "in-stock"
+},
+{
+"time": "2026-12-23T19:13+10:00",
+"store": "mint",
+"card": 87,
+"condition": "NM",
+"price": 90.0,
+"url": "https://mintcollectables.com.au/products/gengar-ex-154-128-me-30th-celebration-holofoil?variant=53844520337572",
+"type": "in-stock"
+},
+{
+"time": "2026-12-23T19:13+10:00",
+"store": "mint",
+"card": 116,
+"condition": "NM",
+"price": 80.0,
+"url": "https://mintcollectables.com.au/products/pikachu-ex-150-128-me-30th-celebration-holofoil?variant=53843279642788",
+"type": "in-stock"
+},
+{
+"time": "2026-12-23T19:13+10:00",
+"store": "mint",
+"card": 63,
+"condition": "NM",
+"price": 10.0,
+"url": "https://mintcollectables.com.au/products/gengar-057-198-swsh06-chilling-reign-holofoil?variant=51405862371492",
+"type": "new"
+},
+{
+"time": "2026-12-23T19:13+10:00",
+"store": "misty",
+"card": 47,
+"condition": "",
+"price": 83.39,
+"url": "https://mistyscollectables.com.au/cards/cmqz5fiwd59at11fkrh7cg7rp",
+"type": "new"
+},
+{
+"time": "2026-12-23T19:13+10:00",
+"store": "misty",
+"card": 48,
+"condition": "",
+"price": 98.14,
+"url": "https://mistyscollectables.com.au/cards/cmqz5fiwd59at11fkrh7cg7rp",
+"type": "new"
+},
+{
+"time": "2026-12-23T19:13+10:00",
+"store": "card-house",
+"card": 88,
+"condition": "Near Mint",
+"price": 75.5,
+"url": "https://www.cardhouse.com.au/products/gengar-prime-094-102-holofoil-me-30th-celebration-classic-collection-classic-collection?variant=46206845911231",
+"type": "price-down",
+"old": 79.0
+},
+{
+"time": "2026-12-23T19:13+10:00",
+"store": "card-house",
+"card": 77,
+"condition": "Near Mint Holofoil",
+"price": 103.0,
+"url": "https://www.cardhouse.com.au/products/gengar-ex-193-162-scarlet-violet-temporal-forces?variant=43080524267711",
+"type": "price-down",
+"old": 104.0
+},
+{
+"time": "2026-12-23T19:13+10:00",
+"store": "card-house",
+"card": 87,
+"condition": "Near Mint",
+"price": 109.5,
+"url": "https://www.cardhouse.com.au/products/gengar-ex-154-128-holofoil-me-30th-celebration-special-illustration-rare?variant=67862176792767",
+"type": "price-down",
+"old": 113.5
+},
+{
+"time": "2026-12-23T19:13+10:00",
+"store": "card-house",
+"card": 64,
+"condition": "Near Mint Holofoil",
+"price": 10.0,
+"url": "https://www.cardhouse.com.au/products/gengar-057-198-sword-shield-chilling-reign?variant=42397041459391",
+"type": "price-up",
+"old": 9.5
+},
+{
+"time": "2026-12-23T19:13+10:00",
+"store": "card-house",
+"card": 28,
+"condition": "Near Mint",
+"price": 152.5,
+"url": "https://www.cardhouse.com.au/products/gengar-18-100-diamond-pearl-stormfront?variant=42394653524159",
+"type": "price-up",
+"old": 151.0
+},
+{
+"time": "2026-12-23T19:13+10:00",
+"store": "mint",
+"card": 2,
+"condition": "LP",
+"price": 1100.0,
+"url": "https://mintcollectables.com.au/products/gengar-05-62-fossil-1st-edition-holofoil?variant=57647367946404",
+"type": "removed"
+},
+{
 "time": "2026-12-23T10:48+10:00",
 "store": "evo-flinders",
 "card": 77,
