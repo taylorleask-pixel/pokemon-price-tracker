@@ -1,6 +1,135 @@
 {
-"updated": "2026-12-24T11:29+10:00",
+"updated": "2026-12-24T20:25+10:00",
 "events": [
+{
+"time": "2026-12-24T20:25+10:00",
+"store": "evo",
+"key": "etb|Champion's Path",
+"title": "POKÉMON TCG: Champion's Path Elite Trainer Box",
+"url": "https://www.evogames.com.au/product/pok-mon-tcg-champion-s-path-elite-trainer-box/2482",
+"category": "etb",
+"lang": "EN",
+"type": "new",
+"new": 300.0,
+"available": true
+},
+{
+"time": "2026-12-24T20:25+10:00",
+"store": "evo",
+"key": "etb|Shining Fates",
+"title": "POKÉMON TCG: Shining Fates Elite Trainer Box",
+"url": "https://www.evogames.com.au/product/pok-mon-tcg-shining-fates-elite-trainer-box/2565",
+"category": "etb",
+"lang": "EN",
+"type": "new",
+"new": 230.0,
+"available": true
+},
+{
+"time": "2026-12-24T20:25+10:00",
+"store": "raptor",
+"key": "bundle|Mega Evolution",
+"title": "PREORDER: Pokemon TCG Mega Evolutions - Flowing Fists Booster Bundle",
+"url": "https://raptorgames.com/products/preorder-pokemon-tcg-mega-evolutions-flowing-fists-booster-bundle",
+"category": "bundle",
+"lang": "EN",
+"type": "new",
+"new": 60.0,
+"available": true
+},
+{
+"time": "2026-12-24T20:25+10:00",
+"store": "raptor",
+"key": "blister-multi|preorder pokemon tcg mega evolutions - flowing fists three booster blister",
+"title": "PREORDER: Pokemon TCG Mega Evolutions - Flowing Fists Three Booster Blister",
+"url": "https://raptorgames.com/products/preorder-pokemon-tcg-mega-evolutions-flowing-fists-three-booster-blister",
+"category": "blister-multi",
+"lang": "EN",
+"type": "new",
+"new": 30.0,
+"available": true
+},
+{
+"time": "2026-12-24T20:25+10:00",
+"store": "raptor",
+"key": "etb|Mega Evolution",
+"title": "PREORDER: Pokemon TCG Mega Evolutions - Flowing Fists Elite Trainer Box",
+"url": "https://raptorgames.com/products/preorder-pokemon-tcg-mega-evolutions-flowing-fists-elite-trainer-box",
+"category": "etb",
+"lang": "EN",
+"type": "new",
+"new": 100.0,
+"available": false
+},
+{
+"time": "2026-12-24T20:25+10:00",
+"store": "raptor",
+"key": "box|Mega Evolution",
+"title": "PREORDER: Pokemon TCG Mega Evolutions - Flowing Fists Booster Box",
+"url": "https://raptorgames.com/products/preorder-pokemon-tcg-mega-evolutions-flowing-fists-booster-box",
+"category": "box",
+"lang": "EN",
+"type": "new",
+"new": 290.0,
+"available": true
+},
+{
+"time": "2026-12-24T20:25+10:00",
+"store": "raptor",
+"key": "other|pokemon tcg 25th anniversary collectors chest tin lunch box",
+"title": "Pokemon TCG:  25th Anniversary Collectors Chest Tin (Lunch Box)",
+"url": "https://raptorgames.com/products/pokemon-tcg-25th-anniversary-collectors-chest-tin-lunch-box",
+"category": "other",
+"lang": "EN",
+"type": "new",
+"new": 250.0,
+"available": true
+},
+{
+"time": "2026-12-24T20:25+10:00",
+"store": "raptor",
+"key": "etb|Celebrations Elite Trainer Box",
+"title": "Pokemon TCG:  25th Anniversary Celebrations Elite Trainer Box",
+"url": "https://raptorgames.com/products/pokemon-tcg-25th-anniversary-celebrations-elite-trainer-box",
+"category": "etb",
+"lang": "EN",
+"type": "new",
+"new": 500.0,
+"available": true
+},
+{
+"time": "2026-12-24T20:25+10:00",
+"store": "raptor",
+"key": "other|Unova Heavy Hitters Premium Collection",
+"title": "Pokemon TCG: Unova Heavy Hitters Premium Collection",
+"url": "https://raptorgames.com/products/pokemon-tcg-unova-heavy-hitters-premium-collection",
+"category": "other",
+"lang": "EN",
+"type": "in-stock",
+"new": 150.0
+},
+{
+"time": "2026-12-24T20:25+10:00",
+"store": "raptor",
+"key": "other|Celebrations Ultra-Premium Collection",
+"title": "Pokemon TCG:  25th Anniversary Celebrations Ultra-Premium Collection Box",
+"url": "https://raptorgames.com/products/pokemon-tcg-25th-anniversary-celebrations-ultra-premium-collection-box",
+"category": "other",
+"lang": "EN",
+"type": "in-stock",
+"new": 1800.0
+},
+{
+"time": "2026-12-24T20:25+10:00",
+"store": "raptor",
+"key": "other|pokemon tcg 2025 world championships deck - jose cruz galindo-resendiz pult bomb",
+"title": "Pokemon TCG: 2025 World Championships Deck - Jose Cruz Galindo-Resendiz (Pult Bomb)",
+"url": "https://raptorgames.com/products/pokemon-tcg-2025-world-championships-deck-jose-cruz-galindo-resendiz-pult-bomb",
+"category": "other",
+"lang": "EN",
+"type": "sold-out",
+"old": 40.0
+},
 {
 "time": "2026-12-24T11:29+10:00",
 "store": "misty",
@@ -6548,65 +6677,6 @@
 "lang": "EN",
 "type": "removed",
 "old": 10.0
-},
-{
-"time": "2026-11-24T15:20+10:00",
-"store": "misty",
-"key": "box|Chilling Reign",
-"title": "Chilling Reign Booster Box",
-"url": "https://mistyscollectables.com.au/sealed/product/chilling-reign-booster-box",
-"category": "box",
-"lang": "EN",
-"type": "price-up",
-"old": 752.74,
-"new": 754.59
-},
-{
-"time": "2026-11-24T15:20+10:00",
-"store": "misty",
-"key": "box|Scarlet & Violet",
-"title": "Scarlet & Violet Booster Box",
-"url": "https://mistyscollectables.com.au/sealed/product/scarlet-violet-booster-box-sv1-s2",
-"category": "box",
-"lang": "EN",
-"type": "price-down",
-"old": 485.17,
-"new": 484.64
-},
-{
-"time": "2026-11-24T15:20+10:00",
-"store": "misty",
-"key": "box|Temporal Forces",
-"title": "Temporal Forces Booster Box",
-"url": "https://mistyscollectables.com.au/sealed/product/temporal-forces-booster-box",
-"category": "box",
-"lang": "EN",
-"type": "price-up",
-"old": 532.76,
-"new": 532.82
-},
-{
-"time": "2026-11-24T15:20+10:00",
-"store": "sidequest",
-"key": "etb|Fusion Strike",
-"title": "Fusion Strike Elite Trainer Box & 6 Bonus Cards (Sam's Club) [Miscellaneous Cards & Products]",
-"url": "https://sidequestcards.com.au/products/fusion-strike-elite-trainer-box-6-bonus-cards-sams-club-miscellaneous-cards-products",
-"category": "etb",
-"lang": "EN",
-"type": "price-down",
-"old": 870.1,
-"new": 733.6
-},
-{
-"time": "2026-11-24T15:20+10:00",
-"store": "everson",
-"key": "box|Mega Evolution",
-"title": "Pokémon TCG: Mega Evolution - Flowing Fists Booster Box",
-"url": "https://eetcg.com.au/products/pokemon-tcg-mega-evolution-flowing-fists-booster",
-"category": "box",
-"lang": "EN",
-"type": "sold-out",
-"old": 320.0
 }
 ]
 }
