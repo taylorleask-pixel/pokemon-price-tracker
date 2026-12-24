@@ -1,6 +1,87 @@
 {
-"updated": "2026-12-23T20:01+10:00",
+"updated": "2026-12-24T11:29+10:00",
 "events": [
+{
+"time": "2026-12-24T11:29+10:00",
+"store": "misty",
+"key": "etb|Prismatic Evolutions",
+"title": "Prismatic Evolutions Elite Trainer Box",
+"url": "https://mistyscollectables.com.au/sealed/product/prismatic-evolutions-elite-trainer-box",
+"category": "etb",
+"lang": "EN",
+"type": "sold-out",
+"old": 290.0
+},
+{
+"time": "2026-12-24T11:29+10:00",
+"store": "evo",
+"key": "JP|box|pokemon dream league japanese booster box",
+"title": "Pokemon | Dream League Japanese Booster Box",
+"url": "https://www.evogames.com.au/product/pokemon-dream-league-japanese-booster-box/5H6KQFBZAPC2CJH3IWRZOZNL",
+"category": "box",
+"lang": "JP",
+"type": "new",
+"new": 1100.0,
+"available": true
+},
+{
+"time": "2026-12-24T11:29+10:00",
+"store": "evo",
+"key": "JP|box|pokemon eevee heroes japanese booster box",
+"title": "Pokemon | Eevee Heroes Japanese Booster Box",
+"url": "https://www.evogames.com.au/product/pokemon-eevee-heroes-japanese-booster-box/HCML4QPASQOIUMVANXZGY72X",
+"category": "box",
+"lang": "JP",
+"type": "new",
+"new": 1025.0,
+"available": true
+},
+{
+"time": "2026-12-24T11:29+10:00",
+"store": "evo",
+"key": "pack|Hidden Fates",
+"title": "Pokemon | Hidden Fates Booster Pack",
+"url": "https://www.evogames.com.au/product/pokemon-hidden-fates-booster-pack/M25TTQR52U5XXBFP3RH4MPYE",
+"category": "pack",
+"lang": "EN",
+"type": "new",
+"new": 80.0,
+"available": true
+},
+{
+"time": "2026-12-24T11:29+10:00",
+"store": "sidequest",
+"key": "etb|Fusion Strike",
+"title": "Fusion Strike Elite Trainer Box & 6 Bonus Cards (Sam's Club) [Miscellaneous Cards & Products]",
+"url": "https://sidequestcards.com.au/products/fusion-strike-elite-trainer-box-6-bonus-cards-sams-club-miscellaneous-cards-products",
+"category": "etb",
+"lang": "EN",
+"type": "price-down",
+"old": 591.8,
+"new": 538.0
+},
+{
+"time": "2026-12-24T11:29+10:00",
+"store": "raptor",
+"key": "pack|Black Bolt",
+"title": "SV Black Bolt | Pokemon Booster Pack",
+"url": "https://raptorgames.com/products/sv-black-bolt-pokemon-booster-pack",
+"category": "pack",
+"lang": "EN",
+"type": "sold-out",
+"old": 16.0
+},
+{
+"time": "2026-12-24T11:29+10:00",
+"store": "evo",
+"key": "JP|pack|pokemon tcg mega dream ex booster pack",
+"title": "Pokemon TCG Mega Dream EX Booster Pack",
+"url": "https://www.evogames.com.au/product/pokemon-tcg-mega-dream-ex-booster-pack/LVVQACF5RHNBXUNUCDWND5SR",
+"category": "pack",
+"lang": "JP",
+"type": "removed",
+"old": 20.0
+},
 {
 "time": "2026-12-23T20:01+10:00",
 "store": "misty",
@@ -6526,85 +6607,6 @@
 "lang": "EN",
 "type": "sold-out",
 "old": 320.0
-},
-{
-"time": "2026-11-23T22:44+10:00",
-"store": "raptor",
-"key": "etb|30th Celebration",
-"title": "Pokemon TCG: 30th Celebration Elite Trainer Box",
-"url": "https://raptorgames.com/products/pokemon-tcg-30th-celebration-elite-trainer-box",
-"category": "etb",
-"lang": "EN",
-"type": "in-stock",
-"new": 250.0
-},
-{
-"time": "2026-11-23T22:44+10:00",
-"store": "raptor",
-"key": "etb|30th Celebration",
-"title": "Pokemon TCG: 30th Celebration Elite Trainer Box",
-"url": "https://raptorgames.com/products/pokemon-tcg-30th-celebration-elite-trainer-box",
-"category": "etb",
-"lang": "EN",
-"type": "price-up",
-"old": 150.0,
-"new": 250.0
-},
-{
-"time": "2026-11-23T22:44+10:00",
-"store": "raptor",
-"key": "pack|Chaos Rising",
-"title": "Pokemon TCG: Mega Evolution Chaos Rising Booster Pack",
-"url": "https://raptorgames.com/products/pokemon-tcg-mega-evolution-chaos-rising-booster-pack",
-"category": "pack",
-"lang": "EN",
-"type": "in-stock",
-"new": 12.0
-},
-{
-"time": "2026-11-23T22:44+10:00",
-"store": "raptor",
-"key": "other|pokemon tcg mega lucario ex league battle deck",
-"title": "Pokemon TCG: Mega Lucario ex League Battle Deck",
-"url": "https://raptorgames.com/products/pokemon-tcg-mega-lucario-ex-league-battle-deck",
-"category": "other",
-"lang": "EN",
-"type": "sold-out",
-"old": 55.0
-},
-{
-"time": "2026-11-23T22:44+10:00",
-"store": "everson",
-"key": "box|Mega Evolution",
-"title": "Pokémon TCG: Mega Evolution - Flowing Fists Booster Box",
-"url": "https://eetcg.com.au/products/pokemon-tcg-mega-evolution-flowing-fists-booster",
-"category": "box",
-"lang": "EN",
-"type": "in-stock",
-"new": 320.0
-},
-{
-"time": "2026-11-23T22:44+10:00",
-"store": "everson",
-"key": "bundle|Mega Evolution",
-"title": "Pokémon TCG: Mega Evolution - Flowing Fists Booster Bundle",
-"url": "https://eetcg.com.au/products/pokemon-tcg-mega-evolution-flowing-fists-booster-bundle",
-"category": "bundle",
-"lang": "EN",
-"type": "new",
-"new": 55.0,
-"available": false
-},
-{
-"time": "2026-11-23T22:44+10:00",
-"store": "evo",
-"key": "pack|Scarlet & Violet",
-"title": "Pokémon TCG: Scarlet & Violet Booster Pack",
-"url": "https://www.evogames.com.au/product/pok-mon-tcg-scarlet-violet-booster-pack/359",
-"category": "pack",
-"lang": "EN",
-"type": "removed",
-"old": 20.0
 }
 ]
 }

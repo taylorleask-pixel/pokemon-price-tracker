@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T20:01+10:00",
+"updated": "2026-12-24T11:29+10:00",
 "listings": [
 {
 "store": "misty",
@@ -715,26 +715,6 @@
 "skip": null,
 "first_seen": "2026-12-04T20:40+10:00",
 "changed": "2026-12-16T01:26+10:00"
-},
-{
-"store": "misty",
-"title": "Prismatic Evolutions Elite Trainer Box",
-"price": 290.0,
-"available": true,
-"url": "https://mistyscollectables.com.au/sealed/product/prismatic-evolutions-elite-trainer-box",
-"image": "https://images.scrydex.com/pokemon/sv8pt5-s4/large",
-"lang": "EN",
-"auto_packs": null,
-"variant": null,
-"category": "etb",
-"set": "Prismatic Evolutions",
-"year": 2025,
-"product": null,
-"packs": 9,
-"key": "etb|Prismatic Evolutions",
-"skip": null,
-"first_seen": null,
-"changed": null
 },
 {
 "store": "misty",
@@ -4956,8 +4936,8 @@
 "title": "EX Trainer Kit - Latias & Latios",
 "price": null,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-latias-latios-tk1b-s1",
-"image": "https://images.scrydex.com/pokemon/tk1b-s1/large",
+"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-latias-latios",
+"image": "https://images.scrydex.com/pokemon/tk1a-s1/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -4976,8 +4956,8 @@
 "title": "EX Trainer Kit - Latias & Latios",
 "price": null,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-latias-latios",
-"image": "https://images.scrydex.com/pokemon/tk1a-s1/large",
+"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-latias-latios-tk1b-s1",
+"image": "https://images.scrydex.com/pokemon/tk1b-s1/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -12808,6 +12788,26 @@
 },
 {
 "store": "misty",
+"title": "Prismatic Evolutions Elite Trainer Box",
+"price": 290.0,
+"available": false,
+"url": "https://mistyscollectables.com.au/sealed/product/prismatic-evolutions-elite-trainer-box",
+"image": "https://images.scrydex.com/pokemon/sv8pt5-s4/large",
+"lang": "EN",
+"auto_packs": null,
+"variant": null,
+"category": "etb",
+"set": "Prismatic Evolutions",
+"year": 2025,
+"product": null,
+"packs": 9,
+"key": "etb|Prismatic Evolutions",
+"skip": null,
+"first_seen": null,
+"changed": "2026-12-24T11:29+10:00"
+},
+{
+"store": "misty",
 "title": "Prismatic Evolutions Poster Collection",
 "price": 85.0,
 "available": false,
@@ -16036,8 +16036,8 @@
 "title": "XY 3-Pack Blister with Groudon Pin · (not mint, see photo)",
 "price": 1000.0,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-with-groudon-pin-2",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubzqyr15xk2ah7qyzvs1dpa/art-e67e3f94.png",
+"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-with-groudon-pin",
+"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubzpg3n5xjuah7qrjl1jb8r/art-7be46e5a.png",
 "lang": "EN",
 "auto_packs": [
 {
@@ -16061,8 +16061,8 @@
 "title": "XY 3-Pack Blister with Groudon Pin · (not mint, see photo)",
 "price": 1000.0,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-with-groudon-pin",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubzpg3n5xjuah7qrjl1jb8r/art-7be46e5a.png",
+"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-with-groudon-pin-2",
+"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubzqyr15xk2ah7qyzvs1dpa/art-e67e3f94.png",
 "lang": "EN",
 "auto_packs": [
 {
@@ -16743,6 +16743,26 @@
 },
 {
 "store": "evo",
+"title": "Pokemon | Dream League Japanese Booster Box",
+"price": 1100.0,
+"available": true,
+"url": "https://www.evogames.com.au/product/pokemon-dream-league-japanese-booster-box/5H6KQFBZAPC2CJH3IWRZOZNL",
+"image": "https://145776091.cdn6.editmysite.com/uploads/1/4/5/7/145776091/5T4XWWAVRNUG5UJWKAFL5VEZ.jpeg",
+"lang": "JP",
+"auto_packs": null,
+"variant": null,
+"category": "box",
+"set": null,
+"year": null,
+"product": null,
+"packs": 36,
+"key": "JP|box|pokemon dream league japanese booster box",
+"skip": null,
+"first_seen": "2026-12-24T11:29+10:00",
+"changed": "2026-12-24T11:29+10:00"
+},
+{
+"store": "evo",
 "title": "Pokemon TCG | Chasing Glory Together Chinese Booster Pack",
 "price": 6.0,
 "available": true,
@@ -16903,6 +16923,26 @@
 },
 {
 "store": "evo",
+"title": "Pokemon | Eevee Heroes Japanese Booster Box",
+"price": 1025.0,
+"available": true,
+"url": "https://www.evogames.com.au/product/pokemon-eevee-heroes-japanese-booster-box/HCML4QPASQOIUMVANXZGY72X",
+"image": "https://145776091.cdn6.editmysite.com/uploads/1/4/5/7/145776091/FQSALFVR2GI4AYVWDG6UZEC4.jpeg",
+"lang": "JP",
+"auto_packs": null,
+"variant": null,
+"category": "box",
+"set": null,
+"year": null,
+"product": null,
+"packs": 36,
+"key": "JP|box|pokemon eevee heroes japanese booster box",
+"skip": null,
+"first_seen": "2026-12-24T11:29+10:00",
+"changed": "2026-12-24T11:29+10:00"
+},
+{
+"store": "evo",
 "title": "Pokemon | Black Bolt Korean Booster Box",
 "price": 140.0,
 "available": true,
@@ -16963,23 +17003,23 @@
 },
 {
 "store": "evo",
-"title": "Pokemon TCG Mega Dream EX Booster Pack",
-"price": 20.0,
+"title": "Pokemon | Hidden Fates Booster Pack",
+"price": 80.0,
 "available": true,
-"url": "https://www.evogames.com.au/product/pokemon-tcg-mega-dream-ex-booster-pack/LVVQACF5RHNBXUNUCDWND5SR",
-"image": "https://145776091.cdn6.editmysite.com/uploads/1/4/5/7/145776091/6XVLPCHNLBE75OBYSH6JFRC6.png",
-"lang": "JP",
+"url": "https://www.evogames.com.au/product/pokemon-hidden-fates-booster-pack/M25TTQR52U5XXBFP3RH4MPYE",
+"image": "https://145776091.cdn6.editmysite.com/uploads/1/4/5/7/145776091/VH3YIKNYUPKIZIDABYEWEZYR.jpeg",
+"lang": "EN",
 "auto_packs": null,
 "variant": null,
 "category": "pack",
-"set": null,
-"year": null,
+"set": "Hidden Fates",
+"year": 2019,
 "product": null,
 "packs": 1,
-"key": "JP|pack|pokemon tcg mega dream ex booster pack",
+"key": "pack|Hidden Fates",
 "skip": null,
-"first_seen": "2026-11-06T21:58+10:00",
-"changed": "2026-11-06T21:58+10:00"
+"first_seen": "2026-12-24T11:29+10:00",
+"changed": "2026-12-24T11:29+10:00"
 },
 {
 "store": "evo",
@@ -19369,7 +19409,7 @@
 {
 "store": "sidequest",
 "title": "Fusion Strike Elite Trainer Box & 6 Bonus Cards (Sam's Club) [Miscellaneous Cards & Products]",
-"price": 591.8,
+"price": 538.0,
 "available": false,
 "url": "https://sidequestcards.com.au/products/fusion-strike-elite-trainer-box-6-bonus-cards-sams-club-miscellaneous-cards-products",
 "image": "https://cdn.shopify.com/s/files/1/0734/1781/8190/files/673a5c23-8c43-4c7d-81f1-932eb26ab7e9.jpg?v=1780062987",
@@ -19384,7 +19424,7 @@
 "key": "etb|Fusion Strike",
 "skip": null,
 "first_seen": null,
-"changed": "2026-12-23T11:25+10:00"
+"changed": "2026-12-24T11:29+10:00"
 },
 {
 "store": "sidequest",
@@ -23010,7 +23050,7 @@
 "store": "raptor",
 "title": "SV Black Bolt | Pokemon Booster Pack",
 "price": 16.0,
-"available": true,
+"available": false,
 "url": "https://raptorgames.com/products/sv-black-bolt-pokemon-booster-pack",
 "image": "https://cdn.shopify.com/s/files/1/0602/7021/5324/files/original_333f481b-0249-45ee-acbb-fcf6b7a8dd13.jpg?v=1758847899",
 "lang": "EN",
@@ -23024,7 +23064,7 @@
 "key": "pack|Black Bolt",
 "skip": null,
 "first_seen": null,
-"changed": "2026-12-17T19:52+10:00"
+"changed": "2026-12-24T11:29+10:00"
 },
 {
 "store": "raptor",
