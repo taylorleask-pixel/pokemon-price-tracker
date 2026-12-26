@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T11:12+10:00",
+"updated": "2026-12-26T20:00+10:00",
 "listings": [
 {
 "store": "misty",
@@ -572,26 +572,6 @@
 "product": null,
 "packs": 216,
 "key": "case|Perfect Order",
-"skip": null,
-"first_seen": null,
-"changed": null
-},
-{
-"store": "misty",
-"title": "Perfect Order Elite Trainer Box",
-"price": 115.0,
-"available": true,
-"url": "https://mistyscollectables.com.au/sealed/product/perfect-order-elite-trainer-box",
-"image": "https://images.scrydex.com/pokemon/me3-s7/large",
-"lang": "EN",
-"auto_packs": null,
-"variant": null,
-"category": "etb",
-"set": "Perfect Order",
-"year": 2026,
-"product": null,
-"packs": 9,
-"key": "etb|Perfect Order",
 "skip": null,
 "first_seen": null,
 "changed": null
@@ -10403,6 +10383,26 @@
 },
 {
 "store": "misty",
+"title": "Perfect Order Elite Trainer Box",
+"price": 115.0,
+"available": false,
+"url": "https://mistyscollectables.com.au/sealed/product/perfect-order-elite-trainer-box",
+"image": "https://images.scrydex.com/pokemon/me3-s7/large",
+"lang": "EN",
+"auto_packs": null,
+"variant": null,
+"category": "etb",
+"set": "Perfect Order",
+"year": 2026,
+"product": null,
+"packs": 9,
+"key": "etb|Perfect Order",
+"skip": null,
+"first_seen": null,
+"changed": "2026-12-26T20:00+10:00"
+},
+{
+"store": "misty",
 "title": "Phantasmal Flames Booster Pack",
 "price": 20.04,
 "available": false,
@@ -16823,26 +16823,6 @@
 },
 {
 "store": "evo",
-"title": "Pokemon | Battle Partners Korean Booster Box",
-"price": 105.0,
-"available": true,
-"url": "https://www.evogames.com.au/product/pokemon-battle-partners-korean-booster-box/7MKU7MD5SPMKVBJ5VTSQXFXL",
-"image": "https://145776091.cdn6.editmysite.com/uploads/1/4/5/7/145776091/X4TTSVESRU2VCXTERQOX5ISM.jpeg",
-"lang": "KOR",
-"auto_packs": null,
-"variant": null,
-"category": "box",
-"set": null,
-"year": null,
-"product": null,
-"packs": 36,
-"key": "KOR|box|pokemon battle partners korean booster box",
-"skip": null,
-"first_seen": "2026-12-17T19:52+10:00",
-"changed": "2026-12-17T19:52+10:00"
-},
-{
-"store": "evo",
 "title": "Pokemon | White Flare Korean Booster Box",
 "price": 135.0,
 "available": true,
@@ -19915,7 +19895,7 @@
 "store": "raptor",
 "title": "Pokemon TCG: Unova Heavy Hitters Premium Collection",
 "price": 150.0,
-"available": true,
+"available": false,
 "url": "https://raptorgames.com/products/pokemon-tcg-unova-heavy-hitters-premium-collection",
 "image": "https://cdn.shopify.com/s/files/1/0602/7021/5324/files/110265881-1.avif?v=1793062224",
 "lang": "EN",
@@ -19929,7 +19909,7 @@
 "key": "other|Unova Heavy Hitters Premium Collection",
 "skip": null,
 "first_seen": "2026-12-14T10:55+10:00",
-"changed": "2026-12-24T20:25+10:00"
+"changed": "2026-12-26T20:00+10:00"
 },
 {
 "store": "raptor",

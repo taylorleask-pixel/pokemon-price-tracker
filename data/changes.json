@@ -1,6 +1,39 @@
 {
-"updated": "2026-12-26T11:12+10:00",
+"updated": "2026-12-26T20:00+10:00",
 "events": [
+{
+"time": "2026-12-26T20:00+10:00",
+"store": "misty",
+"key": "etb|Perfect Order",
+"title": "Perfect Order Elite Trainer Box",
+"url": "https://mistyscollectables.com.au/sealed/product/perfect-order-elite-trainer-box",
+"category": "etb",
+"lang": "EN",
+"type": "sold-out",
+"old": 115.0
+},
+{
+"time": "2026-12-26T20:00+10:00",
+"store": "raptor",
+"key": "other|Unova Heavy Hitters Premium Collection",
+"title": "Pokemon TCG: Unova Heavy Hitters Premium Collection",
+"url": "https://raptorgames.com/products/pokemon-tcg-unova-heavy-hitters-premium-collection",
+"category": "other",
+"lang": "EN",
+"type": "sold-out",
+"old": 150.0
+},
+{
+"time": "2026-12-26T20:00+10:00",
+"store": "evo",
+"key": "KOR|box|pokemon battle partners korean booster box",
+"title": "Pokemon | Battle Partners Korean Booster Box",
+"url": "https://www.evogames.com.au/product/pokemon-battle-partners-korean-booster-box/7MKU7MD5SPMKVBJ5VTSQXFXL",
+"category": "box",
+"lang": "KOR",
+"type": "removed",
+"old": 105.0
+},
 {
 "time": "2026-12-26T11:12+10:00",
 "store": "eden",
@@ -6520,42 +6553,6 @@
 "lang": "KOR",
 "type": "removed",
 "old": 125.0
-},
-{
-"time": "2026-11-26T13:35+10:00",
-"store": "misty",
-"key": "box|Chilling Reign",
-"title": "Chilling Reign Booster Box",
-"url": "https://mistyscollectables.com.au/sealed/product/chilling-reign-booster-box",
-"category": "box",
-"lang": "EN",
-"type": "price-up",
-"old": 754.59,
-"new": 754.85
-},
-{
-"time": "2026-11-26T13:35+10:00",
-"store": "misty",
-"key": "box|Scarlet & Violet",
-"title": "Scarlet & Violet Booster Box",
-"url": "https://mistyscollectables.com.au/sealed/product/scarlet-violet-booster-box-sv1-s2",
-"category": "box",
-"lang": "EN",
-"type": "price-down",
-"old": 484.64,
-"new": 482.86
-},
-{
-"time": "2026-11-26T13:35+10:00",
-"store": "misty",
-"key": "box|Temporal Forces",
-"title": "Temporal Forces Booster Box",
-"url": "https://mistyscollectables.com.au/sealed/product/temporal-forces-booster-box",
-"category": "box",
-"lang": "EN",
-"type": "price-down",
-"old": 532.82,
-"new": 532.63
 }
 ]
 }
