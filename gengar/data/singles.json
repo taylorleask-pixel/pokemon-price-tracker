@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T10:40+10:00",
+"updated": "2026-12-26T19:08+10:00",
 "listings": [
 {
 "store": "evo-flinders",
@@ -106,7 +106,7 @@
 "title": "Mega Gengar ex 056/094 (ME02: Phantasmal Flames) - Holofoil",
 "condition": "NM",
 "price": 5.5,
-"available": true,
+"available": false,
 "url": "https://www.evogamesorion.com.au/products/mega-gengar-ex-056-094-me02-phantasmal-flames-holofoil?variant=48598977904861"
 },
 {
@@ -358,7 +358,7 @@
 "title": "Pikachu ex 150/128 (ME: 30th Celebration) - Holofoil",
 "condition": "NM",
 "price": 62.5,
-"available": true,
+"available": false,
 "url": "https://www.evogamesorion.com.au/products/pikachu-ex-150-128-me-30th-celebration-holofoil?variant=50218034987229"
 },
 {
@@ -405,15 +405,6 @@
 "price": 3.0,
 "available": true,
 "url": "https://mintcollectables.com.au/products/mega-gengar-ex-056-094-me02-phantasmal-flames-holofoil-1?variant=57638710771876"
-},
-{
-"store": "mint",
-"card": 112,
-"title": "Gengar 050/088 (ME03: Perfect Order) - Holofoil",
-"condition": "NM",
-"price": 1.0,
-"available": true,
-"url": "https://mintcollectables.com.au/products/gengar-050-088-me03-perfect-order-holofoil?variant=57613383434404"
 },
 {
 "store": "mint",
@@ -846,6 +837,15 @@
 "price": 271.5,
 "available": false,
 "url": "https://mintcollectables.com.au/products/m-gengar-ex-35-119-xy-phantom-forces-holofoil?variant=51407028060324"
+},
+{
+"store": "mint",
+"card": 112,
+"title": "Gengar 050/088 (ME03: Perfect Order) - Holofoil",
+"condition": "NM",
+"price": 1.0,
+"available": false,
+"url": "https://mintcollectables.com.au/products/gengar-050-088-me03-perfect-order-holofoil?variant=57613383434404"
 },
 {
 "store": "mint",
@@ -2480,7 +2480,7 @@
 "card": 88,
 "title": "Gengar (Prime) 094/102 - Holofoil ME 30th Celebration Classic Collection - Classic Collection",
 "condition": "Near Mint",
-"price": 75.0,
+"price": 78.5,
 "available": false,
 "url": "https://www.cardhouse.com.au/products/gengar-prime-094-102-holofoil-me-30th-celebration-classic-collection-classic-collection?variant=46206845911231"
 },
@@ -2489,7 +2489,7 @@
 "card": 115,
 "title": "Greavard (214/198) [Scarlet & Violet: Base Set]",
 "condition": "Near Mint Holofoil",
-"price": 39.0,
+"price": 39.5,
 "available": false,
 "url": "https://www.cardhouse.com.au/products/greavard-214-198-scarlet-violet-base-set?variant=42397491167423"
 },
@@ -2561,7 +2561,7 @@
 "card": 39,
 "title": "Gengar EX (34/119) [XY: Phantom Forces]",
 "condition": "Near Mint Holofoil",
-"price": 172.0,
+"price": 172.5,
 "available": false,
 "url": "https://www.cardhouse.com.au/products/gengar-ex-34-119-xy-phantom-forces?variant=42392775557311"
 },
@@ -2660,7 +2660,7 @@
 "card": 87,
 "title": "Gengar ex 154/128 - Holofoil ME 30th Celebration - Special Illustration Rare",
 "condition": "Near Mint",
-"price": 104.5,
+"price": 108.5,
 "available": false,
 "url": "https://www.cardhouse.com.au/products/gengar-ex-154-128-holofoil-me-30th-celebration-special-illustration-rare?variant=67862176792767"
 },
@@ -3021,37 +3021,37 @@
 "ok": true,
 "count": 7,
 "cards": 7,
-"checked": "2026-12-26T10:40+10:00"
+"checked": "2026-12-26T19:08+10:00"
 },
 "evo-orion": {
 "ok": true,
 "count": 34,
 "cards": 34,
-"checked": "2026-12-26T10:40+10:00"
+"checked": "2026-12-26T19:08+10:00"
 },
 "mint": {
 "ok": true,
 "count": 100,
 "cards": 53,
-"checked": "2026-12-26T10:40+10:00"
+"checked": "2026-12-26T19:08+10:00"
 },
 "misty": {
 "ok": true,
 "count": 89,
 "cards": 89,
-"checked": "2026-12-26T10:40+10:00"
+"checked": "2026-12-26T19:08+10:00"
 },
 "raptor": {
 "ok": true,
 "count": 30,
 "cards": 22,
-"checked": "2026-12-26T10:40+10:00"
+"checked": "2026-12-26T19:08+10:00"
 },
 "card-house": {
 "ok": true,
 "count": 65,
 "cards": 65,
-"checked": "2026-12-26T10:40+10:00"
+"checked": "2026-12-26T19:08+10:00"
 }
 }
 }
