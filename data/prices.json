@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T20:35+10:00",
+"updated": "2026-12-26T11:12+10:00",
 "listings": [
 {
 "store": "misty",
@@ -4936,8 +4936,8 @@
 "title": "EX Trainer Kit - Latias & Latios",
 "price": null,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-latias-latios",
-"image": "https://images.scrydex.com/pokemon/tk1a-s1/large",
+"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-latias-latios-tk1b-s1",
+"image": "https://images.scrydex.com/pokemon/tk1b-s1/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -4956,8 +4956,8 @@
 "title": "EX Trainer Kit - Latias & Latios",
 "price": null,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-latias-latios-tk1b-s1",
-"image": "https://images.scrydex.com/pokemon/tk1b-s1/large",
+"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-latias-latios",
+"image": "https://images.scrydex.com/pokemon/tk1a-s1/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -4976,8 +4976,8 @@
 "title": "EX Trainer Kit 2 - Plusle & Minun",
 "price": null,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-2-plusle-minun",
-"image": "https://images.scrydex.com/pokemon/tk2a-s1/large",
+"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-2-plusle-minun-tk2b-s1",
+"image": "https://images.scrydex.com/pokemon/tk2b-s1/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -4996,8 +4996,8 @@
 "title": "EX Trainer Kit 2 - Plusle & Minun",
 "price": null,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-2-plusle-minun-tk2b-s1",
-"image": "https://images.scrydex.com/pokemon/tk2b-s1/large",
+"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-2-plusle-minun",
+"image": "https://images.scrydex.com/pokemon/tk2a-s1/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -5684,26 +5684,6 @@
 {
 "store": "misty",
 "title": "Fusion Strike Build & Battle Stadium",
-"price": 474.74,
-"available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/fusion-strike-build-battle-stadium-swsh8-s8",
-"image": "https://images.scrydex.com/pokemon/swsh8-s8/large",
-"lang": "EN",
-"auto_packs": null,
-"variant": null,
-"category": "other",
-"set": "Fusion Strike",
-"year": 2021,
-"product": "Fusion Strike Build & Battle Stadium",
-"packs": 12,
-"key": "other|Fusion Strike Build & Battle Stadium",
-"skip": null,
-"first_seen": null,
-"changed": null
-},
-{
-"store": "misty",
-"title": "Fusion Strike Build & Battle Stadium",
 "price": 449.0,
 "available": false,
 "url": "https://mistyscollectables.com.au/sealed/product/fusion-strike-build-battle-stadium",
@@ -5720,6 +5700,26 @@
 "skip": null,
 "first_seen": null,
 "changed": "2026-11-19T21:41+10:00"
+},
+{
+"store": "misty",
+"title": "Fusion Strike Build & Battle Stadium",
+"price": 474.74,
+"available": false,
+"url": "https://mistyscollectables.com.au/sealed/product/fusion-strike-build-battle-stadium-swsh8-s8",
+"image": "https://images.scrydex.com/pokemon/swsh8-s8/large",
+"lang": "EN",
+"auto_packs": null,
+"variant": null,
+"category": "other",
+"set": "Fusion Strike",
+"year": 2021,
+"product": "Fusion Strike Build & Battle Stadium",
+"packs": 12,
+"key": "other|Fusion Strike Build & Battle Stadium",
+"skip": null,
+"first_seen": null,
+"changed": null
 },
 {
 "store": "misty",
@@ -17223,31 +17223,6 @@
 },
 {
 "store": "evo",
-"title": "Pokémon TCG: Ascended Heroes Mini Tin",
-"price": 55.0,
-"available": true,
-"url": "https://www.evogames.com.au/product/pok-mon-tcg-ascended-heroes-mini-tin/SHL2IY5TI3EGEFFBBBGV2ZP2",
-"image": "https://145776091.cdn6.editmysite.com/uploads/1/4/5/7/145776091/77XM3P6LEOX3GBFKMBY6EYCC.jpeg",
-"lang": "EN",
-"auto_packs": [
-{
-"set": "Ascended Heroes",
-"qty": 2
-}
-],
-"variant": null,
-"category": "other",
-"set": "Ascended Heroes",
-"year": 2026,
-"product": null,
-"packs": 2,
-"key": "other|pokemon tcg ascended heroes mini tin",
-"skip": null,
-"first_seen": "2026-12-22T20:16+10:00",
-"changed": "2026-12-22T20:16+10:00"
-},
-{
-"store": "evo",
 "title": "Pokémon TCG Deck Crafter’s Collection",
 "price": 20.0,
 "available": true,
@@ -17425,6 +17400,26 @@
 "skip": null,
 "first_seen": "2026-11-06T21:58+10:00",
 "changed": "2026-11-06T21:58+10:00"
+},
+{
+"store": "eden",
+"title": "Pokemon TCG - Fusion Strike Pokemon Center Elite Trainer Box Copy",
+"price": 900.0,
+"available": true,
+"url": "https://www.edenhunter.com.au/product/pokemon-tcg-fusion-strike-pokemon-center-elite-trainer-box-copy/2COGIT5TB23EMHFZKQUJK3VP",
+"image": "https://140825015.cdn6.editmysite.com/uploads/1/4/0/8/140825015/52N54CZQEAKW2FIEOCXTXC7D.jpeg",
+"lang": "EN",
+"auto_packs": null,
+"variant": "Pokémon Center",
+"category": "etb",
+"set": "Fusion Strike",
+"year": 2021,
+"product": null,
+"packs": 10,
+"key": "etb|Fusion Strike|Pokémon Center",
+"skip": null,
+"first_seen": "2026-12-26T11:12+10:00",
+"changed": "2026-12-26T11:12+10:00"
 },
 {
 "store": "eden",
@@ -17770,6 +17765,26 @@
 "skip": null,
 "first_seen": null,
 "changed": null
+},
+{
+"store": "eden",
+"title": "Pokemon TCG - Fusion Strike Elite Trainer Box",
+"price": 550.0,
+"available": true,
+"url": "https://www.edenhunter.com.au/product/pokemon-tcg-fusion-strike-elite-trainer-box/GMMA3N5M6DXLAHJ5RICMDJN7",
+"image": "https://140825015.cdn6.editmysite.com/uploads/1/4/0/8/140825015/RO77DSGDZPHIPKIYNUP54SFX.jpeg",
+"lang": "EN",
+"auto_packs": null,
+"variant": null,
+"category": "etb",
+"set": "Fusion Strike",
+"year": 2021,
+"product": null,
+"packs": 8,
+"key": "etb|Fusion Strike",
+"skip": null,
+"first_seen": "2026-12-26T11:12+10:00",
+"changed": "2026-12-26T11:12+10:00"
 },
 {
 "store": "eden",
@@ -19449,7 +19464,7 @@
 {
 "store": "sidequest",
 "title": "Fusion Strike Elite Trainer Box & 6 Bonus Cards (Sam's Club) [Miscellaneous Cards & Products]",
-"price": 538.0,
+"price": 534.5,
 "available": false,
 "url": "https://sidequestcards.com.au/products/fusion-strike-elite-trainer-box-6-bonus-cards-sams-club-miscellaneous-cards-products",
 "image": "https://cdn.shopify.com/s/files/1/0734/1781/8190/files/673a5c23-8c43-4c7d-81f1-932eb26ab7e9.jpg?v=1780062987",
@@ -19464,7 +19479,7 @@
 "key": "etb|Fusion Strike",
 "skip": null,
 "first_seen": null,
-"changed": "2026-12-24T11:29+10:00"
+"changed": "2026-12-26T11:12+10:00"
 },
 {
 "store": "sidequest",
@@ -19655,7 +19670,7 @@
 "store": "raptor",
 "title": "Pokemon TCG:  25th Anniversary Collectors Chest Tin (Lunch Box)",
 "price": 250.0,
-"available": true,
+"available": false,
 "url": "https://raptorgames.com/products/pokemon-tcg-25th-anniversary-collectors-chest-tin-lunch-box",
 "image": "https://cdn.shopify.com/s/files/1/0602/7021/5324/files/s-l1600_4.webp?v=1798085600",
 "lang": "EN",
@@ -19669,7 +19684,7 @@
 "key": "other|pokemon tcg 25th anniversary collectors chest tin lunch box",
 "skip": null,
 "first_seen": "2026-12-24T20:25+10:00",
-"changed": "2026-12-24T20:25+10:00"
+"changed": "2026-12-26T11:12+10:00"
 },
 {
 "store": "raptor",
