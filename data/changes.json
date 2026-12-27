@@ -1,6 +1,83 @@
 {
-"updated": "2026-12-27T10:50+10:00",
+"updated": "2026-12-27T20:19+10:00",
 "events": [
+{
+"time": "2026-12-27T20:19+10:00",
+"store": "sidequest",
+"key": "SCH|other|30th Celebration ex Tin",
+"title": "(Simplified Chinese) Pokémon TCG 30th Anniversary Celebration - Umbreon Deluxe Deck Tin",
+"url": "https://sidequestcards.com.au/products/pokemon-30th-anniversary-umbreon-deluxe-deck-tin-chinese",
+"category": "other",
+"lang": "SCH",
+"type": "sold-out",
+"old": 65.0
+},
+{
+"time": "2026-12-27T20:19+10:00",
+"store": "raptor",
+"key": "pack|Delta Reign",
+"title": "Pokemon TCG: Mega Evolution Delta Reign Booster Pack",
+"url": "https://raptorgames.com/products/pokemon-tcg-mega-evolution-delta-reign-booster-pack",
+"category": "pack",
+"lang": "EN",
+"type": "in-stock",
+"new": 12.0
+},
+{
+"time": "2026-12-27T20:19+10:00",
+"store": "raptor",
+"key": "box|Delta Reign",
+"title": "Pokemon TCG: Mega Evolution Delta Reign Booster Box",
+"url": "https://raptorgames.com/products/pokemon-tcg-mega-evolution-delta-reign-booster-box",
+"category": "box",
+"lang": "EN",
+"type": "in-stock",
+"new": 360.0
+},
+{
+"time": "2026-12-27T20:19+10:00",
+"store": "raptor",
+"key": "other|pokemon tcg 30th celebration mini tin",
+"title": "Pokemon TCG: 30th Celebration Mini Tin",
+"url": "https://raptorgames.com/products/preorder-pokemon-tcg-30th-celebration-mini-tin",
+"category": "other",
+"lang": "EN",
+"type": "in-stock",
+"new": 60.0
+},
+{
+"time": "2026-12-27T20:19+10:00",
+"store": "raptor",
+"key": "pack|Black Bolt",
+"title": "SV Black Bolt | Pokemon Booster Pack",
+"url": "https://raptorgames.com/products/sv-black-bolt-pokemon-booster-pack",
+"category": "pack",
+"lang": "EN",
+"type": "in-stock",
+"new": 16.0
+},
+{
+"time": "2026-12-27T20:19+10:00",
+"store": "evo",
+"key": "etb|Shining Fates",
+"title": "POKÉMON TCG: Shining Fates Elite Trainer Box",
+"url": "https://www.evogames.com.au/product/pok-mon-tcg-shining-fates-elite-trainer-box/2565",
+"category": "etb",
+"lang": "EN",
+"type": "removed",
+"old": 230.0
+},
+{
+"time": "2026-12-27T20:19+10:00",
+"store": "evo",
+"key": "KOR|box|pokemon tcg paradise dragona korean booster box",
+"title": "POKEMON TCG: Paradise Dragona Korean Booster Box",
+"url": "https://www.evogames.com.au/product/pokemon-tcg-paradise-dragona-korean-booster-box/OXD433ZHF5GDWWN2NC3DXTES",
+"category": "box",
+"lang": "KOR",
+"type": "removed",
+"old": 95.0
+},
 {
 "time": "2026-12-27T10:50+10:00",
 "store": "sidequest",
@@ -6016,66 +6093,6 @@
 "lang": "KOR",
 "type": "removed",
 "old": 4.0
-},
-{
-"time": "2026-11-27T13:39+10:00",
-"store": "misty",
-"key": "box|Chilling Reign",
-"title": "Chilling Reign Booster Box",
-"url": "https://mistyscollectables.com.au/sealed/product/chilling-reign-booster-box",
-"category": "box",
-"lang": "EN",
-"type": "price-up",
-"old": 754.85,
-"new": 758.09
-},
-{
-"time": "2026-11-27T13:39+10:00",
-"store": "misty",
-"key": "box|Rebel Clash",
-"title": "Rebel Clash Booster Box",
-"url": "https://mistyscollectables.com.au/sealed/product/rebel-clash-booster-box",
-"category": "box",
-"lang": "EN",
-"type": "price-down",
-"old": 800.89,
-"new": 798.87
-},
-{
-"time": "2026-11-27T13:39+10:00",
-"store": "misty",
-"key": "box|Scarlet & Violet",
-"title": "Scarlet & Violet Booster Box",
-"url": "https://mistyscollectables.com.au/sealed/product/scarlet-violet-booster-box-sv1-s2",
-"category": "box",
-"lang": "EN",
-"type": "price-down",
-"old": 482.86,
-"new": 482.0
-},
-{
-"time": "2026-11-27T13:39+10:00",
-"store": "misty",
-"key": "box|Temporal Forces",
-"title": "Temporal Forces Booster Box",
-"url": "https://mistyscollectables.com.au/sealed/product/temporal-forces-booster-box",
-"category": "box",
-"lang": "EN",
-"type": "price-up",
-"old": 532.63,
-"new": 533.57
-},
-{
-"time": "2026-11-27T13:39+10:00",
-"store": "eden",
-"key": "KOR|pack|Team Rocket",
-"title": "Pokemon - Glory of Team Rocket Korean Booster Single",
-"url": "https://www.edenhunter.com.au/product/pokemon-glory-of-team-rocket-korean-booster-single/3LZT37AXZ2DGIP3JKPXGRG3C",
-"category": "pack",
-"lang": "KOR",
-"type": "new",
-"new": 5.0,
-"available": true
 }
 ]
 }

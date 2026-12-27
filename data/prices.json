@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T10:50+10:00",
+"updated": "2026-12-27T20:19+10:00",
 "listings": [
 {
 "store": "misty",
@@ -16583,26 +16583,6 @@
 },
 {
 "store": "evo",
-"title": "POKÉMON TCG: Shining Fates Elite Trainer Box",
-"price": 230.0,
-"available": true,
-"url": "https://www.evogames.com.au/product/pok-mon-tcg-shining-fates-elite-trainer-box/2565",
-"image": "https://145776091.cdn6.editmysite.com/uploads/1/4/5/7/145776091/CGQCW2RQP6CZELH4NR75Y6YJ.jpeg",
-"lang": "EN",
-"auto_packs": null,
-"variant": null,
-"category": "etb",
-"set": "Shining Fates",
-"year": 2021,
-"product": null,
-"packs": 8,
-"key": "etb|Shining Fates",
-"skip": null,
-"first_seen": "2026-12-24T20:25+10:00",
-"changed": "2026-12-24T20:25+10:00"
-},
-{
-"store": "evo",
 "title": "POKEMON TCG: Destined Rivals Booster Pack",
 "price": 22.0,
 "available": true,
@@ -17140,26 +17120,6 @@
 "skip": null,
 "first_seen": "2026-12-17T19:52+10:00",
 "changed": "2026-12-17T19:52+10:00"
-},
-{
-"store": "evo",
-"title": "POKEMON TCG: Paradise Dragona Korean Booster Box",
-"price": 95.0,
-"available": true,
-"url": "https://www.evogames.com.au/product/pokemon-tcg-paradise-dragona-korean-booster-box/OXD433ZHF5GDWWN2NC3DXTES",
-"image": "https://145776091.cdn6.editmysite.com/uploads/1/4/5/7/145776091/JJR44ZAHTYUWWFXURXAYSWO7.jpeg",
-"lang": "KOR",
-"auto_packs": null,
-"variant": null,
-"category": "box",
-"set": null,
-"year": null,
-"product": null,
-"packs": 36,
-"key": "KOR|box|pokemon tcg paradise dragona korean booster box",
-"skip": null,
-"first_seen": "2026-11-06T21:58+10:00",
-"changed": "2026-12-13T19:07+10:00"
 },
 {
 "store": "evo",
@@ -18595,7 +18555,7 @@
 "store": "sidequest",
 "title": "(Simplified Chinese) Pokémon TCG 30th Anniversary Celebration - Umbreon Deluxe Deck Tin",
 "price": 65.0,
-"available": true,
+"available": false,
 "url": "https://sidequestcards.com.au/products/pokemon-30th-anniversary-umbreon-deluxe-deck-tin-chinese",
 "image": "https://cdn.shopify.com/s/files/1/0734/1781/8190/files/5TetZPHh5oUJfw4eGzMoTOmfFCxCrKTvlV07QsV9cEVORe3heEBeWuyVoFEInS1JmV2KFeasRzY5Jj7nji2VaWWKj0LnlDPiwQP1s7UmJCGNYmhiMNSmxfA4kWyXD-0X_CMe4teDRerpbQ7saNCAeOs5JBR7p636vECmg08XcF3I3ofU5GstY6o.jpg?v=1793063654",
 "lang": "SCH",
@@ -18609,7 +18569,7 @@
 "key": "SCH|other|30th Celebration ex Tin",
 "skip": null,
 "first_seen": "2026-11-06T21:58+10:00",
-"changed": "2026-11-06T21:58+10:00"
+"changed": "2026-12-27T20:19+10:00"
 },
 {
 "store": "sidequest",
@@ -20035,7 +19995,7 @@
 "store": "raptor",
 "title": "Pokemon TCG: Mega Evolution Delta Reign Booster Pack",
 "price": 12.0,
-"available": false,
+"available": true,
 "url": "https://raptorgames.com/products/pokemon-tcg-mega-evolution-delta-reign-booster-pack",
 "image": "https://cdn.shopify.com/s/files/1/0602/7021/5324/files/pokemon_tcg_mega_evolution_delta_reign_single_booster_pack_1dbd6.webp?v=1789611759",
 "lang": "EN",
@@ -20049,7 +20009,7 @@
 "key": "pack|Delta Reign",
 "skip": null,
 "first_seen": null,
-"changed": "2026-11-18T04:36+10:00"
+"changed": "2026-12-27T20:19+10:00"
 },
 {
 "store": "raptor",
@@ -20140,7 +20100,7 @@
 "store": "raptor",
 "title": "Pokemon TCG: Mega Evolution Delta Reign Booster Box",
 "price": 360.0,
-"available": false,
+"available": true,
 "url": "https://raptorgames.com/products/pokemon-tcg-mega-evolution-delta-reign-booster-box",
 "image": "https://cdn.shopify.com/s/files/1/0602/7021/5324/files/pokemon_tcg_mega_evolution_delta_reign_booster_box_18fd8.webp?v=1789610798",
 "lang": "EN",
@@ -20154,7 +20114,7 @@
 "key": "box|Delta Reign",
 "skip": null,
 "first_seen": null,
-"changed": "2026-12-21T20:36+10:00"
+"changed": "2026-12-27T20:19+10:00"
 },
 {
 "store": "raptor",
@@ -20360,7 +20320,7 @@
 "store": "raptor",
 "title": "Pokemon TCG: 30th Celebration Mini Tin",
 "price": 60.0,
-"available": false,
+"available": true,
 "url": "https://raptorgames.com/products/preorder-pokemon-tcg-30th-celebration-mini-tin",
 "image": "https://cdn.shopify.com/s/files/1/0602/7021/5324/files/Pokmon_TCG_-_30th_Celebration_Mini_Tins_-_Assorted__74392.jpg?v=1787801299",
 "lang": "EN",
@@ -20379,7 +20339,7 @@
 "key": "other|pokemon tcg 30th celebration mini tin",
 "skip": null,
 "first_seen": null,
-"changed": "2026-12-23T20:01+10:00"
+"changed": "2026-12-27T20:19+10:00"
 },
 {
 "store": "raptor",
@@ -23210,7 +23170,7 @@
 "store": "raptor",
 "title": "SV Black Bolt | Pokemon Booster Pack",
 "price": 16.0,
-"available": false,
+"available": true,
 "url": "https://raptorgames.com/products/sv-black-bolt-pokemon-booster-pack",
 "image": "https://cdn.shopify.com/s/files/1/0602/7021/5324/files/original_333f481b-0249-45ee-acbb-fcf6b7a8dd13.jpg?v=1758847899",
 "lang": "EN",
@@ -23224,7 +23184,7 @@
 "key": "pack|Black Bolt",
 "skip": null,
 "first_seen": null,
-"changed": "2026-12-24T11:29+10:00"
+"changed": "2026-12-27T20:19+10:00"
 },
 {
 "store": "raptor",
