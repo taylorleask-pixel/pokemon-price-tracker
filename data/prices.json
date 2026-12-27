@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T20:00+10:00",
+"updated": "2026-12-27T10:50+10:00",
 "listings": [
 {
 "store": "misty",
@@ -4916,8 +4916,8 @@
 "title": "EX Trainer Kit - Latias & Latios",
 "price": null,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-latias-latios-tk1b-s1",
-"image": "https://images.scrydex.com/pokemon/tk1b-s1/large",
+"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-latias-latios",
+"image": "https://images.scrydex.com/pokemon/tk1a-s1/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -4936,8 +4936,8 @@
 "title": "EX Trainer Kit - Latias & Latios",
 "price": null,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-latias-latios",
-"image": "https://images.scrydex.com/pokemon/tk1a-s1/large",
+"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-latias-latios-tk1b-s1",
+"image": "https://images.scrydex.com/pokemon/tk1b-s1/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -5664,26 +5664,6 @@
 {
 "store": "misty",
 "title": "Fusion Strike Build & Battle Stadium",
-"price": 449.0,
-"available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/fusion-strike-build-battle-stadium",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmtrx6vp7071a7vfqajcmyj3f/art-7aee4562.png",
-"lang": "EN",
-"auto_packs": null,
-"variant": null,
-"category": "other",
-"set": "Fusion Strike",
-"year": 2021,
-"product": "Fusion Strike Build & Battle Stadium",
-"packs": 12,
-"key": "other|Fusion Strike Build & Battle Stadium",
-"skip": null,
-"first_seen": null,
-"changed": "2026-11-19T21:41+10:00"
-},
-{
-"store": "misty",
-"title": "Fusion Strike Build & Battle Stadium",
 "price": 474.74,
 "available": false,
 "url": "https://mistyscollectables.com.au/sealed/product/fusion-strike-build-battle-stadium-swsh8-s8",
@@ -5700,6 +5680,26 @@
 "skip": null,
 "first_seen": null,
 "changed": null
+},
+{
+"store": "misty",
+"title": "Fusion Strike Build & Battle Stadium",
+"price": 449.0,
+"available": false,
+"url": "https://mistyscollectables.com.au/sealed/product/fusion-strike-build-battle-stadium",
+"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmtrx6vp7071a7vfqajcmyj3f/art-7aee4562.png",
+"lang": "EN",
+"auto_packs": null,
+"variant": null,
+"category": "other",
+"set": "Fusion Strike",
+"year": 2021,
+"product": "Fusion Strike Build & Battle Stadium",
+"packs": 12,
+"key": "other|Fusion Strike Build & Battle Stadium",
+"skip": null,
+"first_seen": null,
+"changed": "2026-11-19T21:41+10:00"
 },
 {
 "store": "misty",
@@ -19444,7 +19444,7 @@
 {
 "store": "sidequest",
 "title": "Fusion Strike Elite Trainer Box & 6 Bonus Cards (Sam's Club) [Miscellaneous Cards & Products]",
-"price": 534.5,
+"price": 526.0,
 "available": false,
 "url": "https://sidequestcards.com.au/products/fusion-strike-elite-trainer-box-6-bonus-cards-sams-club-miscellaneous-cards-products",
 "image": "https://cdn.shopify.com/s/files/1/0734/1781/8190/files/673a5c23-8c43-4c7d-81f1-932eb26ab7e9.jpg?v=1780062987",
@@ -19459,7 +19459,7 @@
 "key": "etb|Fusion Strike",
 "skip": null,
 "first_seen": null,
-"changed": "2026-12-26T11:12+10:00"
+"changed": "2026-12-27T10:50+10:00"
 },
 {
 "store": "sidequest",
@@ -21685,7 +21685,7 @@
 "store": "raptor",
 "title": "Pokemon TCG: Mega Evolution -  Ascended Heroes Booster Pack",
 "price": 16.0,
-"available": true,
+"available": false,
 "url": "https://raptorgames.com/products/me02-phantasmal-flames-pokemon-booster-pack-copy",
 "image": "https://cdn.shopify.com/s/files/1/0602/7021/5324/files/shopify_asset_8.webp?v=1771473512",
 "lang": "EN",
@@ -21699,7 +21699,7 @@
 "key": "pack|Ascended Heroes",
 "skip": null,
 "first_seen": null,
-"changed": "2026-12-17T19:52+10:00"
+"changed": "2026-12-27T10:50+10:00"
 },
 {
 "store": "raptor",
