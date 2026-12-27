@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T10:10+10:00",
+"updated": "2026-12-27T19:31+10:00",
 "listings": [
 {
 "store": "evo-flinders",
@@ -84,21 +84,21 @@
 },
 {
 "store": "evo-orion",
-"card": 87,
-"title": "Gengar ex 154/128 (ME: 30th Celebration) - Holofoil",
-"condition": "NM",
-"price": 81.5,
-"available": true,
-"url": "https://www.evogamesorion.com.au/products/gengar-ex-154-128-me-30th-celebration-holofoil?variant=50213053464797"
-},
-{
-"store": "evo-orion",
 "card": 47,
 "title": "Gengar 35/83 (Generations) - Holofoil",
 "condition": "LP",
 "price": 72.5,
 "available": true,
 "url": "https://www.evogamesorion.com.au/products/gengar-35-83-generations-holofoil?variant=68883766280413"
+},
+{
+"store": "evo-orion",
+"card": 88,
+"title": "Gengar Prime 94/102 (ME: 30th Celebration Classic Collection) - Holofoil",
+"condition": "NM",
+"price": 64.0,
+"available": true,
+"url": "https://www.evogamesorion.com.au/products/gengar-prime-94-102-me-30th-celebration-classic-collection-holofoil?variant=67960284020957"
 },
 {
 "store": "evo-orion",
@@ -156,6 +156,15 @@
 },
 {
 "store": "evo-orion",
+"card": 87,
+"title": "Gengar ex 154/128 (ME: 30th Celebration) - Holofoil",
+"condition": "NM",
+"price": 81.5,
+"available": false,
+"url": "https://www.evogamesorion.com.au/products/gengar-ex-154-128-me-30th-celebration-holofoil?variant=50213053464797"
+},
+{
+"store": "evo-orion",
 "card": 60,
 "title": "Gengar 085/202 (SWSH01: Sword & Shield Base Set) - Holofoil",
 "condition": "NM",
@@ -189,15 +198,6 @@
 "price": 7.5,
 "available": false,
 "url": "https://www.evogamesorion.com.au/products/mega-gengar-ex-073-me-mega-evolution-promo-holofoil?variant=48527849193693"
-},
-{
-"store": "evo-orion",
-"card": 88,
-"title": "Gengar Prime 94/102 (ME: 30th Celebration Classic Collection) - Holofoil",
-"condition": "NM",
-"price": 61.0,
-"available": false,
-"url": "https://www.evogamesorion.com.au/products/gengar-prime-94-102-me-30th-celebration-classic-collection-holofoil?variant=67960284020957"
 },
 {
 "store": "evo-orion",
@@ -2136,8 +2136,8 @@
 "title": "Pikachu ex 150 (30th Celebration) - Holofoil",
 "condition": "",
 "price": 85.0,
-"available": true,
-"stock": 1,
+"available": false,
+"stock": 0,
 "url": "https://mistyscollectables.com.au/cards/cmu1o4bks1kpoeb5bxieu54me"
 },
 {
@@ -2189,15 +2189,6 @@
 },
 {
 "store": "raptor",
-"card": 39,
-"title": "Gengar EX 34/119 Ultra Rare Phantom Forces Holo DMG",
-"condition": "",
-"price": 40.0,
-"available": true,
-"url": "https://raptorgames.com/products/gengar-ex-34119-ultra-rare-phantom-forces-holo-dmg-294914?variant=48953511182492"
-},
-{
-"store": "raptor",
 "card": 3,
 "title": "Gengar 20/62 Rare Fossil NM/M",
 "condition": "",
@@ -2231,6 +2222,15 @@
 "price": 200.0,
 "available": true,
 "url": "https://raptorgames.com/products/gengar-cosmos-holo-eb-games-exclusive-sealed-050088-miscellaneous-cards-products-nmm-661095?variant=47471972843676"
+},
+{
+"store": "raptor",
+"card": 39,
+"title": "Gengar EX 34/119 Ultra Rare Phantom Forces Holo DMG",
+"condition": "",
+"price": 40.0,
+"available": false,
+"url": "https://raptorgames.com/products/gengar-ex-34119-ultra-rare-phantom-forces-holo-dmg-294914?variant=48953511182492"
 },
 {
 "store": "raptor",
@@ -2516,7 +2516,7 @@
 "card": 81,
 "title": "Mega Gengar ex 284/217 - Holofoil ME Ascended Heroes - Special Illustration Rare",
 "condition": "Heavily Played",
-"price": 912.1,
+"price": 912.8,
 "available": false,
 "url": "https://www.cardhouse.com.au/products/mega-gengar-ex-284-217-holofoil-me-ascended-heroes-special-illustration-rare?variant=45114874560703"
 },
@@ -2561,7 +2561,7 @@
 "card": 39,
 "title": "Gengar EX (34/119) [XY: Phantom Forces]",
 "condition": "Near Mint Holofoil",
-"price": 172.5,
+"price": 182.5,
 "available": false,
 "url": "https://www.cardhouse.com.au/products/gengar-ex-34-119-xy-phantom-forces?variant=42392775557311"
 },
@@ -2597,7 +2597,7 @@
 "card": 101,
 "title": "Morty's Conviction (211/162) [Scarlet & Violet: Temporal Forces]",
 "condition": "Near Mint Holofoil",
-"price": 109.5,
+"price": 110.0,
 "available": false,
 "url": "https://www.cardhouse.com.au/products/mortys-conviction-211-162-scarlet-violet-temporal-forces?variant=43080520695999"
 },
@@ -2624,7 +2624,7 @@
 "card": 105,
 "title": "Gengar VMAX (157/264) [Sword & Shield: Fusion Strike]",
 "condition": "Near Mint Holofoil",
-"price": 93.0,
+"price": 92.5,
 "available": false,
 "url": "https://www.cardhouse.com.au/products/gengar-vmax-157-264-sword-shield-fusion-strike?variant=42396519104703"
 },
@@ -2660,7 +2660,7 @@
 "card": 87,
 "title": "Gengar ex 154/128 - Holofoil ME 30th Celebration - Special Illustration Rare",
 "condition": "Near Mint",
-"price": 108.5,
+"price": 115.5,
 "available": false,
 "url": "https://www.cardhouse.com.au/products/gengar-ex-154-128-holofoil-me-30th-celebration-special-illustration-rare?variant=67862176792767"
 },
@@ -2777,7 +2777,7 @@
 "card": 64,
 "title": "Gengar (057/198) [Sword & Shield: Chilling Reign]",
 "condition": "Near Mint Holofoil",
-"price": 10.0,
+"price": 10.5,
 "available": false,
 "url": "https://www.cardhouse.com.au/products/gengar-057-198-sword-shield-chilling-reign?variant=42397041459391"
 },
@@ -3021,37 +3021,37 @@
 "ok": true,
 "count": 7,
 "cards": 7,
-"checked": "2026-12-27T10:10+10:00"
+"checked": "2026-12-27T19:31+10:00"
 },
 "evo-orion": {
 "ok": true,
 "count": 34,
 "cards": 34,
-"checked": "2026-12-27T10:10+10:00"
+"checked": "2026-12-27T19:31+10:00"
 },
 "mint": {
 "ok": true,
 "count": 100,
 "cards": 53,
-"checked": "2026-12-27T10:10+10:00"
+"checked": "2026-12-27T19:31+10:00"
 },
 "misty": {
 "ok": true,
 "count": 89,
 "cards": 89,
-"checked": "2026-12-27T10:10+10:00"
+"checked": "2026-12-27T19:31+10:00"
 },
 "raptor": {
 "ok": true,
 "count": 30,
 "cards": 22,
-"checked": "2026-12-27T10:10+10:00"
+"checked": "2026-12-27T19:31+10:00"
 },
 "card-house": {
 "ok": true,
 "count": 65,
 "cards": 65,
-"checked": "2026-12-27T10:10+10:00"
+"checked": "2026-12-27T19:31+10:00"
 }
 }
 }
