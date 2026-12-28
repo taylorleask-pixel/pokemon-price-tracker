@@ -1,6 +1,39 @@
 {
-"updated": "2026-12-28T11:06+10:00",
+"updated": "2026-12-28T21:32+10:00",
 "events": [
+{
+"time": "2026-12-28T21:32+10:00",
+"store": "sidequest",
+"key": "SCH|pack|30th Celebration",
+"title": "Pokémon TCG 30th Anniversary Celebration - Booster Pack (Simplified Chinese)",
+"url": "https://sidequestcards.com.au/products/pokemon-30th-celebration-booster-pack-simplified-chinese",
+"category": "pack",
+"lang": "SCH",
+"type": "sold-out",
+"old": 8.0
+},
+{
+"time": "2026-12-28T21:32+10:00",
+"store": "gatekeepers",
+"key": "box|Burning Shadows",
+"title": "Pokemon: Burning Shadows Booster Box",
+"url": "https://gatekeeperstcg.com/products/pokemon-burning-shadows-booster-box",
+"category": "box",
+"lang": "EN",
+"type": "sold-out",
+"old": 2000.0
+},
+{
+"time": "2026-12-28T21:32+10:00",
+"store": "eden",
+"key": "other|pokemon tcg - pikachu and zekrom gx premium collection box 10 booster packs",
+"title": "Pokemon TCG - Pikachu & Zekrom GX Premium Collection Box (10 Booster Packs)",
+"url": "https://www.edenhunter.com.au/product/pokemon-tcg-pikachu-zekrom-gx-premium-collection-box-10-booster-packs-/S3QHPZKQCOUGXXXA7ZARK3XL",
+"category": "other",
+"lang": "EN",
+"type": "removed",
+"old": 500.0
+},
 {
 "time": "2026-12-27T20:19+10:00",
 "store": "sidequest",
@@ -6003,40 +6036,6 @@
 "type": "price-up",
 "old": 89.99,
 "new": 94.99
-},
-{
-"time": "2026-11-28T13:19+10:00",
-"store": "misty",
-"key": "box|Scarlet & Violet",
-"title": "Scarlet & Violet Booster Box",
-"url": "https://mistyscollectables.com.au/sealed/product/scarlet-violet-booster-box-sv1-s2",
-"category": "box",
-"lang": "EN",
-"type": "price-down",
-"old": 482.0,
-"new": 480.97
-},
-{
-"time": "2026-11-28T13:19+10:00",
-"store": "misty",
-"key": "pack|Evolutions",
-"title": "XY Evolutions Booster Pack",
-"url": "https://mistyscollectables.com.au/sealed/product/xy-evolutions-booster-pack",
-"category": "pack",
-"lang": "EN",
-"type": "sold-out",
-"old": 100.0
-},
-{
-"time": "2026-11-28T13:19+10:00",
-"store": "raptor",
-"key": "etb|Chilling Reign",
-"title": "Pokemon TCG: Chilling Reign Elite Trainer Box",
-"url": "https://raptorgames.com/products/pokemon-tcg-chilling-reign-elite-trainer-box",
-"category": "etb",
-"lang": "EN",
-"type": "sold-out",
-"old": 220.0
 }
 ]
 }
