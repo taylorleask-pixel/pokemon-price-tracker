@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T10:20+10:00",
+"updated": "2026-12-28T20:27+10:00",
 "listings": [
 {
 "store": "evo-flinders",
@@ -102,15 +102,6 @@
 },
 {
 "store": "evo-orion",
-"card": 88,
-"title": "Gengar Prime 94/102 (ME: 30th Celebration Classic Collection) - Holofoil",
-"condition": "NM",
-"price": 64.5,
-"available": true,
-"url": "https://www.evogamesorion.com.au/products/gengar-prime-94-102-me-30th-celebration-classic-collection-holofoil?variant=67960284020957"
-},
-{
-"store": "evo-orion",
 "card": 105,
 "title": "Gengar VMAX 157/264 (SWSH08: Fusion Strike) - Holofoil",
 "condition": "NM",
@@ -198,6 +189,15 @@
 "price": 14.0,
 "available": false,
 "url": "https://www.evogamesorion.com.au/products/gengar-ex-104-162-sv05-temporal-forces-holofoil?variant=48514118779101"
+},
+{
+"store": "evo-orion",
+"card": 88,
+"title": "Gengar Prime 94/102 (ME: 30th Celebration Classic Collection) - Holofoil",
+"condition": "NM",
+"price": 64.5,
+"available": false,
+"url": "https://www.evogamesorion.com.au/products/gengar-prime-94-102-me-30th-celebration-classic-collection-holofoil?variant=67960284020957"
 },
 {
 "store": "evo-orion",
@@ -846,15 +846,6 @@
 "price": 45.0,
 "available": false,
 "url": "https://mintcollectables.com.au/products/gengar-20-62-fossil-unlimited-hp?variant=54294633709732"
-},
-{
-"store": "mint",
-"card": 114,
-"title": "Gengar ex 090/128 (ME: 30th Celebration) - Holofoil",
-"condition": "NM",
-"price": 3.0,
-"available": false,
-"url": "https://mintcollectables.com.au/products/gengar-ex-090-128-me-30th-celebration-holofoil?variant=57633525268644"
 },
 {
 "store": "mint",
@@ -2480,7 +2471,7 @@
 "card": 88,
 "title": "Gengar (Prime) 094/102 - Holofoil ME 30th Celebration Classic Collection - Classic Collection",
 "condition": "Near Mint",
-"price": 78.5,
+"price": 81.0,
 "available": false,
 "url": "https://www.cardhouse.com.au/products/gengar-prime-094-102-holofoil-me-30th-celebration-classic-collection-classic-collection?variant=46206845911231"
 },
@@ -2489,7 +2480,7 @@
 "card": 115,
 "title": "Greavard (214/198) [Scarlet & Violet: Base Set]",
 "condition": "Near Mint Holofoil",
-"price": 39.5,
+"price": 39.0,
 "available": false,
 "url": "https://www.cardhouse.com.au/products/greavard-214-198-scarlet-violet-base-set?variant=42397491167423"
 },
@@ -2498,7 +2489,7 @@
 "card": 99,
 "title": "Gastly (177/162) [Scarlet & Violet: Temporal Forces]",
 "condition": "Near Mint Holofoil",
-"price": 161.5,
+"price": 161.0,
 "available": true,
 "url": "https://www.cardhouse.com.au/products/gastly-177-162-scarlet-violet-temporal-forces?variant=43080527642815"
 },
@@ -2543,7 +2534,7 @@
 "card": 41,
 "title": "Gengar EX (114/119) [XY: Phantom Forces]",
 "condition": "Damaged Holofoil",
-"price": 874.0,
+"price": 888.75,
 "available": false,
 "url": "https://www.cardhouse.com.au/products/gengar-ex-114-119-xy-phantom-forces?variant=42394992509119"
 },
@@ -2660,7 +2651,7 @@
 "card": 87,
 "title": "Gengar ex 154/128 - Holofoil ME 30th Celebration - Special Illustration Rare",
 "condition": "Near Mint",
-"price": 115.5,
+"price": 116.5,
 "available": false,
 "url": "https://www.cardhouse.com.au/products/gengar-ex-154-128-holofoil-me-30th-celebration-special-illustration-rare?variant=67862176792767"
 },
@@ -2750,7 +2741,7 @@
 "card": 65,
 "title": "Gengar V (156/264) [Prize Pack Series Two]",
 "condition": "Near Mint Holofoil",
-"price": 907.5,
+"price": 906.5,
 "available": false,
 "url": "https://www.cardhouse.com.au/products/gengar-v-156-264-prize-pack-series-two?variant=42397479370943"
 },
@@ -2777,7 +2768,7 @@
 "card": 64,
 "title": "Gengar (057/198) [Sword & Shield: Chilling Reign]",
 "condition": "Near Mint Holofoil",
-"price": 10.5,
+"price": 11.0,
 "available": false,
 "url": "https://www.cardhouse.com.au/products/gengar-057-198-sword-shield-chilling-reign?variant=42397041459391"
 },
@@ -2912,7 +2903,7 @@
 "card": 28,
 "title": "Gengar (18/100) [Diamond & Pearl: Stormfront]",
 "condition": "Near Mint",
-"price": 152.5,
+"price": 152.0,
 "available": false,
 "url": "https://www.cardhouse.com.au/products/gengar-18-100-diamond-pearl-stormfront?variant=42394653524159"
 },
@@ -3021,37 +3012,37 @@
 "ok": true,
 "count": 7,
 "cards": 7,
-"checked": "2026-12-28T10:20+10:00"
+"checked": "2026-12-28T20:27+10:00"
 },
 "evo-orion": {
 "ok": true,
 "count": 34,
 "cards": 34,
-"checked": "2026-12-28T10:20+10:00"
+"checked": "2026-12-28T20:27+10:00"
 },
 "mint": {
 "ok": true,
-"count": 100,
+"count": 99,
 "cards": 53,
-"checked": "2026-12-28T10:20+10:00"
+"checked": "2026-12-28T20:27+10:00"
 },
 "misty": {
 "ok": true,
 "count": 89,
 "cards": 89,
-"checked": "2026-12-28T10:20+10:00"
+"checked": "2026-12-28T20:27+10:00"
 },
 "raptor": {
 "ok": true,
 "count": 30,
 "cards": 22,
-"checked": "2026-12-28T10:20+10:00"
+"checked": "2026-12-28T20:27+10:00"
 },
 "card-house": {
 "ok": true,
 "count": 65,
 "cards": 65,
-"checked": "2026-12-28T10:20+10:00"
+"checked": "2026-12-28T20:27+10:00"
 }
 }
 }
