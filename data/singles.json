@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T13:43+10:00",
+"updated": "2026-12-30T03:16+10:00",
 "singles": [
 {
 "store": "eden",
@@ -158,6 +158,126 @@
 "available": false,
 "url": "https://gatekeeperstcg.com/products/time-space-distortion-012012-mewtwo-lvx-deck-pokemon-japanese-holo-nm-swirl-758187",
 "image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/4b8a3f3ac2de87c7de69f19390bb095a.jpg?v=1795158696",
+"set": null,
+"year": null
+},
+{
+"store": "gatekeepers",
+"title": "Crobat NO. 169 Rare Neo Revelation Pokemon Japanese Holo NM",
+"price": 35.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/crobat-no-169-rare-neo-revelation-pokemon-japanese-holo-nm-473608",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/cfa68d7ab462b0dc08900c8b159c8da9.jpg?v=1798525569",
+"set": "Neo Revelation",
+"year": 2001
+},
+{
+"store": "gatekeepers",
+"title": "Dark Slowbro NO. 080 Rare Team Rocket Pokemon Japanese Holo MP",
+"price": 28.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/dark-slowbro-no-080-rare-team-rocket-pokemon-japanese-holo-mp-403346",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/d0de9b5dde0b23e02c49cafe23d8359c.jpg?v=1798525568",
+"set": "Team Rocket",
+"year": 2000
+},
+{
+"store": "gatekeepers",
+"title": "Mega Latias EX 088/063 Special Art Rare Mega Symphonia Pokemon Japanese Holo NM",
+"price": 40.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/mega-latias-ex-088063-special-art-rare-mega-symphonia-pokemon-japanese-holo-nm-676240",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/1f4a34261ae885fb49a238f217b3a90c.jpg?v=1798525566",
+"set": null,
+"year": null
+},
+{
+"store": "gatekeepers",
+"title": "Pikachu ex 234/193 Special Art Rare MEGA Dream ex Pokemon Japanese Holo NM",
+"price": 200.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/pikachu-ex-234193-special-art-rare-mega-dream-ex-pokemon-japanese-holo-nm-773151",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/bbaf0ed332d4fc56b42883a5e2f95f71.jpg?v=1798525565",
+"set": null,
+"year": null
+},
+{
+"store": "gatekeepers",
+"title": "Lugia EX 074/070 Super Rare Plasma Gale Pokemon Japanese 1st Edition Holo MP",
+"price": 650.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/lugia-ex-074070-super-rare-plasma-gale-pokemon-japanese-1st-edition-holo-mp-590381",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/b98243434281b86078da560de5112a3d.jpg?v=1798525564",
+"set": null,
+"year": null
+},
+{
+"store": "gatekeepers",
+"title": "Morpeko ex 115/081 Special Art Rare Abyss Eye Pokemon Japanese Holo NM",
+"price": 40.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/morpeko-ex-115081-special-art-rare-abyss-eye-pokemon-japanese-holo-nm-528543",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/4e43aeebe37369b208231525e52bf195.jpg?v=1798525563",
+"set": null,
+"year": null
+},
+{
+"store": "gatekeepers",
+"title": "Tohoku's Pikachu 088/SM-P Sun & Moon Promos Pokemon Japanese Holo NM",
+"price": 500.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/tohokus-pikachu-088sm-p-sun-moon-promos-pokemon-japanese-holo-nm-949066",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/f85ff567935cc54163ca3f9848ae34cb.jpg?v=1798525562",
+"set": "Sun & Moon",
+"year": 2017
+},
+{
+"store": "gatekeepers",
+"title": "Rotom EX 112/080 Special Art Rare Inferno X Pokemon Japanese Holo NM",
+"price": 15.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/rotom-ex-112080-special-art-rare-inferno-x-pokemon-japanese-holo-nm-601025",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/a500007fc59abb2db3d337ac39c0c402.jpg?v=1798525561",
+"set": null,
+"year": null
+},
+{
+"store": "gatekeepers",
+"title": "Meloetta ex 170/086 Special Art Rare Black Bolt Pokemon Japanese Holo NM",
+"price": 40.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/meloetta-ex-170086-special-art-rare-black-bolt-pokemon-japanese-holo-nm-120504",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/e11a3f2fbc5d7e60aa4a9f363045677e.jpg?v=1798525560",
+"set": "Black Bolt",
+"year": 2025
+},
+{
+"store": "gatekeepers",
+"title": "Charizard EX 331/190 Shiny Super Rare Shiny Treasure ex Pokemon Japanese Holo NM",
+"price": 25.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/charizard-ex-331190-shiny-super-rare-shiny-treasure-ex-pokemon-japanese-holo-nm-430103",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/1a62b17f8d3fd9943693110c006c6a13.jpg?v=1798525560",
+"set": null,
+"year": null
+},
+{
+"store": "gatekeepers",
+"title": "Regigigas VSTAR 233/172 Special Art Rare VSTAR Universe Pokemon Japanese Holo NM",
+"price": 25.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/regigigas-vstar-233172-special-art-rare-vstar-universe-pokemon-japanese-holo-nm-974149",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/9581f6111e5a553d038d41fcc3fd0f20.jpg?v=1798525559",
+"set": null,
+"year": null
+},
+{
+"store": "gatekeepers",
+"title": "Mega Zygarde ex 113/080 Special Art Rare Nihil Zero Pokemon Japanese Holo NM",
+"price": 30.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/mega-zygarde-ex-113080-special-art-rare-nihil-zero-pokemon-japanese-holo-nm-544395",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/b27ecd324800f627cde1c3ed8d8c79dd.jpg?v=1798525558",
 "set": null,
 "year": null
 },
@@ -1105,7 +1225,7 @@
 "store": "gatekeepers",
 "title": "Mega Rayquaza ex 110/076 Storm Emeralda Pokemon Japanese Holo NM",
 "price": 250.0,
-"available": true,
+"available": false,
 "url": "https://gatekeeperstcg.com/products/mega-rayquaza-ex-110076-storm-emeralda-pokemon-japanese-holo-nm-975252",
 "image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/51eaa9c7b3b6b169738cb285503ea9b3.jpg?v=1795316496",
 "set": null,

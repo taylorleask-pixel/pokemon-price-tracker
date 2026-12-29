@@ -1,6 +1,101 @@
 {
-"updated": "2026-12-29T13:43+10:00",
+"updated": "2026-12-30T03:16+10:00",
 "events": [
+{
+"time": "2026-12-30T03:16+10:00",
+"store": "evo",
+"key": "pack|Brilliant Stars",
+"title": "Pokemon TCG: Brilliant Stars Booster Pack",
+"url": "https://www.evogames.com.au/product/pokemon-tcg-brilliant-stars-booster-pack/268",
+"category": "pack",
+"lang": "EN",
+"type": "new",
+"new": 28.0,
+"available": true
+},
+{
+"time": "2026-12-30T03:16+10:00",
+"store": "evo",
+"key": "pack|Pokémon GO",
+"title": "Pokemon TCG: Pokemon GO Booster Pack",
+"url": "https://www.evogames.com.au/product/pokemon-tcg-pokemon-go-booster-pack/280",
+"category": "pack",
+"lang": "EN",
+"type": "new",
+"new": 30.0,
+"available": true
+},
+{
+"time": "2026-12-30T03:16+10:00",
+"store": "evo",
+"key": "pack|Lost Origin",
+"title": "Pokémon TCG: Lost Origin Booster Pack",
+"url": "https://www.evogames.com.au/product/pok-mon-tcg-lost-origin-booster-pack/363",
+"category": "pack",
+"lang": "EN",
+"type": "new",
+"new": 35.0,
+"available": true
+},
+{
+"time": "2026-12-30T03:16+10:00",
+"store": "evo",
+"key": "pack|Shining Fates",
+"title": "Shining Fates Booster Pack | Pokemon",
+"url": "https://www.evogames.com.au/product/shining-fates-booster-pack-pokemon/NFHLFR7BWIBDAZSJHI6EXYUX",
+"category": "pack",
+"lang": "EN",
+"type": "new",
+"new": 30.0,
+"available": true
+},
+{
+"time": "2026-12-30T03:16+10:00",
+"store": "raptor",
+"key": "other|pokemon tcg 30th celebration battle deck - umbreon",
+"title": "Pokemon TCG: 30th Celebration Battle Deck - Umbreon",
+"url": "https://raptorgames.com/products/preorder-pokemon-tcg-30th-celebration-battle-deck-umbreon",
+"category": "other",
+"lang": "EN",
+"type": "sold-out",
+"old": 60.0
+},
+{
+"time": "2026-12-30T03:16+10:00",
+"store": "gatekeepers",
+"key": "JP|other|slowbro no. 080 glossy common vending series 3 pokemon japanese lp",
+"title": "Slowbro NO. 080 Glossy Common Vending Series 3 Pokemon Japanese LP",
+"url": "https://gatekeeperstcg.com/products/slowbro-no-080-glossy-common-vending-series-3-pokemon-japanese-lp-656065",
+"category": "other",
+"lang": "JP",
+"type": "new",
+"new": 50.0,
+"available": true
+},
+{
+"time": "2026-12-30T03:16+10:00",
+"store": "gatekeepers",
+"key": "JP|other|golbat no. 042 common vending series 1 pokemon japanese hp",
+"title": "Golbat NO. 042 Common Vending Series 1 Pokemon Japanese HP",
+"url": "https://gatekeeperstcg.com/products/golbat-no-042-common-vending-series-1-pokemon-japanese-hp-193129",
+"category": "other",
+"lang": "JP",
+"type": "new",
+"new": 15.0,
+"available": true
+},
+{
+"time": "2026-12-30T03:16+10:00",
+"store": "gatekeepers",
+"key": "JP|other|brock's zubat no. 027 gym heroes deck pokemon japanese nm",
+"title": "Brock's Zubat NO. 027 Gym Heroes Deck Pokemon Japanese NM",
+"url": "https://gatekeeperstcg.com/products/brocks-zubat-no-027-gym-heroes-deck-pokemon-japanese-nm-132626",
+"category": "other",
+"lang": "JP",
+"type": "new",
+"new": 10.0,
+"available": true
+},
 {
 "time": "2026-12-29T13:43+10:00",
 "store": "sidequest",
@@ -5910,39 +6005,6 @@
 "lang": "KOR",
 "type": "removed",
 "old": 4.0
-},
-{
-"time": "2026-11-29T21:58+10:00",
-"store": "sidequest",
-"key": "SCH|other|simplified chinese legendary celebration pikachu great ball gift set",
-"title": "(Simplified Chinese) Legendary Celebration Pikachu Great Ball Gift Set",
-"url": "https://sidequestcards.com.au/products/simplified-chinese-legendary-celebration-pikachu-great-ball-gift-set",
-"category": "other",
-"lang": "SCH",
-"type": "in-stock",
-"new": 30.0
-},
-{
-"time": "2026-11-29T21:58+10:00",
-"store": "misty",
-"key": "etb|Mega Evolution|Pokémon Center",
-"title": "Mega Evolutions Pokemon Centre Elite Trainer Box · Pokemon Centre",
-"url": "https://mistyscollectables.com.au/sealed/product/mega-evolutions-pokemon-centre-elite-trainer-box",
-"category": "etb",
-"lang": "EN",
-"type": "removed",
-"old": 450.0
-},
-{
-"time": "2026-11-29T21:58+10:00",
-"store": "evo",
-"key": "pack|Crimson Invasion",
-"title": "Pokemon TCG: Crimson Invasion Booster Pack",
-"url": "https://www.evogames.com.au/product/pokemon-tcg-crimson-invasion-booster-pack/748",
-"category": "pack",
-"lang": "EN",
-"type": "removed",
-"old": 20.0
 }
 ]
 }
