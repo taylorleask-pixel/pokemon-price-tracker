@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T11:56+10:00",
+"updated": "2026-12-30T20:47+10:00",
 "listings": [
 {
 "store": "misty",
@@ -16663,26 +16663,6 @@
 },
 {
 "store": "evo",
-"title": "Pokémon TCG: Lost Origin Booster Pack",
-"price": 35.0,
-"available": true,
-"url": "https://www.evogames.com.au/product/pok-mon-tcg-lost-origin-booster-pack/363",
-"image": "https://145776091.cdn6.editmysite.com/uploads/1/4/5/7/145776091/F3CPWDPMSUZO57B667HSW4LQ.png",
-"lang": "EN",
-"auto_packs": null,
-"variant": null,
-"category": "pack",
-"set": "Lost Origin",
-"year": 2022,
-"product": null,
-"packs": 1,
-"key": "pack|Lost Origin",
-"skip": null,
-"first_seen": "2026-12-30T03:16+10:00",
-"changed": "2026-12-30T03:16+10:00"
-},
-{
-"store": "evo",
 "title": "Pokémon TCG Battle Styles Booster Pack",
 "price": 20.0,
 "available": true,
@@ -16903,6 +16883,51 @@
 },
 {
 "store": "evo",
+"title": "PRE-ORDER: POKEMON TCG: Flowing Fists Booster Bundle",
+"price": 55.0,
+"available": true,
+"url": "https://www.evogames.com.au/product/pre-order-pokemon-tcg-flowing-fists-booster-bundle/AOKPE3BTX2NP2GWBTCMTQFZW",
+"image": "https://145776091.cdn6.editmysite.com/uploads/1/4/5/7/145776091/NEAQHUXLNYX23BVGYN7HMJMB.jpeg",
+"lang": "EN",
+"auto_packs": null,
+"variant": null,
+"category": "other",
+"set": null,
+"year": null,
+"product": null,
+"packs": null,
+"key": "other|pre-order pokemon tcg flowing fists booster bundle",
+"skip": null,
+"first_seen": "2026-12-30T20:47+10:00",
+"changed": "2026-12-30T20:47+10:00"
+},
+{
+"store": "evo",
+"title": "PRE-ORDER: POKEMON TCG: Flowing Fists Three Booster Blister",
+"price": 30.0,
+"available": true,
+"url": "https://www.evogames.com.au/product/pre-order-pokemon-tcg-flowing-fists-three-booster-blister/BMV56NVSUJ2T6K6232EUPBT4",
+"image": "https://145776091.cdn6.editmysite.com/uploads/1/4/5/7/145776091/AQ74ZZ5MOP72GXDF6M32HQXD.jpeg",
+"lang": "EN",
+"auto_packs": [
+{
+"set": null,
+"qty": 3
+}
+],
+"variant": null,
+"category": "blister-multi",
+"set": null,
+"year": null,
+"product": null,
+"packs": 3,
+"key": "blister-multi|pre-order pokemon tcg flowing fists three booster blister",
+"skip": null,
+"first_seen": "2026-12-30T20:47+10:00",
+"changed": "2026-12-30T20:47+10:00"
+},
+{
+"store": "evo",
 "title": "Pokémon | Korean 30th Celebration Booster Box",
 "price": 290.0,
 "available": true,
@@ -17000,6 +17025,26 @@
 "skip": null,
 "first_seen": "2026-12-24T11:29+10:00",
 "changed": "2026-12-24T11:29+10:00"
+},
+{
+"store": "evo",
+"title": "PRE-ORDER: POKEMON TCG: Flowing Fists Booster Box",
+"price": 299.0,
+"available": true,
+"url": "https://www.evogames.com.au/product/pre-order-pokemon-tcg-flowing-fists-booster-box/HJZNRLSZNFFJMJF6A4NY7KFT",
+"image": "https://145776091.cdn6.editmysite.com/uploads/1/4/5/7/145776091/FB75FFD3M52QZPMN4IFPQP4I.png",
+"lang": "EN",
+"auto_packs": null,
+"variant": null,
+"category": "other",
+"set": null,
+"year": null,
+"product": null,
+"packs": null,
+"key": "other|pre-order pokemon tcg flowing fists booster box",
+"skip": null,
+"first_seen": "2026-12-30T20:47+10:00",
+"changed": "2026-12-30T20:47+10:00"
 },
 {
 "store": "evo",
@@ -17300,6 +17345,26 @@
 "skip": null,
 "first_seen": null,
 "changed": null
+},
+{
+"store": "evo",
+"title": "PRE-ORDER: POKEMON TCG: Flowing Fists Elite Trainer Box",
+"price": 120.0,
+"available": true,
+"url": "https://www.evogames.com.au/product/pre-order-pokemon-tcg-flowing-fists-elite-trainer-box/U5TTW56U76MKP2JX5MKKC2N6",
+"image": "https://145776091.cdn6.editmysite.com/uploads/1/4/5/7/145776091/OLCZB76QLH2OMWYNFF2UFUQL.jpeg",
+"lang": "EN",
+"auto_packs": null,
+"variant": null,
+"category": "other",
+"set": null,
+"year": null,
+"product": null,
+"packs": null,
+"key": "other|pre-order pokemon tcg flowing fists elite trainer box",
+"skip": null,
+"first_seen": "2026-12-30T20:47+10:00",
+"changed": "2026-12-30T20:47+10:00"
 },
 {
 "store": "evo",
@@ -22055,7 +22120,7 @@
 "store": "raptor",
 "title": "Pokemon TCG: Mega Evolution -  Ascended Heroes Elite Trainer Box",
 "price": 220.0,
-"available": true,
+"available": false,
 "url": "https://raptorgames.com/products/pokemon-tcg-mega-evolution-ascended-heroes-elite-trainer-box",
 "image": "https://cdn.shopify.com/s/files/1/0602/7021/5324/files/10-10315-101-ME-Ascended-Heroes-ETB-4-1024x976.jpg?v=1765970592",
 "lang": "EN",
@@ -22069,7 +22134,7 @@
 "key": "etb|Ascended Heroes",
 "skip": null,
 "first_seen": null,
-"changed": "2026-12-16T19:30+10:00"
+"changed": "2026-12-30T20:47+10:00"
 },
 {
 "store": "raptor",
@@ -23225,7 +23290,7 @@
 "store": "raptor",
 "title": "SV Black Bolt | Pokemon Booster Pack",
 "price": 16.0,
-"available": true,
+"available": false,
 "url": "https://raptorgames.com/products/sv-black-bolt-pokemon-booster-pack",
 "image": "https://cdn.shopify.com/s/files/1/0602/7021/5324/files/original_333f481b-0249-45ee-acbb-fcf6b7a8dd13.jpg?v=1758847899",
 "lang": "EN",
@@ -23239,7 +23304,7 @@
 "key": "pack|Black Bolt",
 "skip": null,
 "first_seen": null,
-"changed": "2026-12-27T20:19+10:00"
+"changed": "2026-12-30T20:47+10:00"
 },
 {
 "store": "raptor",
