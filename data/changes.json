@@ -1,6 +1,29 @@
 {
-"updated": "2026-12-30T03:16+10:00",
+"updated": "2026-12-30T11:56+10:00",
 "events": [
+{
+"time": "2026-12-30T11:56+10:00",
+"store": "evo",
+"key": "KOR|box|pokemon ninja spinner korean booster box",
+"title": "Pokemon | Ninja Spinner Korean Booster Box",
+"url": "https://www.evogames.com.au/product/pokemon-ninja-spinner-korean-booster-box/6CKXZOPX2PMBT3YA6DK7GFBE",
+"category": "box",
+"lang": "KOR",
+"type": "new",
+"new": 90.0,
+"available": true
+},
+{
+"time": "2026-12-30T11:56+10:00",
+"store": "evo",
+"key": "JP|pack|pokemon assorted japanese booster packs",
+"title": "Pokemon Assorted Japanese Booster Packs",
+"url": "https://www.evogames.com.au/product/pokemon-assorted-japanese-booster-packs/2029",
+"category": "pack",
+"lang": "JP",
+"type": "removed",
+"old": 6.0
+},
 {
 "time": "2026-12-30T03:16+10:00",
 "store": "evo",
