@@ -1,6 +1,196 @@
 {
 "events": [
 {
+"time": "2026-12-30T11:41+10:00",
+"store": "evo-flinders",
+"card": 106,
+"condition": "NM",
+"price": 82.0,
+"url": "https://www.evogamescards.com.au/products/gengar-tg06-tg30-swsh11-lost-origin-trainer-gallery-holofoil?variant=50806579527842",
+"type": "price-down",
+"old": 86.0
+},
+{
+"time": "2026-12-30T11:41+10:00",
+"store": "evo-flinders",
+"card": 67,
+"condition": "NM",
+"price": 1589.0,
+"url": "https://www.evogamescards.com.au/products/gengar-vmax-271-264-swsh08-fusion-strike-holofoil?variant=50806424600738",
+"type": "price-down",
+"old": 1589.5
+},
+{
+"time": "2026-12-30T11:41+10:00",
+"store": "evo-flinders",
+"card": 98,
+"condition": "NM",
+"price": 169.0,
+"url": "https://www.evogamescards.com.au/products/mimikyu-v-tg16-tg30-swsh09-brilliant-stars-trainer-gallery-holofoil?variant=50806700933282",
+"type": "price-up",
+"old": 168.0
+},
+{
+"time": "2026-12-30T11:41+10:00",
+"store": "evo-flinders",
+"card": 100,
+"condition": "LP",
+"price": 71.5,
+"url": "https://www.evogamescards.com.au/products/pikachu-173-165-sv-scarlet-violet-151-holofoil?variant=50806885744802",
+"type": "price-up",
+"old": 70.0
+},
+{
+"time": "2026-12-30T11:41+10:00",
+"store": "evo-orion",
+"card": 80,
+"condition": "NM",
+"price": 54.5,
+"url": "https://www.evogamesorion.com.au/products/mega-gengar-ex-269-217-me-ascended-heroes-holofoil?variant=48541049880797",
+"type": "price-down",
+"old": 57.5
+},
+{
+"time": "2026-12-30T11:41+10:00",
+"store": "evo-orion",
+"card": 38,
+"condition": "MP",
+"price": 294.0,
+"url": "https://www.evogamesorion.com.au/products/m-gengar-ex-xy166-xy-promos-holofoil?variant=50292088340701",
+"type": "price-down",
+"old": 301.0
+},
+{
+"time": "2026-12-30T11:41+10:00",
+"store": "evo-orion",
+"card": 105,
+"condition": "NM",
+"price": 81.0,
+"url": "https://www.evogamesorion.com.au/products/gengar-vmax-157-264-swsh08-fusion-strike-holofoil?variant=48528846422237",
+"type": "price-up",
+"old": 79.5
+},
+{
+"time": "2026-12-30T11:41+10:00",
+"store": "evo-orion",
+"card": 106,
+"condition": "NM",
+"price": 82.0,
+"url": "https://www.evogamesorion.com.au/products/gengar-tg06-tg30-swsh11-lost-origin-trainer-gallery-holofoil?variant=67874225520861",
+"type": "price-down",
+"old": 86.0
+},
+{
+"time": "2026-12-30T11:41+10:00",
+"store": "evo-orion",
+"card": 67,
+"condition": "NM",
+"price": 1589.0,
+"url": "https://www.evogamesorion.com.au/products/gengar-vmax-271-264-swsh08-fusion-strike-holofoil?variant=48540999450845",
+"type": "price-down",
+"old": 1589.5
+},
+{
+"time": "2026-12-30T11:41+10:00",
+"store": "evo-orion",
+"card": 88,
+"condition": "NM",
+"price": 68.5,
+"url": "https://www.evogamesorion.com.au/products/gengar-prime-94-102-me-30th-celebration-classic-collection-holofoil?variant=67960284020957",
+"type": "price-up",
+"old": 66.5
+},
+{
+"time": "2026-12-30T11:41+10:00",
+"store": "evo-orion",
+"card": 116,
+"condition": "NM",
+"price": 69.0,
+"url": "https://www.evogamesorion.com.au/products/pikachu-ex-150-128-me-30th-celebration-holofoil?variant=50218034987229",
+"type": "price-down",
+"old": 70.5
+},
+{
+"time": "2026-12-30T11:41+10:00",
+"store": "mint",
+"card": 111,
+"condition": "NM",
+"price": 4.0,
+"url": "https://mintcollectables.com.au/products/mega-gengar-ex-125-217-me-ascended-heroes-holofoil?variant=57638716047524",
+"type": "price-up",
+"old": 3.5
+},
+{
+"time": "2026-12-30T11:41+10:00",
+"store": "misty",
+"card": 60,
+"condition": "",
+"price": 15.48,
+"url": "https://mistyscollectables.com.au/cards/cmqz5c1yz3ipj11fkja88v8t5",
+"type": "price-down",
+"old": 15.56
+},
+{
+"time": "2026-12-30T11:41+10:00",
+"store": "misty",
+"card": 73,
+"condition": "",
+"price": 14.52,
+"url": "https://mistyscollectables.com.au/cards/cmqz57qvm1fbj11fk9evrofe1",
+"type": "price-up",
+"old": 14.11
+},
+{
+"time": "2026-12-30T11:41+10:00",
+"store": "misty",
+"card": 107,
+"condition": "",
+"price": 4.11,
+"url": "https://mistyscollectables.com.au/cards/cmqz57qvm1fbj11fk9evrofe1",
+"type": "price-down",
+"old": 4.2
+},
+{
+"time": "2026-12-30T11:41+10:00",
+"store": "misty",
+"card": 75,
+"condition": "",
+"price": 2.86,
+"url": "https://mistyscollectables.com.au/cards/cmqz5774m16fl11fkm2i17a5r",
+"type": "price-down",
+"old": 2.87
+},
+{
+"time": "2026-12-30T11:41+10:00",
+"store": "misty",
+"card": 109,
+"condition": "",
+"price": 11.05,
+"url": "https://mistyscollectables.com.au/cards/cmqz572h113jl11fkvnv7ie6z",
+"type": "price-up",
+"old": 10.95
+},
+{
+"time": "2026-12-30T11:41+10:00",
+"store": "card-house",
+"card": 80,
+"condition": "Near Mint",
+"price": 57.5,
+"url": "https://www.cardhouse.com.au/products/mega-gengar-ex-269-217-holofoil-me-ascended-heroes-mega-attack-rare?variant=45114870563007",
+"type": "price-up",
+"old": 57.0
+},
+{
+"time": "2026-12-30T11:41+10:00",
+"store": "card-house",
+"card": 70,
+"condition": "Lightly Played Holofoil",
+"price": 11.25,
+"url": "https://www.cardhouse.com.au/products/gengar-066-196-sword-shield-lost-origin?variant=42397218996415",
+"type": "price-down",
+"old": 12.15
+},
+{
 "time": "2026-12-30T02:49+10:00",
 "store": "evo-orion",
 "card": 80,
