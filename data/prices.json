@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T20:47+10:00",
+"updated": "2026-12-31T11:43+10:00",
 "listings": [
 {
 "store": "misty",
@@ -4956,8 +4956,8 @@
 "title": "EX Trainer Kit 2 - Plusle & Minun",
 "price": null,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-2-plusle-minun",
-"image": "https://images.scrydex.com/pokemon/tk2a-s1/large",
+"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-2-plusle-minun-tk2b-s1",
+"image": "https://images.scrydex.com/pokemon/tk2b-s1/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -4976,8 +4976,8 @@
 "title": "EX Trainer Kit 2 - Plusle & Minun",
 "price": null,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-2-plusle-minun-tk2b-s1",
-"image": "https://images.scrydex.com/pokemon/tk2b-s1/large",
+"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-2-plusle-minun",
+"image": "https://images.scrydex.com/pokemon/tk2a-s1/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -16860,26 +16860,6 @@
 "skip": null,
 "first_seen": "2026-11-07T11:01+10:00",
 "changed": "2026-11-07T11:01+10:00"
-},
-{
-"store": "evo",
-"title": "Pokemon Pitch Black Booster Pack",
-"price": 10.0,
-"available": true,
-"url": "https://www.evogames.com.au/product/pokemon-pitch-black-booster-pack/ABANE46DJLMV74KJB35UNJYM",
-"image": "https://145776091.cdn6.editmysite.com/uploads/1/4/5/7/145776091/ZTRXL2K6TH565BMDNZEER7WX.jpeg",
-"lang": "EN",
-"auto_packs": null,
-"variant": null,
-"category": "pack",
-"set": "Pitch Black",
-"year": 2026,
-"product": null,
-"packs": 1,
-"key": "pack|Pitch Black",
-"skip": null,
-"first_seen": "2026-12-17T19:52+10:00",
-"changed": "2026-12-17T19:52+10:00"
 },
 {
 "store": "evo",
