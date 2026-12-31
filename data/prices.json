@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T11:43+10:00",
+"updated": "2026-12-31T20:57+10:00",
 "listings": [
 {
 "store": "misty",
@@ -16723,6 +16723,26 @@
 },
 {
 "store": "evo",
+"title": "Pokemon | Mega Brave Korean Booster Box",
+"price": 95.0,
+"available": true,
+"url": "https://www.evogames.com.au/product/pokemon-mega-brave-korean-booster-box/3CKPYBGE5QMY7VKGGCOUPHUA",
+"image": "https://145776091.cdn6.editmysite.com/uploads/1/4/5/7/145776091/YMPENN5Q6NUVWLOG3JWWCWYC.png",
+"lang": "KOR",
+"auto_packs": null,
+"variant": null,
+"category": "box",
+"set": null,
+"year": null,
+"product": null,
+"packs": 36,
+"key": "KOR|box|pokemon mega brave korean booster box",
+"skip": null,
+"first_seen": "2026-12-31T20:57+10:00",
+"changed": "2026-12-31T20:57+10:00"
+},
+{
+"store": "evo",
 "title": "Pokemon Learn 2 Play Session 2 (18th & 19th Jan)",
 "price": 15.0,
 "available": true,
@@ -16843,6 +16863,26 @@
 },
 {
 "store": "evo",
+"title": "Pokemon | Battle Partners Korean Booster Box",
+"price": 105.0,
+"available": true,
+"url": "https://www.evogames.com.au/product/pokemon-battle-partners-korean-booster-box/7MKU7MD5SPMKVBJ5VTSQXFXL",
+"image": "https://145776091.cdn6.editmysite.com/uploads/1/4/5/7/145776091/X4TTSVESRU2VCXTERQOX5ISM.jpeg",
+"lang": "KOR",
+"auto_packs": null,
+"variant": null,
+"category": "box",
+"set": null,
+"year": null,
+"product": null,
+"packs": 36,
+"key": "KOR|box|pokemon battle partners korean booster box",
+"skip": null,
+"first_seen": "2026-12-31T20:57+10:00",
+"changed": "2026-12-31T20:57+10:00"
+},
+{
+"store": "evo",
 "title": "Pokemon | White Flare Korean Booster Box",
 "price": 135.0,
 "available": true,
@@ -16908,23 +16948,23 @@
 },
 {
 "store": "evo",
-"title": "Pokémon | Korean 30th Celebration Booster Box",
-"price": 290.0,
+"title": "Pokemon | Heat Wave Arena Korean Booster Box",
+"price": 95.0,
 "available": true,
-"url": "https://www.evogames.com.au/product/pok-mon-korean-30th-celebration-booster-box/CDII3CJDBTNOD5ZQN2ESE25W",
-"image": "https://145776091.cdn6.editmysite.com/uploads/1/4/5/7/145776091/NVVF5VFG4LBFQHACX6LX5SF2.jpeg",
+"url": "https://www.evogames.com.au/product/pokemon-heat-wave-arena-korean-booster-box/EBBMKPQTBV4OFQYFQXZL4JBM",
+"image": "https://145776091.cdn6.editmysite.com/uploads/1/4/5/7/145776091/ZEXBB4EEYPW7ZJ6KOHDW24KC.png",
 "lang": "KOR",
 "auto_packs": null,
 "variant": null,
 "category": "box",
-"set": "30th Celebration",
-"year": 2026,
+"set": null,
+"year": null,
 "product": null,
 "packs": 36,
-"key": "KOR|box|30th Celebration",
+"key": "KOR|box|pokemon heat wave arena korean booster box",
 "skip": null,
-"first_seen": "2026-12-21T20:36+10:00",
-"changed": "2026-12-21T20:36+10:00"
+"first_seen": "2026-12-31T20:57+10:00",
+"changed": "2026-12-31T20:57+10:00"
 },
 {
 "store": "evo",
@@ -16945,6 +16985,26 @@
 "skip": null,
 "first_seen": "2026-11-18T04:36+10:00",
 "changed": "2026-11-18T04:36+10:00"
+},
+{
+"store": "evo",
+"title": "Pokemon | Korean 30th Celebrations Booster Pack",
+"price": 16.0,
+"available": true,
+"url": "https://www.evogames.com.au/product/pokemon-korean-30th-celebrations-booster-pack/EWKNE7UNIJ3GTVCH7YDKC3QY",
+"image": "https://145776091.cdn6.editmysite.com/uploads/1/4/5/7/145776091/X43LBQCDDSRTEG2V5RBFC6K6.jpeg",
+"lang": "KOR",
+"auto_packs": null,
+"variant": null,
+"category": "pack",
+"set": "Celebrations",
+"year": 2021,
+"product": null,
+"packs": 1,
+"key": "KOR|pack|Celebrations",
+"skip": null,
+"first_seen": "2026-12-31T20:57+10:00",
+"changed": "2026-12-31T20:57+10:00"
 },
 {
 "store": "evo",
@@ -17425,6 +17485,26 @@
 "skip": null,
 "first_seen": "2026-12-17T19:52+10:00",
 "changed": "2026-12-17T19:52+10:00"
+},
+{
+"store": "evo",
+"title": "Pokemon League Cup - 09/01/27",
+"price": 30.0,
+"available": true,
+"url": "https://www.evogames.com.au/product/pokemon-league-cup-09-01-27/XVRISKU2LRC4IDRWJHYQVX7Y",
+"image": "https://145776091.cdn6.editmysite.com/uploads/1/4/5/7/145776091/ANNCN2M5JL44MXJR7C6D76FM.png",
+"lang": "EN",
+"auto_packs": null,
+"variant": null,
+"category": "other",
+"set": null,
+"year": null,
+"product": null,
+"packs": null,
+"key": "other|pokemon league cup - 09 01 27",
+"skip": null,
+"first_seen": "2026-12-31T20:57+10:00",
+"changed": "2026-12-31T20:57+10:00"
 },
 {
 "store": "evo",
@@ -28685,7 +28765,7 @@
 "store": "gatekeepers",
 "title": "Pokemon: Brilliant Stars Sleeved Booster Pack",
 "price": 30.0,
-"available": true,
+"available": false,
 "url": "https://gatekeeperstcg.com/products/pokemon-brilliant-stars-sleeved-booster-pack",
 "image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/71v3Fk7Y4OL.jpg?v=1793263360",
 "lang": "EN",
@@ -28699,13 +28779,13 @@
 "key": "blister-single|Brilliant Stars",
 "skip": null,
 "first_seen": null,
-"changed": null
+"changed": "2026-12-31T20:57+10:00"
 },
 {
 "store": "gatekeepers",
 "title": "Pokemon: Paldea Evolved Sleeved Booster Pack",
 "price": 25.0,
-"available": true,
+"available": false,
 "url": "https://gatekeeperstcg.com/products/pokemon-paldea-evolved-sleeved-booster-pack",
 "image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/images_2.jpg?v=1793263441",
 "lang": "EN",
@@ -28719,7 +28799,7 @@
 "key": "blister-single|Paldea Evolved",
 "skip": null,
 "first_seen": null,
-"changed": null
+"changed": "2026-12-31T20:57+10:00"
 },
 {
 "store": "gatekeepers",
@@ -28845,7 +28925,7 @@
 "store": "gatekeepers",
 "title": "Pokemon: Terastal Festival Booster Box",
 "price": 240.0,
-"available": true,
+"available": false,
 "url": "https://gatekeeperstcg.com/products/pokemon-terastal-festival-booster-box",
 "image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/terastal-festival-ex-booster-box-no-shrink-japanese-pokemon-tcg-gd-games-blake-1.webp?v=1790660193",
 "lang": "JP",
@@ -28859,7 +28939,7 @@
 "key": "JP|box|pokemon terastal festival booster box",
 "skip": null,
 "first_seen": "2026-11-06T21:58+10:00",
-"changed": "2026-11-06T21:58+10:00"
+"changed": "2026-12-31T20:57+10:00"
 },
 {
 "store": "gatekeepers",
@@ -28940,6 +29020,26 @@
 "skip": null,
 "first_seen": "2026-12-04T07:00+10:00",
 "changed": "2026-12-04T07:00+10:00"
+},
+{
+"store": "gatekeepers",
+"title": "Pikachu #25 Topps Chrome Trading Cards Series 1 Pokemon NM (rainbow foil)",
+"price": 300.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/pikachu-25-topps-chrome-trading-cards-series-1-pokemon-nm-rainbow-foil-136797",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/a92f94ccc398c5511853bbabdf132320.jpg?v=1798689472",
+"lang": "EN",
+"auto_packs": null,
+"variant": null,
+"category": "other",
+"set": null,
+"year": null,
+"product": null,
+"packs": null,
+"key": "other|pikachu #25 topps chrome trading cards series 1 pokemon nm rainbow foil",
+"skip": null,
+"first_seen": "2026-12-31T20:57+10:00",
+"changed": "2026-12-31T20:57+10:00"
 },
 {
 "store": "gatekeepers",
@@ -29025,7 +29125,7 @@
 "store": "gatekeepers",
 "title": "Pokemon: Destined Rivals Booster Box",
 "price": 650.0,
-"available": true,
+"available": false,
 "url": "https://gatekeeperstcg.com/products/pokemon-destined-rivals-booster-box",
 "image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/10-1012-748x1024.webp?v=1796284694",
 "lang": "EN",
@@ -29039,7 +29139,7 @@
 "key": "box|Destined Rivals",
 "skip": null,
 "first_seen": "2026-12-04T07:00+10:00",
-"changed": "2026-12-04T07:00+10:00"
+"changed": "2026-12-31T20:57+10:00"
 },
 {
 "store": "gatekeepers",
@@ -29805,7 +29905,7 @@
 "store": "gatekeepers",
 "title": "Pokemon: Abyss Eye Booster Box",
 "price": 130.0,
-"available": true,
+"available": false,
 "url": "https://gatekeeperstcg.com/products/pokemon-abyss-eye-booster-box",
 "image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/s-l960_1_a06fbb4c-f664-4b78-abda-a5ea4cb2ad75.webp?v=1790660300",
 "lang": "JP",
@@ -29819,13 +29919,13 @@
 "key": "JP|box|pokemon abyss eye booster box",
 "skip": null,
 "first_seen": "2026-11-06T21:58+10:00",
-"changed": "2026-11-06T21:58+10:00"
+"changed": "2026-12-31T20:57+10:00"
 },
 {
 "store": "gatekeepers",
 "title": "Pokemon: Mega Symphonia Booster Box",
 "price": 130.0,
-"available": true,
+"available": false,
 "url": "https://gatekeeperstcg.com/products/pokemon-mega-symphonia-booster-box",
 "image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/pokemon-card-game-mega-expansion-pack-mega-symphonia-set-of-30--p-857367.2.webp?v=1790660511",
 "lang": "JP",
@@ -29839,13 +29939,13 @@
 "key": "JP|box|pokemon mega symphonia booster box",
 "skip": null,
 "first_seen": "2026-11-06T21:58+10:00",
-"changed": "2026-11-06T21:58+10:00"
+"changed": "2026-12-31T20:57+10:00"
 },
 {
 "store": "gatekeepers",
 "title": "Pokemon: Mega Brave Booster Box",
 "price": 140.0,
-"available": true,
+"available": false,
 "url": "https://gatekeeperstcg.com/products/pokemon-mega-brave-booster-box",
 "image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/61jz2Gt8BqL._AC_UF894_1000_QL80.jpg?v=1790660471",
 "lang": "JP",
@@ -29859,7 +29959,7 @@
 "key": "JP|box|pokemon mega brave booster box",
 "skip": null,
 "first_seen": "2026-11-06T21:58+10:00",
-"changed": "2026-11-06T21:58+10:00"
+"changed": "2026-12-31T20:57+10:00"
 },
 {
 "store": "gatekeepers",
@@ -29885,7 +29985,7 @@
 "store": "gatekeepers",
 "title": "Pokemon: Ninja Spinner Booster Box",
 "price": 140.0,
-"available": true,
+"available": false,
 "url": "https://gatekeeperstcg.com/products/pokemon-ninja-spinner-booster-box",
 "image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/135095880253470.jpg?v=1790660365",
 "lang": "JP",
@@ -29899,7 +29999,7 @@
 "key": "JP|box|pokemon ninja spinner booster box",
 "skip": null,
 "first_seen": "2026-11-06T21:58+10:00",
-"changed": "2026-11-06T21:58+10:00"
+"changed": "2026-12-31T20:57+10:00"
 },
 {
 "store": "gatekeepers",

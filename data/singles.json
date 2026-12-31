@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T11:43+10:00",
+"updated": "2026-12-31T20:57+10:00",
 "singles": [
 {
 "store": "eden",
@@ -160,6 +160,366 @@
 "image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/4b8a3f3ac2de87c7de69f19390bb095a.jpg?v=1795158696",
 "set": null,
 "year": null
+},
+{
+"store": "gatekeepers",
+"title": "Tyranitar V 155/163 Ultra Rare Battle Styles Pokemon Holo NM",
+"price": 350.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/tyranitar-v-155163-ultra-rare-battle-styles-pokemon-holo-nm-124389",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/68f8466c0ef5c114002f1df223100fc8.jpg?v=1798689480",
+"set": "Battle Styles",
+"year": 2021
+},
+{
+"store": "gatekeepers",
+"title": "Umbreon V 189/203 Ultra Rare Evolving Skies Pokemon Holo NM",
+"price": 500.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/umbreon-v-189203-ultra-rare-evolving-skies-pokemon-holo-nm-303987",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/92f21b8bd474581f9f686b79ee7faed4.jpg?v=1798689479",
+"set": "Evolving Skies",
+"year": 2021
+},
+{
+"store": "gatekeepers",
+"title": "Espeon V 180/203 Ultra Rare Evolving Skies Pokemon Holo NM",
+"price": 300.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/espeon-v-180203-ultra-rare-evolving-skies-pokemon-holo-nm-600718",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/d766f6aa7f5a6b7f299db0392f39b802.jpg?v=1798689477",
+"set": "Evolving Skies",
+"year": 2021
+},
+{
+"store": "gatekeepers",
+"title": "Gengar EX 114/119 Ultra Rare Phantom Forces Pokemon Holo MP",
+"price": 1000.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/gengar-ex-114119-ultra-rare-phantom-forces-pokemon-holo-mp-929131",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/03f3da30c4f7806112b9d06a6b9b11af.jpg?v=1798689476",
+"set": "Phantom Forces",
+"year": 2014
+},
+{
+"store": "gatekeepers",
+"title": "Blastoise 2/102 Holo Rare Base Set Unlimited Pokemon LP",
+"price": 325.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/blastoise-2102-holo-rare-base-set-unlimited-pokemon-lp-034735",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/157962b2d83bb5d1c2135c9aa221986b.jpg?v=1798689475",
+"set": "Base Set",
+"year": 1999
+},
+{
+"store": "gatekeepers",
+"title": "Glaceon VMAX 209/203 Alternate Art Evolving Skies Pokemon Holo NM",
+"price": 450.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/glaceon-vmax-209203-alternate-art-evolving-skies-pokemon-holo-nm-202448",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/860183040c2e899069102dee371606b0.jpg?v=1798689474",
+"set": "Evolving Skies",
+"year": 2021
+},
+{
+"store": "gatekeepers",
+"title": "Espeon ex 155/131 Holo Special Illustration Rare Prismatic Evolutions Pokemon NM",
+"price": 350.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/espeon-ex-155131-holo-special-illustration-rare-prismatic-evolutions-pokemon-nm-730963",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/ba5a6b3d66bc40804979ea851ec5d5d0.jpg?v=1798689471",
+"set": "Prismatic Evolutions",
+"year": 2025
+},
+{
+"store": "gatekeepers",
+"title": "Sceptile ex 96/100 Ultra Rare Crystal Guardians Pokemon Holo LP",
+"price": 345.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/sceptile-ex-96100-ultra-rare-crystal-guardians-pokemon-holo-lp-596881",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/8ec40c589a9500e47ea4e549bbe9c6e3.jpg?v=1798689470",
+"set": "EX Crystal Guardians",
+"year": 2006
+},
+{
+"store": "gatekeepers",
+"title": "Nidoqueen H21/H32 Holo Rare Skyridge Pokemon LP",
+"price": 435.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/nidoqueen-h21h32-holo-rare-skyridge-pokemon-lp-010626",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/033d898dd59295a01c68f0d34fdce17b.jpg?v=1798689469",
+"set": "Skyridge",
+"year": 2003
+},
+{
+"store": "gatekeepers",
+"title": "Nidoran M 83/110 Common Legendary Collection Pokemon Reverse Holo NM",
+"price": 450.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/nidoran-m-83110-common-legendary-collection-pokemon-reverse-holo-nm-619058",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/d097236abe6b0982c9b6330705870911.jpg?v=1798689468",
+"set": "Legendary Collection",
+"year": 2002
+},
+{
+"store": "gatekeepers",
+"title": "Lugia V 186/195 Ultra Rare Silver Tempest Pokemon Holo NM",
+"price": 700.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/lugia-v-186195-ultra-rare-silver-tempest-pokemon-holo-nm-676712",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/02d9f3beb4e6eff746c1b71d9688bf07.jpg?v=1798689466",
+"set": "Silver Tempest",
+"year": 2022
+},
+{
+"store": "gatekeepers",
+"title": "Shining Celebi 106/105 Secret Rare Neo Destiny Pokemon Unlimited Holo HP",
+"price": 750.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/shining-celebi-106105-secret-rare-neo-destiny-pokemon-unlimited-holo-hp-006949",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/becacc4fcc5a23086108fe9767669059.jpg?v=1798689465",
+"set": "Neo Destiny",
+"year": 2002
+},
+{
+"store": "gatekeepers",
+"title": "Dragonite ex 91/101 Ultra Rare Dragon Frontiers Pokemon Holo NM 2",
+"price": 650.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/dragonite-ex-91101-ultra-rare-dragon-frontiers-pokemon-holo-nm-2-841134",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/2f20196f2de988d829bbf11f9d807b6c.jpg?v=1798689464",
+"set": "EX Dragon Frontiers",
+"year": 2006
+},
+{
+"store": "gatekeepers",
+"title": "Dragonite ex 91/101 Ultra Rare Dragon Frontiers Pokemon Holo NM 1",
+"price": 650.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/dragonite-ex-91101-ultra-rare-dragon-frontiers-pokemon-holo-nm-1-841135",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/53c358d41b545565d7bea72d7ec47ed7.jpg?v=1798689463",
+"set": "EX Dragon Frontiers",
+"year": 2006
+},
+{
+"store": "gatekeepers",
+"title": "Charizard ex 234/091 Special Illustration Rare Paldean Fates Pokemon Holo NM 2",
+"price": 400.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/charizard-ex-234091-special-illustration-rare-paldean-fates-pokemon-holo-nm-2-104092",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/c778b9a39bbd12eea0a4e6daedc93e02.jpg?v=1798689462",
+"set": "Paldean Fates",
+"year": 2024
+},
+{
+"store": "gatekeepers",
+"title": "Charizard ex 234/091 Special Illustration Rare Paldean Fates Pokemon Holo NM 1",
+"price": 400.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/charizard-ex-234091-special-illustration-rare-paldean-fates-pokemon-holo-nm-1-104093",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/1ff3fc4f3da64201994e1bd80bfc93be.jpg?v=1798689460",
+"set": "Paldean Fates",
+"year": 2024
+},
+{
+"store": "gatekeepers",
+"title": "Charizard GX SV49/SV94 Shiny Ultra Rare Hidden Fates Shiny Vault Pokemon Holo NM",
+"price": 1100.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/charizard-gx-sv49sv94-shiny-ultra-rare-hidden-fates-shiny-vault-pokemon-holo-nm-257981",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/5e69380a801818aac91dd3fd6d243f91.jpg?v=1798689459",
+"set": "Hidden Fates",
+"year": 2019
+},
+{
+"store": "gatekeepers",
+"title": "Articuno EX 132/135 Ultra Rare Plasma Storm Pokemon Holo LP",
+"price": 600.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/articuno-ex-132135-ultra-rare-plasma-storm-pokemon-holo-lp-555240",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/809e82aab3a72d261181dd55b72f39cd.jpg?v=1798689458",
+"set": "Plasma Storm",
+"year": 2013
+},
+{
+"store": "gatekeepers",
+"title": "Lugia EX 134/135 Ultra Rare Plasma Storm Pokemon Holo MP",
+"price": 2450.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/lugia-ex-134135-ultra-rare-plasma-storm-pokemon-holo-mp-543700",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/d2f60f8ab828d5af5705842ad500c4b4.jpg?v=1798689457",
+"set": "Plasma Storm",
+"year": 2013
+},
+{
+"store": "gatekeepers",
+"title": "Deoxys EX 111/116 Ultra Rare Plasma Freeze Pokemon Holo MP",
+"price": 750.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/deoxys-ex-111116-ultra-rare-plasma-freeze-pokemon-holo-mp-239748",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/1490a80b73e2c92338b849dfdce1130b.jpg?v=1798689456",
+"set": "Plasma Freeze",
+"year": 2013
+},
+{
+"store": "gatekeepers",
+"title": "Dialga EX 99/101 Ultra Rare Plasma Blast Pokemon Holo LP",
+"price": 700.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/dialga-ex-99101-ultra-rare-plasma-blast-pokemon-holo-lp-478772",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/d6c905302b0c4d379136bc28dd5c671f.jpg?v=1798689454",
+"set": "Plasma Blast",
+"year": 2013
+},
+{
+"store": "gatekeepers",
+"title": "Palkia EX 100/101 Ultra Rare Plasma Blast Pokemon Holo LP",
+"price": 900.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/palkia-ex-100101-ultra-rare-plasma-blast-pokemon-holo-lp-453116",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/ad50f87a860d73d365c32bdebdbe5449.jpg?v=1798689453",
+"set": "Plasma Blast",
+"year": 2013
+},
+{
+"store": "gatekeepers",
+"title": "Gengar 94/102 Prime HGSS Triumphant Pokemon Holo LP",
+"price": 1500.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/gengar-94102-prime-hgss-triumphant-pokemon-holo-lp-138550",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/3a26076d5b6e188da4d66636e591670b.jpg?v=1798689452",
+"set": "Triumphant",
+"year": 2010
+},
+{
+"store": "gatekeepers",
+"title": "Rayquaza GX 177A/168 Promo Alternate Art Promos Pokemon Holo NM",
+"price": 300.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/rayquaza-gx-177a168-promo-alternate-art-promos-pokemon-holo-nm-156268",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/26f924e66675cfe8b4bcda485e66b183.jpg?v=1798689451",
+"set": null,
+"year": null
+},
+{
+"store": "gatekeepers",
+"title": "Giratina V 186/196 Ultra Rare Lost Origin Pokemon Holo LP",
+"price": 1000.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/giratina-v-186196-ultra-rare-lost-origin-pokemon-holo-lp-494858",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/9c38bab410a78b0044620c0734bf2b9b.jpg?v=1798689450",
+"set": "Lost Origin",
+"year": 2022
+},
+{
+"store": "gatekeepers",
+"title": "Charizard 003/034 Classic Collection Trading Card Game Classic Pokemon Holo NM",
+"price": 300.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/charizard-003034-classic-collection-trading-card-game-classic-pokemon-holo-nm-729829",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/062c953472f22862400abb385135cf55.jpg?v=1798689449",
+"set": null,
+"year": null
+},
+{
+"store": "gatekeepers",
+"title": "Charizard 4/130 Rare Base Set 2 Pokemon Holo HP (swirl) 2",
+"price": 375.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/charizard-4130-rare-base-set-2-pokemon-holo-hp-swirl-2-806569",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/14058627a3b2b45baad680d5f0d2ba12.jpg?v=1798689447",
+"set": "Base Set 2",
+"year": 2000
+},
+{
+"store": "gatekeepers",
+"title": "Charizard 4/130 Rare Base Set 2 Pokemon Holo HP (swirl) 1",
+"price": 375.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/charizard-4130-rare-base-set-2-pokemon-holo-hp-swirl-1-806568",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/43f387612fc5d0904114f6bef3fe0bb7.jpg?v=1798689446",
+"set": "Base Set 2",
+"year": 2000
+},
+{
+"store": "gatekeepers",
+"title": "Charizard V 079/073 Secret Rare Champion's Path Pokemon Holo NM",
+"price": 350.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/charizard-v-079073-secret-rare-champions-path-pokemon-holo-nm-862366",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/8ade6179ff7d1aa8d6cf8ec0d4da4f05.jpg?v=1798689445",
+"set": "Champion's Path",
+"year": 2020
+},
+{
+"store": "gatekeepers",
+"title": "Charizard EX 100/106 Ultra Rare Flashfire Pokemon Holo MP",
+"price": 350.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/charizard-ex-100106-ultra-rare-flashfire-pokemon-holo-mp-085361",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/1a4f70a8c106e7783a7fff2597ff29c7.jpg?v=1798689443",
+"set": "Flashfire",
+"year": 2014
+},
+{
+"store": "gatekeepers",
+"title": "Charizard 136/135 Secret Rare Plasma Storm Pokemon Holo LP",
+"price": 1800.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/charizard-136135-secret-rare-plasma-storm-pokemon-holo-lp-328832",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/ad12d8c07985c5a1c1770a5918a0571c.jpg?v=1798689443",
+"set": "Plasma Storm",
+"year": 2013
+},
+{
+"store": "gatekeepers",
+"title": "Charizard 4/102 Holo Rare Base Set Unlimited Pokemon MP",
+"price": 750.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/charizard-4102-holo-rare-base-set-unlimited-pokemon-mp-876635",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/8e4dc33a2cceb65de47d7e3ffbc60e79.jpg?v=1798689441",
+"set": "Base Set",
+"year": 1999
+},
+{
+"store": "gatekeepers",
+"title": "Shining Raichu 111/105 Secret Rare Neo Destiny Pokemon Unlimited Holo MP",
+"price": 675.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/shining-raichu-111105-secret-rare-neo-destiny-pokemon-unlimited-holo-mp-166952",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/588a1107ffc14cd24bfa98c6a6e5e85b.jpg?v=1798689440",
+"set": "Neo Destiny",
+"year": 2002
+},
+{
+"store": "gatekeepers",
+"title": "Mega Gengar ex 284/217 Special Illustration Rare Ascended Heroes Pokemon Holo NM 2",
+"price": 1000.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/mega-gengar-ex-284217-special-illustration-rare-ascended-heroes-pokemon-holo-nm-2-939120",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/e560d520ed470c23b90c8dcce339e9c9.jpg?v=1798689439",
+"set": "Ascended Heroes",
+"year": 2026
+},
+{
+"store": "gatekeepers",
+"title": "Mega Gengar ex 284/217 Special Illustration Rare Ascended Heroes Pokemon Holo NM 1",
+"price": 1000.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/mega-gengar-ex-284217-special-illustration-rare-ascended-heroes-pokemon-holo-nm-1-939119",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/5e443f0e3472fbcef25bd7450e5d45e7.jpg?v=1798689438",
+"set": "Ascended Heroes",
+"year": 2026
+},
+{
+"store": "gatekeepers",
+"title": "Latios EX 113/116 Ultra Rare Plasma Freeze Pokemon Holo MP",
+"price": 350.0,
+"available": true,
+"url": "https://gatekeeperstcg.com/products/latios-ex-113116-ultra-rare-plasma-freeze-pokemon-holo-mp-939842",
+"image": "https://cdn.shopify.com/s/files/1/0799/4179/6058/files/478fdee5b8b5703b597ac1c36829725a.jpg?v=1798689436",
+"set": "Plasma Freeze",
+"year": 2013
 },
 {
 "store": "gatekeepers",
