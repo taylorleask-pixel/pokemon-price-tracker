@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T20:57+10:00",
+"updated": "2027-01-01T11:56+10:00",
 "listings": [
 {
 "store": "misty",
@@ -200,6 +200,26 @@
 "skip": null,
 "first_seen": null,
 "changed": null
+},
+{
+"store": "misty",
+"title": "BREAKpoint Booster Box",
+"price": 7000.0,
+"available": true,
+"url": "https://mistyscollectables.com.au/sealed/product/breakpoint-booster-box-xy9-s2",
+"image": "https://images.scrydex.com/pokemon/xy9-s2/large",
+"lang": "EN",
+"auto_packs": null,
+"variant": null,
+"category": "box",
+"set": "BREAKpoint",
+"year": 2016,
+"product": null,
+"packs": 36,
+"key": "box|BREAKpoint",
+"skip": null,
+"first_seen": "2027-01-01T11:56+10:00",
+"changed": "2027-01-01T11:56+10:00"
 },
 {
 "store": "misty",
@@ -738,6 +758,26 @@
 },
 {
 "store": "misty",
+"title": "Sun & Moon Booster Box",
+"price": 1750.0,
+"available": true,
+"url": "https://mistyscollectables.com.au/sealed/product/sun-moon-booster-box",
+"image": "https://images.scrydex.com/pokemon/sm1-s2/large",
+"lang": "EN",
+"auto_packs": null,
+"variant": null,
+"category": "box",
+"set": "Sun & Moon",
+"year": 2017,
+"product": null,
+"packs": 36,
+"key": "box|Sun & Moon",
+"skip": null,
+"first_seen": "2027-01-01T11:56+10:00",
+"changed": "2027-01-01T11:56+10:00"
+},
+{
+"store": "misty",
 "title": "Sun & Moon Mega Camerupt EX Premium Collection",
 "price": 617.5,
 "available": true,
@@ -898,6 +938,26 @@
 },
 {
 "store": "misty",
+"title": "Unified Minds Booster Box",
+"price": 6000.0,
+"available": true,
+"url": "https://mistyscollectables.com.au/sealed/product/unified-minds-booster-box",
+"image": "https://images.scrydex.com/pokemon/sm11-s2/large",
+"lang": "EN",
+"auto_packs": null,
+"variant": null,
+"category": "box",
+"set": "Unified Minds",
+"year": 2019,
+"product": null,
+"packs": 36,
+"key": "box|Unified Minds",
+"skip": null,
+"first_seen": "2027-01-01T11:56+10:00",
+"changed": "2027-01-01T11:56+10:00"
+},
+{
+"store": "misty",
 "title": "Vstar Universe Booster Box (JPN)",
 "price": 299.0,
 "available": true,
@@ -932,31 +992,6 @@
 "product": null,
 "packs": 11,
 "key": "etb|White Flare|Pokémon Center",
-"skip": null,
-"first_seen": null,
-"changed": null
-},
-{
-"store": "misty",
-"title": "XY 3-Pack Blister; Xerneas Promo with Pikachu Coin · (not mint, see photo)",
-"price": 499.95,
-"available": true,
-"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-xerneas-promo-with-pikachu-coin",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubz904a5xigah7q79mj5xiv/art-540f3c06.png",
-"lang": "EN",
-"auto_packs": [
-{
-"set": "XY",
-"qty": 3
-}
-],
-"variant": null,
-"category": "blister-multi",
-"set": "XY",
-"year": 2014,
-"product": null,
-"packs": 3,
-"key": "blister-multi|xy 3-pack blister; xerneas promo with pikachu coin not mint see photo",
 "skip": null,
 "first_seen": null,
 "changed": null
@@ -4956,8 +4991,8 @@
 "title": "EX Trainer Kit 2 - Plusle & Minun",
 "price": null,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-2-plusle-minun-tk2b-s1",
-"image": "https://images.scrydex.com/pokemon/tk2b-s1/large",
+"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-2-plusle-minun",
+"image": "https://images.scrydex.com/pokemon/tk2a-s1/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -4976,8 +5011,8 @@
 "title": "EX Trainer Kit 2 - Plusle & Minun",
 "price": null,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-2-plusle-minun",
-"image": "https://images.scrydex.com/pokemon/tk2a-s1/large",
+"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-2-plusle-minun-tk2b-s1",
+"image": "https://images.scrydex.com/pokemon/tk2b-s1/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -5664,26 +5699,6 @@
 {
 "store": "misty",
 "title": "Fusion Strike Build & Battle Stadium",
-"price": 474.74,
-"available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/fusion-strike-build-battle-stadium-swsh8-s8",
-"image": "https://images.scrydex.com/pokemon/swsh8-s8/large",
-"lang": "EN",
-"auto_packs": null,
-"variant": null,
-"category": "other",
-"set": "Fusion Strike",
-"year": 2021,
-"product": "Fusion Strike Build & Battle Stadium",
-"packs": 12,
-"key": "other|Fusion Strike Build & Battle Stadium",
-"skip": null,
-"first_seen": null,
-"changed": null
-},
-{
-"store": "misty",
-"title": "Fusion Strike Build & Battle Stadium",
 "price": 449.0,
 "available": false,
 "url": "https://mistyscollectables.com.au/sealed/product/fusion-strike-build-battle-stadium",
@@ -5700,6 +5715,26 @@
 "skip": null,
 "first_seen": null,
 "changed": "2026-11-19T21:41+10:00"
+},
+{
+"store": "misty",
+"title": "Fusion Strike Build & Battle Stadium",
+"price": 474.74,
+"available": false,
+"url": "https://mistyscollectables.com.au/sealed/product/fusion-strike-build-battle-stadium-swsh8-s8",
+"image": "https://images.scrydex.com/pokemon/swsh8-s8/large",
+"lang": "EN",
+"auto_packs": null,
+"variant": null,
+"category": "other",
+"set": "Fusion Strike",
+"year": 2021,
+"product": "Fusion Strike Build & Battle Stadium",
+"packs": 12,
+"key": "other|Fusion Strike Build & Battle Stadium",
+"skip": null,
+"first_seen": null,
+"changed": null
 },
 {
 "store": "misty",
@@ -16036,8 +16071,8 @@
 "title": "XY 3-Pack Blister with Groudon Pin · (not mint, see photo)",
 "price": 1000.0,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-with-groudon-pin",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubzpg3n5xjuah7qrjl1jb8r/art-7be46e5a.png",
+"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-with-groudon-pin-2",
+"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubzqyr15xk2ah7qyzvs1dpa/art-e67e3f94.png",
 "lang": "EN",
 "auto_packs": [
 {
@@ -16061,8 +16096,8 @@
 "title": "XY 3-Pack Blister with Groudon Pin · (not mint, see photo)",
 "price": 1000.0,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-with-groudon-pin-2",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubzqyr15xk2ah7qyzvs1dpa/art-e67e3f94.png",
+"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-with-groudon-pin",
+"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubzpg3n5xjuah7qrjl1jb8r/art-7be46e5a.png",
 "lang": "EN",
 "auto_packs": [
 {
@@ -16080,6 +16115,31 @@
 "skip": null,
 "first_seen": null,
 "changed": null
+},
+{
+"store": "misty",
+"title": "XY 3-Pack Blister; Xerneas Promo with Pikachu Coin · (not mint, see photo)",
+"price": 499.95,
+"available": false,
+"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-xerneas-promo-with-pikachu-coin",
+"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubz904a5xigah7q79mj5xiv/art-540f3c06.png",
+"lang": "EN",
+"auto_packs": [
+{
+"set": "XY",
+"qty": 3
+}
+],
+"variant": null,
+"category": "blister-multi",
+"set": "XY",
+"year": 2014,
+"product": null,
+"packs": 3,
+"key": "blister-multi|xy 3-pack blister; xerneas promo with pikachu coin not mint see photo",
+"skip": null,
+"first_seen": null,
+"changed": "2027-01-01T11:56+10:00"
 },
 {
 "store": "misty",
