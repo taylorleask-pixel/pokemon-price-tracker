@@ -1,6 +1,17 @@
 {
-"updated": "2027-01-01T11:56+10:00",
+"updated": "2027-01-01T21:06+10:00",
 "events": [
+{
+"time": "2027-01-01T21:06+10:00",
+"store": "eden",
+"key": "other|Blooming Waters Premium Collection",
+"title": "Pokemon TCG - Scarlet & Violet 151 Blooming Waters Premium Collection",
+"url": "https://www.edenhunter.com.au/product/pokemon-tcg-scarlet-violet-151-blooming-waters-premium-collection/FWIOS6WQL4AZXDLWTT5UW7MU",
+"category": "other",
+"lang": "EN",
+"type": "removed",
+"old": 500.0
+},
 {
 "time": "2027-01-01T11:56+10:00",
 "store": "misty",

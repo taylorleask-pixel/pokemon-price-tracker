@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:56+10:00",
+ "updated": "2027-01-01T21:06+10:00",
  "stores": {
   "misty": {
    "ok": true,
@@ -13,8 +13,8 @@
   },
   "eden": {
    "ok": true,
-   "found": 68,
-   "kept": 39
+   "found": 67,
+   "kept": 38
   },
   "sidequest": {
    "ok": true,

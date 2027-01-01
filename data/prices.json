@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T11:56+10:00",
+"updated": "2027-01-01T21:06+10:00",
 "listings": [
 {
 "store": "misty",
@@ -17950,26 +17950,6 @@
 "skip": null,
 "first_seen": "2026-11-06T21:58+10:00",
 "changed": "2026-11-06T21:58+10:00"
-},
-{
-"store": "eden",
-"title": "Pokemon TCG - Scarlet & Violet 151 Blooming Waters Premium Collection",
-"price": 500.0,
-"available": true,
-"url": "https://www.edenhunter.com.au/product/pokemon-tcg-scarlet-violet-151-blooming-waters-premium-collection/FWIOS6WQL4AZXDLWTT5UW7MU",
-"image": "https://140825015.cdn6.editmysite.com/uploads/1/4/0/8/140825015/RVJHPOK7SKLOD6ITYXIS3WDT.jpeg",
-"lang": "EN",
-"auto_packs": null,
-"variant": null,
-"category": "other",
-"set": "151",
-"year": 2023,
-"product": "Blooming Waters Premium Collection",
-"packs": 12,
-"key": "other|Blooming Waters Premium Collection",
-"skip": null,
-"first_seen": null,
-"changed": null
 },
 {
 "store": "eden",
