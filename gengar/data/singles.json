@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T11:42+10:00",
+"updated": "2027-01-01T20:19+10:00",
 "listings": [
 {
 "store": "evo-flinders",
@@ -1996,7 +1996,7 @@
 "condition": "",
 "price": 4.54,
 "available": true,
-"stock": 19,
+"stock": 18,
 "url": "https://mistyscollectables.com.au/cards/cmqz57qvm1fbj11fk9evrofe1"
 },
 {
@@ -3027,40 +3027,45 @@
 ],
 "report": {
 "evo-flinders": {
-"ok": true,
+"ok": false,
 "count": 7,
 "cards": 7,
-"checked": "2027-01-01T11:42+10:00"
+"checked": "2027-01-01T20:19+10:00",
+"problem": "found nothing this time (site may be down), kept the last prices"
 },
 "evo-orion": {
-"ok": true,
+"ok": false,
 "count": 34,
 "cards": 34,
-"checked": "2027-01-01T11:42+10:00"
+"checked": "2027-01-01T20:19+10:00",
+"problem": "found nothing this time (site may be down), kept the last prices"
 },
 "mint": {
-"ok": true,
+"ok": false,
 "count": 101,
 "cards": 53,
-"checked": "2027-01-01T11:42+10:00"
+"checked": "2027-01-01T20:19+10:00",
+"problem": "found nothing this time (site may be down), kept the last prices"
 },
 "misty": {
 "ok": true,
 "count": 89,
 "cards": 89,
-"checked": "2027-01-01T11:42+10:00"
+"checked": "2027-01-01T20:19+10:00"
 },
 "raptor": {
-"ok": true,
+"ok": false,
 "count": 30,
 "cards": 23,
-"checked": "2027-01-01T11:42+10:00"
+"checked": "2027-01-01T20:19+10:00",
+"problem": "found nothing this time (site may be down), kept the last prices"
 },
 "card-house": {
-"ok": true,
+"ok": false,
 "count": 65,
 "cards": 65,
-"checked": "2027-01-01T11:42+10:00"
+"checked": "2027-01-01T20:19+10:00",
+"problem": "found nothing this time (site may be down), kept the last prices"
 }
 }
 }
