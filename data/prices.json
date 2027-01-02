@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T21:06+10:00",
+"updated": "2027-01-02T11:59+10:00",
 "listings": [
 {
 "store": "misty",
@@ -4951,8 +4951,8 @@
 "title": "EX Trainer Kit - Latias & Latios",
 "price": null,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-latias-latios-tk1b-s1",
-"image": "https://images.scrydex.com/pokemon/tk1b-s1/large",
+"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-latias-latios",
+"image": "https://images.scrydex.com/pokemon/tk1a-s1/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -4971,8 +4971,8 @@
 "title": "EX Trainer Kit - Latias & Latios",
 "price": null,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-latias-latios",
-"image": "https://images.scrydex.com/pokemon/tk1a-s1/large",
+"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-latias-latios-tk1b-s1",
+"image": "https://images.scrydex.com/pokemon/tk1b-s1/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -4991,8 +4991,8 @@
 "title": "EX Trainer Kit 2 - Plusle & Minun",
 "price": null,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-2-plusle-minun",
-"image": "https://images.scrydex.com/pokemon/tk2a-s1/large",
+"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-2-plusle-minun-tk2b-s1",
+"image": "https://images.scrydex.com/pokemon/tk2b-s1/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -5011,8 +5011,8 @@
 "title": "EX Trainer Kit 2 - Plusle & Minun",
 "price": null,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-2-plusle-minun-tk2b-s1",
-"image": "https://images.scrydex.com/pokemon/tk2b-s1/large",
+"url": "https://mistyscollectables.com.au/sealed/product/ex-trainer-kit-2-plusle-minun",
+"image": "https://images.scrydex.com/pokemon/tk2a-s1/large",
 "lang": "EN",
 "auto_packs": null,
 "variant": null,
@@ -16071,8 +16071,8 @@
 "title": "XY 3-Pack Blister with Groudon Pin · (not mint, see photo)",
 "price": 1000.0,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-with-groudon-pin-2",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubzqyr15xk2ah7qyzvs1dpa/art-e67e3f94.png",
+"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-with-groudon-pin",
+"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubzpg3n5xjuah7qrjl1jb8r/art-7be46e5a.png",
 "lang": "EN",
 "auto_packs": [
 {
@@ -16096,8 +16096,8 @@
 "title": "XY 3-Pack Blister with Groudon Pin · (not mint, see photo)",
 "price": 1000.0,
 "available": false,
-"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-with-groudon-pin",
-"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubzpg3n5xjuah7qrjl1jb8r/art-7be46e5a.png",
+"url": "https://mistyscollectables.com.au/sealed/product/xy-3-pack-blister-with-groudon-pin-2",
+"image": "https://d1r63qlt5vg4u3.cloudfront.net/products/cmubzqyr15xk2ah7qyzvs1dpa/art-e67e3f94.png",
 "lang": "EN",
 "auto_packs": [
 {
@@ -16580,26 +16580,6 @@
 "skip": null,
 "first_seen": null,
 "changed": null
-},
-{
-"store": "evo",
-"title": "POKÉMON TCG: Champion's Path Elite Trainer Box",
-"price": 300.0,
-"available": true,
-"url": "https://www.evogames.com.au/product/pok-mon-tcg-champion-s-path-elite-trainer-box/2482",
-"image": "https://145776091.cdn6.editmysite.com/uploads/1/4/5/7/145776091/3HQ57CC2QHJ2GDM2NB5NVMO7.png",
-"lang": "EN",
-"auto_packs": null,
-"variant": null,
-"category": "etb",
-"set": "Champion's Path",
-"year": 2020,
-"product": null,
-"packs": 8,
-"key": "etb|Champion's Path",
-"skip": null,
-"first_seen": "2026-12-24T20:25+10:00",
-"changed": "2026-12-24T20:25+10:00"
 },
 {
 "store": "evo",
@@ -17605,6 +17585,26 @@
 "skip": null,
 "first_seen": "2026-11-06T21:58+10:00",
 "changed": "2026-11-06T21:58+10:00"
+},
+{
+"store": "evo",
+"title": "Pokemon TCG: Terastal Festival Play Mat",
+"price": 40.0,
+"available": true,
+"url": "https://www.evogames.com.au/product/pokemon-tcg-terastal-festival-play-mat/ZT3OWNPDVAB5ZK6A3BGFJ53P",
+"image": "https://145776091.cdn6.editmysite.com/uploads/1/4/5/7/145776091/2PZNFRHPTMSWTID4FZJFHAE4.jpeg",
+"lang": "JP",
+"auto_packs": null,
+"variant": null,
+"category": "other",
+"set": null,
+"year": null,
+"product": null,
+"packs": null,
+"key": "JP|other|pokemon tcg terastal festival play mat",
+"skip": null,
+"first_seen": "2027-01-02T11:59+10:00",
+"changed": "2027-01-02T11:59+10:00"
 },
 {
 "store": "eden",
@@ -19850,7 +19850,7 @@
 "store": "raptor",
 "title": "Pokemon TCG:  25th Anniversary Celebrations Elite Trainer Box",
 "price": 500.0,
-"available": true,
+"available": false,
 "url": "https://raptorgames.com/products/pokemon-tcg-25th-anniversary-celebrations-elite-trainer-box",
 "image": "https://cdn.shopify.com/s/files/1/0602/7021/5324/files/s-l400_b71c32ae-41f9-4549-bbd8-8bab4c9d25c7.jpg?v=1798085222",
 "lang": "EN",
@@ -19864,7 +19864,7 @@
 "key": "etb|Celebrations Elite Trainer Box",
 "skip": null,
 "first_seen": "2026-12-24T20:25+10:00",
-"changed": "2026-12-24T20:25+10:00"
+"changed": "2027-01-02T11:59+10:00"
 },
 {
 "store": "raptor",
@@ -23130,7 +23130,7 @@
 "store": "raptor",
 "title": "SV White Flare | Pokemon Booster Pack",
 "price": 16.0,
-"available": true,
+"available": false,
 "url": "https://raptorgames.com/products/sv-white-flare-pokemon-booster-pack",
 "image": "https://cdn.shopify.com/s/files/1/0602/7021/5324/files/original_cf8d0097-d753-462b-b0a7-8ff04ffb3039.jpg?v=1758847923",
 "lang": "EN",
@@ -23144,7 +23144,7 @@
 "key": "pack|White Flare",
 "skip": null,
 "first_seen": null,
-"changed": "2026-12-14T10:55+10:00"
+"changed": "2027-01-02T11:59+10:00"
 },
 {
 "store": "raptor",
