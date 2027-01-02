@@ -1,6 +1,39 @@
 {
-"updated": "2027-01-02T11:59+10:00",
+"updated": "2027-01-02T20:25+10:00",
 "events": [
+{
+"time": "2027-01-02T20:25+10:00",
+"store": "sidequest",
+"key": "SCH|other|simplified chinese legendary celebration pikachu poke ball gift set",
+"title": "(Simplified Chinese) Legendary Celebration Pikachu Poké Ball Gift Set",
+"url": "https://sidequestcards.com.au/products/simplified-chinese-legendary-celebration-pikachu-poke-ball-gift-set",
+"category": "other",
+"lang": "SCH",
+"type": "in-stock",
+"new": 30.0
+},
+{
+"time": "2027-01-02T20:25+10:00",
+"store": "sidequest",
+"key": "SCH|other|simplified chinese legendary celebration pikachu great ball gift set",
+"title": "(Simplified Chinese) Legendary Celebration Pikachu Great Ball Gift Set",
+"url": "https://sidequestcards.com.au/products/simplified-chinese-legendary-celebration-pikachu-great-ball-gift-set",
+"category": "other",
+"lang": "SCH",
+"type": "in-stock",
+"new": 30.0
+},
+{
+"time": "2027-01-02T20:25+10:00",
+"store": "evo",
+"key": "pack|Twilight Masquerade",
+"title": "Pokemon TCG Twilight Masquerade Booster Pack",
+"url": "https://www.evogames.com.au/product/pokemon-tcg-twilight-masquerade-booster-pack/1723",
+"category": "pack",
+"lang": "EN",
+"type": "removed",
+"old": 22.0
+},
 {
 "time": "2027-01-02T11:59+10:00",
 "store": "evo",

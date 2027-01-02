@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T11:59+10:00",
+"updated": "2027-01-02T20:25+10:00",
 "listings": [
 {
 "store": "misty",
@@ -16463,26 +16463,6 @@
 },
 {
 "store": "evo",
-"title": "Pokemon TCG Twilight Masquerade Booster Pack",
-"price": 22.0,
-"available": true,
-"url": "https://www.evogames.com.au/product/pokemon-tcg-twilight-masquerade-booster-pack/1723",
-"image": "https://145776091.cdn6.editmysite.com/uploads/1/4/5/7/145776091/EHDNSKRS52B6RGRLAOHEUEQO.png",
-"lang": "EN",
-"auto_packs": null,
-"variant": null,
-"category": "pack",
-"set": "Twilight Masquerade",
-"year": 2024,
-"product": null,
-"packs": 1,
-"key": "pack|Twilight Masquerade",
-"skip": null,
-"first_seen": "2026-12-17T19:52+10:00",
-"changed": "2026-12-17T19:52+10:00"
-},
-{
-"store": "evo",
 "title": "POKEMON TCG: Shrouded Fable Booster Pack",
 "price": 20.0,
 "available": true,
@@ -18390,7 +18370,7 @@
 "store": "sidequest",
 "title": "(Simplified Chinese) Legendary Celebration Pikachu Poké Ball Gift Set",
 "price": 30.0,
-"available": false,
+"available": true,
 "url": "https://sidequestcards.com.au/products/simplified-chinese-legendary-celebration-pikachu-poke-ball-gift-set",
 "image": "https://cdn.shopify.com/s/files/1/0734/1781/8190/files/PokemonCNPokeBallGiftSetPikachuLegendaryCelebrationSimplifiedChineseVersion_02.webp?v=1782195590",
 "lang": "SCH",
@@ -18404,7 +18384,7 @@
 "key": "SCH|other|simplified chinese legendary celebration pikachu poke ball gift set",
 "skip": null,
 "first_seen": "2026-11-06T21:58+10:00",
-"changed": "2026-12-21T20:36+10:00"
+"changed": "2027-01-02T20:25+10:00"
 },
 {
 "store": "sidequest",
@@ -18430,7 +18410,7 @@
 "store": "sidequest",
 "title": "(Simplified Chinese) Legendary Celebration Pikachu Great Ball Gift Set",
 "price": 30.0,
-"available": false,
+"available": true,
 "url": "https://sidequestcards.com.au/products/simplified-chinese-legendary-celebration-pikachu-great-ball-gift-set",
 "image": "https://cdn.shopify.com/s/files/1/0734/1781/8190/files/PokemonCNGreatBallGiftSetPikachuLegendaryCelebrationSimplifiedChineseVersion_02.webp?v=1782195624",
 "lang": "SCH",
@@ -18444,7 +18424,7 @@
 "key": "SCH|other|simplified chinese legendary celebration pikachu great ball gift set",
 "skip": null,
 "first_seen": "2026-11-06T21:58+10:00",
-"changed": "2026-12-21T20:36+10:00"
+"changed": "2027-01-02T20:25+10:00"
 },
 {
 "store": "sidequest",
