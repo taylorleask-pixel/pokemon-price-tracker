@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T11:43+10:00",
+"updated": "2027-01-02T19:39+10:00",
 "listings": [
 {
 "store": "evo-flinders",
@@ -72,15 +72,6 @@
 "price": 2.5,
 "available": true,
 "url": "https://www.evogamesorion.com.au/products/gengar-ex-090-128-me-30th-celebration-holofoil?variant=48735294095581"
-},
-{
-"store": "evo-orion",
-"card": 78,
-"title": "Mega Gengar ex 073 (ME: Mega Evolution Promo) - Holofoil",
-"condition": "NM",
-"price": 7.0,
-"available": true,
-"url": "https://www.evogamesorion.com.au/products/mega-gengar-ex-073-me-mega-evolution-promo-holofoil?variant=48527849193693"
 },
 {
 "store": "evo-orion",
@@ -207,6 +198,15 @@
 "price": 40.0,
 "available": false,
 "url": "https://www.evogamesorion.com.au/products/gengar-70-214-sm-unbroken-bonds?variant=48513331429597"
+},
+{
+"store": "evo-orion",
+"card": 78,
+"title": "Mega Gengar ex 073 (ME: Mega Evolution Promo) - Holofoil",
+"condition": "NM",
+"price": 7.0,
+"available": false,
+"url": "https://www.evogamesorion.com.au/products/mega-gengar-ex-073-me-mega-evolution-promo-holofoil?variant=48527849193693"
 },
 {
 "store": "evo-orion",
@@ -633,15 +633,6 @@
 },
 {
 "store": "mint",
-"card": 47,
-"title": "Gengar 35/83 (Generations) - Holofoil",
-"condition": "NM",
-"price": 82.0,
-"available": false,
-"url": "https://mintcollectables.com.au/products/gengar-35-83-generations-holofoil-1?variant=57606360924324"
-},
-{
-"store": "mint",
 "card": 103,
 "title": "Gengar 2021 Copyright Date 057/198 (Trick or Trade BOOster Bundle) - Holofoil",
 "condition": "NM",
@@ -774,6 +765,15 @@
 "price": 40.0,
 "available": false,
 "url": "https://mintcollectables.com.au/products/gengar-35-83-generations-holofoil-lp?variant=53841571119268"
+},
+{
+"store": "mint",
+"card": 47,
+"title": "Gengar 35/83 (Generations) - Holofoil",
+"condition": "NM",
+"price": 82.0,
+"available": false,
+"url": "https://mintcollectables.com.au/products/gengar-35-83-generations-holofoil-1?variant=57606360924324"
 },
 {
 "store": "mint",
@@ -2075,8 +2075,8 @@
 "title": "Mega Gengar ex 73 (Mega Evolution Black Star Promos) - Unlimited",
 "condition": "",
 "price": 17.0,
-"available": true,
-"stock": 1,
+"available": false,
+"stock": 0,
 "url": "https://mistyscollectables.com.au/cards/cmqz55j480bxr11fkynud3lg7"
 },
 {
@@ -2096,7 +2096,7 @@
 "condition": "",
 "price": 50.0,
 "available": true,
-"stock": 4,
+"stock": 3,
 "url": "https://mistyscollectables.com.au/cards/cmr47nk1y073jvh9lsxfg0vaz"
 },
 {
@@ -2128,36 +2128,6 @@
 "available": false,
 "stock": 0,
 "url": "https://mistyscollectables.com.au/cards/cmqz550x702gz11fkx356vvgp"
-},
-{
-"store": "misty",
-"card": 114,
-"title": "Gengar ex 90 (30th Celebration) - Holofoil",
-"condition": "",
-"price": 10.0,
-"available": false,
-"stock": 0,
-"url": "https://mistyscollectables.com.au/cards/cmu1o48581kc6eb5bluplez6c"
-},
-{
-"store": "misty",
-"card": 116,
-"title": "Pikachu ex 150 (30th Celebration) - Holofoil",
-"condition": "",
-"price": 85.0,
-"available": false,
-"stock": 0,
-"url": "https://mistyscollectables.com.au/cards/cmu1o4bks1kpoeb5bxieu54me"
-},
-{
-"store": "misty",
-"card": 87,
-"title": "Gengar ex 154 (30th Celebration) - Holofoil",
-"condition": "",
-"price": 105.0,
-"available": true,
-"stock": 1,
-"url": "https://mistyscollectables.com.au/cards/cmu1o4boc1kqkeb5bkqm05j0g"
 },
 {
 "store": "misty",
@@ -2409,7 +2379,7 @@
 "title": "Greavard 214/198 Illustration Rare Scarlet & Violet NM/M",
 "condition": "",
 "price": 38.0,
-"available": true,
+"available": false,
 "url": "https://raptorgames.com/products/greavard-214198-illustration-rare-scarlet-violet-nmm-362378?variant=46791601455260"
 },
 {
@@ -2489,7 +2459,7 @@
 "card": 88,
 "title": "Gengar (Prime) 094/102 - Holofoil ME 30th Celebration Classic Collection - Classic Collection",
 "condition": "Near Mint",
-"price": 79.0,
+"price": 82.0,
 "available": false,
 "url": "https://www.cardhouse.com.au/products/gengar-prime-094-102-holofoil-me-30th-celebration-classic-collection-classic-collection?variant=46206845911231"
 },
@@ -2578,10 +2548,10 @@
 "store": "card-house",
 "card": 45,
 "title": "Gengar (60/162) [XY: BREAKthrough]",
-"condition": "Lightly Played Holofoil",
-"price": 100.35,
-"available": true,
-"url": "https://www.cardhouse.com.au/products/gengar-60-162-xy-breakthrough?variant=42392594710719"
+"condition": "Near Mint Holofoil",
+"price": 111.5,
+"available": false,
+"url": "https://www.cardhouse.com.au/products/gengar-60-162-xy-breakthrough?variant=42392594677951"
 },
 {
 "store": "card-house",
@@ -2947,10 +2917,10 @@
 "store": "card-house",
 "card": 13,
 "title": "Gengar (11/110) [Legendary Collection]",
-"condition": "Moderately Played Holofoil",
-"price": 666.4,
-"available": true,
-"url": "https://www.cardhouse.com.au/products/gengar-11-110-legendary-collection?variant=42394172850367"
+"condition": "Near Mint Holofoil",
+"price": 833.0,
+"available": false,
+"url": "https://www.cardhouse.com.au/products/gengar-11-110-legendary-collection?variant=42394172784831"
 },
 {
 "store": "card-house",
@@ -3030,37 +3000,37 @@
 "ok": true,
 "count": 7,
 "cards": 7,
-"checked": "2027-01-02T11:43+10:00"
+"checked": "2027-01-02T19:39+10:00"
 },
 "evo-orion": {
 "ok": true,
 "count": 34,
 "cards": 34,
-"checked": "2027-01-02T11:43+10:00"
+"checked": "2027-01-02T19:39+10:00"
 },
 "mint": {
 "ok": true,
 "count": 101,
 "cards": 53,
-"checked": "2027-01-02T11:43+10:00"
+"checked": "2027-01-02T19:39+10:00"
 },
 "misty": {
 "ok": true,
-"count": 89,
-"cards": 89,
-"checked": "2027-01-02T11:43+10:00"
+"count": 86,
+"cards": 86,
+"checked": "2027-01-02T19:39+10:00"
 },
 "raptor": {
 "ok": true,
 "count": 30,
 "cards": 23,
-"checked": "2027-01-02T11:43+10:00"
+"checked": "2027-01-02T19:39+10:00"
 },
 "card-house": {
 "ok": true,
 "count": 65,
 "cards": 65,
-"checked": "2027-01-02T11:43+10:00"
+"checked": "2027-01-02T19:39+10:00"
 }
 }
 }
